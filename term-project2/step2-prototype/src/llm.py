@@ -32,10 +32,11 @@ def _log(**kw):
         f.write(json.dumps(kw, ensure_ascii=False) + "\n")
 
 
-def _ollama(system, user, schema, max_tokens, num_ctx, tag):
+def _ollama(system, user, schema, max_tokens, num_ctx, tag, temperature=0.0, seed=None):
     body = {"model": MODEL, "stream": False, "format": schema,
             "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
-            "options": {"temperature": 0, "num_predict": max_tokens, "num_ctx": num_ctx}}
+            "options": {"temperature": temperature, "num_predict": max_tokens, "num_ctx": num_ctx,
+                        **({"seed": seed} if seed is not None else {})}}
     req = urllib.request.Request(OLLAMA_URL + "/api/chat", data=json.dumps(body).encode("utf-8"),
                                  headers={"Content-Type": "application/json"})
     t0 = time.time()
@@ -67,10 +68,10 @@ def _claude(system, user, schema, effort, max_tokens, tag):
 
 
 def call_json(system: str, user: str, schema: dict, effort: str = "medium", max_tokens: int = 4096,
-              num_ctx: int = 8192, tag: str = ""):
+              num_ctx: int = 8192, tag: str = "", temperature: float = 0.0, seed: int | None = None):
     """system/user 프롬프트를 보내고 schema에 맞는 JSON(dict)을 돌려준다."""
     if BACKEND == "ollama":
-        return _ollama(system, user, schema, max_tokens, num_ctx, tag)
+        return _ollama(system, user, schema, max_tokens, num_ctx, tag, temperature, seed)
     return _claude(system, user, schema, effort, max_tokens, tag)
 
 

@@ -1,0 +1,12 @@
+{
+ "note": "rag_structured_plus_memo(최고 방식)의 오답 29건을 작성자가 원인별로 분류. 정답으로 판정된 21건 중 앞부분은 별도 점검(qa_judge_manual_check.json)에서 판정과 일치.",
+ "total_wrong_by_judge": 29,
+ "categories": {
+  "retrieval_miss": {"count": 3, "qids": ["Q30", "Q32", "Q35"], "desc": "근거 노트가 검색 상위 5건에 없음 (전체 기록을 훑어야 하는 질문, 날짜로 묻는 질문)"},
+  "said_not_found": {"count": 3, "qids": ["Q16", "Q21", "Q44"], "desc": "근거 노트가 검색됐는데 '기록에서 찾을 수 없음'"},
+  "wrong_content": {"count": 9, "qids": ["Q04", "Q06", "Q08", "Q10", "Q13", "Q27", "Q31", "Q36", "Q47"], "desc": "다른 노트의 값을 쓰거나 원인을 잘못 씀"},
+  "partial": {"count": 9, "qids": ["Q11", "Q17", "Q22", "Q25", "Q26", "Q38", "Q39", "Q43", "Q49"], "desc": "방향은 맞지만 핵심 수치·항목 일부 누락"},
+  "judge_too_strict": {"count": 5, "qids": ["Q07", "Q33", "Q40", "Q45", "Q48"], "desc": "사람 기준으로는 정답"}
+ },
+ "human_adjusted_accuracy": "26/50 (52%)"
+}

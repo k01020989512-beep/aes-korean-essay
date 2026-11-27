@@ -123,6 +123,16 @@ HANDOVER_SYSTEM = """당신은 졸업하는 대학원생의 실험 기록 전체
 - sources에는 그 내용이 직접 나온 기록 ID만 1~3개 넣는다. 모든 기록을 나열하지 않는다. 기록에 없는 내용은 쓰지 않는다."""
 
 
+# 체크리스트 주제(습도, 필름 보관, 진동, 3파장 등)를 프롬프트에 적지 않은 일반 버전. 힌트 효과를 확인하는 비교용.
+HANDOVER_SYSTEM_GENERIC = """당신은 졸업하는 대학원생의 실험 기록 전체를 받아 후배에게 줄 인수인계 문서를 만든다.
+반드시 한국어로만 쓴다. 중국어나 영어 문장을 쓰지 않는다.
+- standard_conditions: 실험 조건별로 가장 좋은 결과를 낸 기록의 조건을 수치 그대로 쓴다
+- rules: 기록의 교훈에서 확인된 반드시 지킬 규칙과 그 이유
+- failures: 효율이 낮았던 사례와 원인
+- open_issues: 아직 확인되지 않은 점이나 후배가 이어서 확인할 점
+- sources에는 그 내용이 직접 나온 기록 ID만 1~3개 넣는다. 모든 기록을 나열하지 않는다. 기록에 없는 내용은 쓰지 않는다."""
+
+
 def digest_note(nid: str, rec: dict, memo: str) -> str:
     """인수인계 입력용 한 줄 요약: 핵심 수치 + 판정 + 원문 메모."""
     keys = ["date", "laser", "exposure_time_s", "power_mw", "beam_ratio", "humidity_pct", "temperature_c",
@@ -134,11 +144,12 @@ def digest_note(nid: str, rec: dict, memo: str) -> str:
 HAN = re.compile(r"[一-鿿]")
 
 
-def handover(notes: dict, retries: int = 2) -> dict:
+def handover(notes: dict, retries: int = 2, temperature: float = 0.0, seed: int | None = None, generic: bool = False) -> dict:
     ctx = "\n".join(notes[i] for i in sorted(notes))
     for _ in range(retries + 1):
-        doc = call_json(HANDOVER_SYSTEM, f"실험 기록 {len(notes)}건:\n{ctx}", HANDOVER_SCHEMA,
-                        effort="high", max_tokens=6000, num_ctx=16384, tag="handover")
+        doc = call_json(HANDOVER_SYSTEM_GENERIC if generic else HANDOVER_SYSTEM, f"실험 기록 {len(notes)}건:\n{ctx}", HANDOVER_SCHEMA,
+                        effort="high", max_tokens=6000, num_ctx=16384, tag="handover",
+                        temperature=temperature, seed=seed if seed is None else seed + _)
         if not HAN.search(json.dumps(doc, ensure_ascii=False)):  # 중국어가 섞이면 다시 생성
             break
     return doc

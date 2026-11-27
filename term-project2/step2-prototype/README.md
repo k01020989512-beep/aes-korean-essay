@@ -36,6 +36,9 @@ python -m venv .venv && .venv/Scripts/pip install -r requirements.txt
 python data/build_toy.py
 # 3) 평가 (결과: outputs/results.json, 중간 결과는 outputs/에 캐시)
 python src/run_eval.py all
+python src/repeat_handover.py      # 인수인계 반복 생성 (temperature 0.7, 3회)
+python src/generic_handover.py     # 주제 힌트 없는 프롬프트 비교
+python src/make_figures.py
 # 4) 직접 사용
 python src/app.py note "오늘 532 20초 5mW 1:1 DE 70% 습도 50"
 python src/app.py ask "532 기준 노출 조건은?"
@@ -55,9 +58,13 @@ python src/app.py handover
 | 단계 | 지표 | 결과 |
 |---|---|---|
 | 연구노트 정리 | 사실 항목 정확도 / 지어낸 값 / 놓친 값 | 85.3% / 11.1% / 1.4% |
-| 질의응답 | 정답률: 기록 없이 / 원문 검색 / 구조화 노트 검색 / 노트+원문 검색 | 4% / 36% / 30% / **42%** (recall@5 92%) |
-| 인수인계 문서 | 체크리스트 수동 점수: 구조화 노트 / 원문 메모 / 핵심 수치+원문 | 4 / 8 / **9** (12점 만점) |
+| 질의응답 | 정답률: 기록 없이 / 원문 검색 / 구조화 노트 검색 / 노트+원문 검색 | 4% / 36% / 30% / **42%** (사람 판정 52%, recall@5 92%) |
+| 인수인계 문서 | 체크리스트 수동 점수 4회 평균: 구조화 노트 / 원문 메모 / 핵심 수치+원문 | 4.5 / **8.75** / 7.75 (12점 만점) |
 
-주요 오류: 메모에 없는 매질·필름 상태를 연구실 기본값으로 채움, 검색된 근거를 답변에서 잘못 사용, 긴 요약에서 중국어 전환과 기록과 반대되는 문장. 자세한 내용은 `report/1102543003_step2.pdf`.
+- 질의응답 오답 29건 중 검색 실패는 3건, 나머지는 답변 생성 단계의 오류 (`outputs/qa_failure_analysis.json`).
+- 인수인계 점수는 프롬프트에 적은 주제 힌트(파장별 조건, 습도·필름 보관·진동 등)가 체크리스트와 겹쳐 낙관적이다. 힌트를 빼면 4.5~5.5점 (`src/generic_handover.py`).
+- 주요 오류: 메모에 없는 매질·필름 상태를 연구실 기본값으로 채움, 검색된 근거를 답변에서 잘못 사용, 긴 요약에서 기록과 반대되는 문장.
+
+자세한 내용은 `report/1102543003_step2.pdf`.
 
 `data/gold_v1/`과 `outputs/results_v1_original_gold.json`은 정답을 "메모에 적힌 값만" 기준으로 고치기 전의 정답과 결과다.
