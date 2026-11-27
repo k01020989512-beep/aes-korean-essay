@@ -1,0 +1,21 @@
+{
+ "id": "N18",
+ "date": "2024-10-15",
+ "experimenter": "박선배",
+ "experiment": "3파장 순차 기록",
+ "laser": "633/532/473 nm",
+ "wavelength_nm": null,
+ "material": "포토폴리머 필름(A사)",
+ "material_lot": null,
+ "exposure_time_s": null,
+ "power_mw": null,
+ "beam_ratio": "1:1",
+ "angle_deg": null,
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": null,
+ "efficiency_pct": 22,
+ "outcome": "부분 성공",
+ "cause": "앞선 노출로 필름 감도가 소모되어 마지막 파장 효율 저하",
+ "next_action": "파장별 노출 시간 재분배"
+}

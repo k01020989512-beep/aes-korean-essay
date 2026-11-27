@@ -1,0 +1,21 @@
+{
+ "id": "N11",
+ "date": "2024-06-11",
+ "experimenter": "박선배",
+ "experiment": "반사형 HOE 기록",
+ "laser": "473 nm DPSS",
+ "wavelength_nm": 473,
+ "material": "포토폴리머 필름(A사)",
+ "material_lot": null,
+ "exposure_time_s": 20,
+ "power_mw": null,
+ "beam_ratio": null,
+ "angle_deg": null,
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": null,
+ "efficiency_pct": 41,
+ "outcome": "부분 성공",
+ "cause": "청색에서 감도 높아 과노출 추정",
+ "next_action": "노출 시간 줄이기"
+}

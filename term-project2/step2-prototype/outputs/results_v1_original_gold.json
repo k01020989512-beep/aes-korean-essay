@@ -1,0 +1,95 @@
+{
+ "structure": {
+  "field_accuracy": 0.6921296296296297,
+  "hallucination_rate": 0.04398148148148148,
+  "miss_rate": 0.09490740740740741,
+  "per_field": {
+   "wavelength_nm": 0.792,
+   "exposure_time_s": 0.583,
+   "power_mw": 0.625,
+   "temperature_c": 1.0,
+   "humidity_pct": 1.0,
+   "efficiency_pct": 0.917,
+   "date": 1.0,
+   "outcome": 0.917,
+   "beam_ratio": 0.333,
+   "experimenter": 0.375,
+   "experiment": 0.208,
+   "laser": 0.625,
+   "material": 0.833,
+   "material_lot": 0.625,
+   "angle_deg": 0.917,
+   "post_process": 0.917,
+   "cause": 0.5,
+   "next_action": 0.292
+  },
+  "per_note": {
+   "N01": 0.9444444444444444,
+   "N02": 0.8333333333333334,
+   "N03": 0.8333333333333334,
+   "N04": 0.6111111111111112,
+   "N05": 0.5,
+   "N06": 0.5,
+   "N07": 0.3888888888888889,
+   "N08": 0.6666666666666666,
+   "N09": 0.6666666666666666,
+   "N10": 0.7777777777777778,
+   "N11": 0.8333333333333334,
+   "N12": 0.7777777777777778,
+   "N13": 0.7222222222222222,
+   "N14": 0.5,
+   "N15": 0.7777777777777778,
+   "N16": 0.7222222222222222,
+   "N17": 0.7222222222222222,
+   "N18": 0.6111111111111112,
+   "N19": 0.7222222222222222,
+   "N20": 0.7222222222222222,
+   "N21": 0.5555555555555556,
+   "N22": 0.5555555555555556,
+   "N23": 0.7777777777777778,
+   "N24": 0.8888888888888888
+  },
+  "asked_when_required_missing": "2/2"
+ },
+ "qa": {
+  "closed_book": {
+   "accuracy": 0.04,
+   "recall@5": null,
+   "cites_gold_source": null
+  },
+  "rag_raw_memo": {
+   "accuracy": 0.36,
+   "recall@5": 0.92,
+   "cites_gold_source": 0.74
+  },
+  "rag_structured": {
+   "accuracy": 0.3,
+   "recall@5": 0.88,
+   "cites_gold_source": 0.62
+  },
+  "rag_structured_plus_memo": {
+   "accuracy": 0.42,
+   "recall@5": 0.92,
+   "cites_gold_source": 0.8
+  }
+ },
+ "handover": {
+  "from_structured_notes": {
+   "checklist_coverage": 1.0,
+   "missed": [],
+   "items_with_source": 1.0,
+   "invalid_source_ids": []
+  },
+  "from_raw_memos": {
+   "checklist_coverage": 0.6666666666666666,
+   "missed": [
+    "633 nm 기준 조건: 50초, 10 mW (532 대비 약 2.5배 노출)",
+    "테이블 부상 후 10분 대기, 에어컨 끄기 (진동)",
+    "습도 60% 이하에서만 기록",
+    "3파장 순차 기록: 633→532→473, 노출 35/14/9초 (단일의 약 70%)"
+   ],
+   "items_with_source": 1.0,
+   "invalid_source_ids": []
+  }
+ }
+}

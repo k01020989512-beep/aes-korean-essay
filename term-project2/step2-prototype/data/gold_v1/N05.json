@@ -1,0 +1,21 @@
+{
+ "id": "N05",
+ "date": "2024-04-02",
+ "experimenter": "박선배",
+ "experiment": "반사형 HOE 기록",
+ "laser": "532 nm DPSS",
+ "wavelength_nm": 532,
+ "material": "포토폴리머 필름(A사)",
+ "material_lot": null,
+ "exposure_time_s": 20,
+ "power_mw": 5,
+ "beam_ratio": "1:1",
+ "angle_deg": null,
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": null,
+ "efficiency_pct": 5,
+ "outcome": "실패",
+ "cause": "광학 테이블 부상 직후 기록 + 에어컨 진동",
+ "next_action": "테이블 띄우고 안정화 대기"
+}

@@ -1,0 +1,25 @@
+{
+ "date": "2024-05-14",
+ "experimenter": "박선배",
+ "experiment": "회절 효율 측정",
+ "laser": "532nm 레이저",
+ "wavelength_nm": 633,
+ "material": "포토폴리머 필름",
+ "material_lot": null,
+ "exposure_time_s": 50,
+ "power_mw": 10,
+ "beam_ratio": null,
+ "angle_deg": "45/0",
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": "UV 2분 경화",
+ "efficiency_pct": 66,
+ "outcome": "성공",
+ "cause": "633nm 레이저는 532nm 레이저의 2.5배 노광 시간이 필요",
+ "next_action": "532nm 레이저 실험에서 노출 시간을 2.5배로 늘리기",
+ "missing_questions": [
+  "새 필름 사용 여부",
+  "실험실 온도와 습도",
+  "532nm 레이저의 출력"
+ ]
+}

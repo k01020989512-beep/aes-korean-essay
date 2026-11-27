@@ -1,0 +1,26 @@
+{
+ "date": "2024-05-07",
+ "experimenter": "박선배",
+ "experiment": "회절 효율 측정",
+ "laser": "HeNe",
+ "wavelength_nm": 633,
+ "material": "포토폴리머 필름",
+ "material_lot": "새 필름",
+ "exposure_time_s": 20,
+ "power_mw": null,
+ "beam_ratio": null,
+ "angle_deg": null,
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": null,
+ "efficiency_pct": 18,
+ "outcome": "부분 성공",
+ "cause": "빨간색에 필름 감도 낮은 것 같아",
+ "next_action": "다른 색상의 레이저로 재시도",
+ "missing_questions": [
+  "레이저의 빔 출력은 얼마였나요?",
+  "빔 세기 비는 어떻게 되었나요?",
+  "빔의 입사각은 어떻게 되었나요?",
+  "실험실의 온도와 습도는 어떻게 되었나요?"
+ ]
+}

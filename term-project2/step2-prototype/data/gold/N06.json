@@ -1,0 +1,21 @@
+{
+ "id": "N06",
+ "date": "2024-04-04",
+ "experimenter": "박선배",
+ "experiment": "반사형 HOE 기록",
+ "laser": null,
+ "wavelength_nm": null,
+ "material": null,
+ "material_lot": null,
+ "exposure_time_s": null,
+ "power_mw": null,
+ "beam_ratio": null,
+ "angle_deg": null,
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": null,
+ "efficiency_pct": 70,
+ "outcome": "성공",
+ "cause": "안정화 10분 대기 + 에어컨 끔",
+ "next_action": "기록 전 10분 대기를 규칙으로"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "N02",
+ "date": "2024-03-15",
+ "experimenter": "박선배",
+ "experiment": "반사형 HOE 기록",
+ "laser": "532 nm",
+ "wavelength_nm": 532,
+ "material": "필름",
+ "material_lot": "새 필름",
+ "exposure_time_s": 20,
+ "power_mw": 5,
+ "beam_ratio": "1:1",
+ "angle_deg": "기준파 45 / 물체파 0",
+ "temperature_c": 23,
+ "humidity_pct": 45,
+ "post_process": "UV 경화 2분",
+ "efficiency_pct": 72,
+ "outcome": "성공",
+ "cause": "노출 20초가 적정",
+ "next_action": "기준 조건으로 사용"
+}

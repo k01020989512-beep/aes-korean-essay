@@ -1,0 +1,21 @@
+{
+ "id": "N20",
+ "date": "2024-11-12",
+ "experimenter": "박선배",
+ "experiment": "반사형 HOE 기록",
+ "laser": "532 nm",
+ "wavelength_nm": 532,
+ "material": null,
+ "material_lot": null,
+ "exposure_time_s": null,
+ "power_mw": null,
+ "beam_ratio": null,
+ "angle_deg": null,
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": "UV 경화 5분",
+ "efficiency_pct": 72,
+ "outcome": "성공",
+ "cause": "UV 경화 2분과 5분 차이 없음",
+ "next_action": "UV 경화 2분 유지"
+}

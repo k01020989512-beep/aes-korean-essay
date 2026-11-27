@@ -1,0 +1,21 @@
+{
+ "id": "N01",
+ "date": "2024-03-12",
+ "experimenter": "박선배",
+ "experiment": "반사형 HOE 기록",
+ "laser": "532 nm DPSS",
+ "wavelength_nm": 532,
+ "material": "포토폴리머 필름",
+ "material_lot": "새 필름",
+ "exposure_time_s": 10,
+ "power_mw": 5,
+ "beam_ratio": "1:1",
+ "angle_deg": "기준파 45 / 물체파 0",
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": "UV 경화 2분",
+ "efficiency_pct": 31,
+ "outcome": "부분 성공",
+ "cause": "노출 부족 추정",
+ "next_action": "노출 시간 늘리기"
+}

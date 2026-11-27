@@ -1,0 +1,25 @@
+{
+ "date": "2024-07-09",
+ "experimenter": "박선배",
+ "experiment": "회절 효율 측정",
+ "laser": "532nm",
+ "wavelength_nm": 532,
+ "material": "포토폴리머 필름",
+ "material_lot": null,
+ "exposure_time_s": 20,
+ "power_mw": 5,
+ "beam_ratio": null,
+ "angle_deg": null,
+ "temperature_c": null,
+ "humidity_pct": 68,
+ "post_process": null,
+ "efficiency_pct": 44,
+ "outcome": "부분 성공",
+ "cause": "기록 파일에 습도가 68%로 기재되어 있어, 습도 영향을 고려해야 할 것으로 추정.",
+ "next_action": "다음 실험에서는 습도를 조절하여 DE 변화를 관찰해야 합니다.",
+ "missing_questions": [
+  "매질 로트 또는 개봉 시기는 무엇인가요?",
+  "후처리 과정은 무엇을 했나요?",
+  "입사각은 어떻게 설정했나요?"
+ ]
+}

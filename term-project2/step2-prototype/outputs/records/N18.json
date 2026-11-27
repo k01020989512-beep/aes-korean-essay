@@ -1,0 +1,24 @@
+{
+ "date": "2024-10-15",
+ "experimenter": "박선배",
+ "experiment": "3파장 순차기록 시도",
+ "laser": "633nm, 532nm, 473nm",
+ "wavelength_nm": 473,
+ "material": "포토폴리머 필름",
+ "material_lot": "새 필름",
+ "exposure_time_s": null,
+ "power_mw": null,
+ "beam_ratio": null,
+ "angle_deg": null,
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": null,
+ "efficiency_pct": 22,
+ "outcome": "부분 성공",
+ "cause": "473nm 파장에서의 DE가 예상보다 낮아서 실패",
+ "next_action": "다음 실험에서는 각 파장별 노출 시간을 조정하거나, 후처리 과정을 변경해보기",
+ "missing_questions": [
+  "각 파장별 노출 시간은 얼마였나요?",
+  "후처리 과정은 어떻게 진행되었나요?"
+ ]
+}

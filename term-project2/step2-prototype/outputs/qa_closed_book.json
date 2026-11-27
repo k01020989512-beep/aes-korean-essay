@@ -1,0 +1,302 @@
+{
+ "Q01": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q02": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q03": {
+  "answer": "물체파와 기준파 빔 세기 비는 실험 목적과 조건에 따라 다릅니다. 일반적으로는 물체파 세기가 기준파 세기의 50%에서 100% 사이가 적절할 수 있습니다. 그러나 정확한 비율은 실험 세부 사항과 목적에 따라 결정되어야 합니다.",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q04": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q05": {
+  "answer": "광학 테이블을 띄운 뒤 얼마나 기다려야 하는지는具体情况如何，这取决于安装或调整光学平台的具体任务。通常，放置好光学平台后，需要等待至少30分钟到1小时，让平台稳定下来。但具体时间可能因环境条件而异。",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q06": {
+  "answer": "UV 경화를 생략하면 재료가 제대로 경화되지 않을 수 있으며, 강도나 내구성에 문제가 발생할 수 있습니다.",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q07": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q08": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q09": {
+  "answer": "노출은 빛의 길이에 따라 다르게 조절되어야 하므로, 633 nm와 532 nm 사이의 노출 차이는 실험 조건에 따라 다릅니다. 이 연구실의 특정 조건은 알려지지 않았으므로, 알 수 없음입니다.",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q10": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q11": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q12": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q13": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q14": {
+  "answer": "필름의 유효기간은 종류에 따라 다르지만, 대부분의 필름은 개봉 후 6개월 내에 사용하는 것이 좋습니다. 그러나 정확한 기간은 필름의 종류와 보관 조건에 따라 달라질 수 있으므로, 구체적인 정보는 필름 제조업체의 지침을 확인하시기 바랍니다.",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q15": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q16": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q17": {
+  "answer": "3파장 순차 기록에서 기준 조건을 그대로 사용할 경우, 실험 환경의 변화나 다른 변수들로 인해 정확성에 문제가 발생할 수 있습니다. 예를 들어, 온도, 습도, 장비의 변동 등이 있을 수 있습니다. 이러한 요인들을 고려하지 않으면 결과가 정확하지 않을 수 있습니다.",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q18": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q19": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q20": {
+  "answer": "실험실 온도는 실험에 따라 다릅니다. 구체적인 온도는 실험 목적과 필요한 조건에 따라 결정됩니다.",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q21": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q22": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q23": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q24": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q25": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q26": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q27": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q28": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q29": {
+  "answer": "필름을 보관할 때는 적절한 온도와 습도 조절이 중요합니다. 일반적으로 10°C~20°C의 온도와 40%~50%의 습도가 권장됩니다. 또한 직사광선을 피하고, 플라스틱이나 종이 등으로 감싸서 보호하는 것이 좋습니다.",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q30": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q31": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q32": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q33": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q34": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q35": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q36": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q37": {
+  "answer": "473 nm의 빛은 파란색 영역에 속하며, 이 파장의 빛은 특정 물질에 대한 흡수를 증가시킬 수 있습니다. 따라서 이를 줄여 노출을 조절함으로써 이미지의 품질을 개선하거나 과도한 흡수를 방지할 수 있습니다.",
+  "citations": [],
+  "retrieved": [],
+  "correct": true
+ },
+ "Q38": {
+  "answer": "633 nm의 빛은 일반적으로 레이저 빔의 길이로 사용되며, 노출을 늘려야 하는 이유는 특정 실험 조건이나 이미지의 명확성을 위해 필요할 수 있습니다. 그러나 이 연구실의 고유한 조건은 알려지지 않았습니다.",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q39": {
+  "answer": "레이저 출력은 일반적으로 장비가 완전히 시작된 후에 측정해야 합니다. 하지만 정확한 시점은 연구실의 지침이나 실험 계획에 따라 다릅니다. 가능한 한 일관된 조건하에서 측정을 수행하는 것이 좋습니다.",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q40": {
+  "answer": "0.724",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q41": {
+  "answer": "겨울철에는 실내와 실외의 온도 차이가 크므로, 춥지 않게 차려입는 것이 중요합니다. 또한, 습도가 낮아지므로 습도를 유지하는 습관을 들이는 것이 좋습니다. 건조한 공기로 인해 피부가 건조해질 수 있으므로 스킨케어에 신경 써야 합니다.",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q42": {
+  "answer": "3파장 순차 기록 시 기록 순서는 연구실의 설정이나 연구 목적에 따라 다를 수 있습니다. 일반적으로는 파장이 낮은 순서에서 높은 순서로 기록하는 것이 일반적이나, 구체적인 순서는 확인할 수 없습니다.",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q43": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q44": {
+  "answer": "빔 비 1:3에서 효율이 낮은 이유는 알 수 없음.",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q45": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q46": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q47": {
+  "answer": "기록 후 바로 측정하면 안 되는 경우는 측정값이 변할 수 있는 시간이 필요할 때입니다. 예를 들어, 온도나 반응 시간이 중요한 실험에서는 기록한 후 일정 시간을 두고 측정해야 정확한 결과를 얻을 수 있습니다.",
+  "citations": [],
+  "retrieved": [],
+  "correct": true
+ },
+ "Q48": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q49": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ },
+ "Q50": {
+  "answer": "알 수 없음",
+  "citations": [],
+  "retrieved": [],
+  "correct": false
+ }
+}

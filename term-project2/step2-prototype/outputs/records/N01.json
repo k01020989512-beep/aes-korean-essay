@@ -1,0 +1,24 @@
+{
+ "date": "2024-03-12",
+ "experimenter": "박선배",
+ "experiment": "반사형 HOE 기록",
+ "laser": "532 DPSS",
+ "wavelength_nm": 532,
+ "material": "PP필름",
+ "material_lot": "새거",
+ "exposure_time_s": 10,
+ "power_mw": 5,
+ "beam_ratio": "1:1",
+ "angle_deg": "45/0",
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": "UV 경화 2분",
+ "efficiency_pct": 31,
+ "outcome": "부분 성공",
+ "cause": "노광 부족한듯",
+ "next_action": "노광 시간 늘려보기",
+ "missing_questions": [
+  "실험실 온도는 몇 도였나요?",
+  "실험실 습도는 몇 퍼센트였나요?"
+ ]
+}

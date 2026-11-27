@@ -1,4 +1,14 @@
-# 한국어 서술형 글쓰기 자동 채점 (AES)
+# 자연어처리 Term Projects (김세훈, 1102543003)
+
+| 과제 | 내용 | 위치 |
+|---|---|---|
+| **Term Project #1** | 한국어 서술형 글쓰기 자동 채점 (AES) | 저장소 루트 (이 문서 아래 내용, 보고서 `1102543003.pdf`) |
+| **Term Project #2 · Step 1** | 프로젝트 제안서: 연구실 인수인계 노트 | [`term-project2/step1-proposal/`](term-project2/step1-proposal/) |
+| **Term Project #2 · Step 2** | 프로토타입: 로컬 LLM 기반 연구노트 정리·질의응답·인수인계 | [`term-project2/step2-prototype/`](term-project2/step2-prototype/) (보고서 `report/1102543003_step2.pdf`) |
+
+---
+
+# Term Project #1: 한국어 서술형 글쓰기 자동 채점 (AES)
 
 Term Project #1. AI Hub 「서술형 글쓰기 평가 데이터」(dataSetSn=71818, 36,006편)로 종합 점수(1~4)를 예측하고 QWK로 세 세대를 비교한다. 보고서: `1102543003.pdf`
 

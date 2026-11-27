@@ -1,0 +1,23 @@
+{
+ "date": "2024-03-15",
+ "experimenter": "박선배",
+ "experiment": "회절 효율 측정",
+ "laser": "532nm",
+ "wavelength_nm": 532,
+ "material": "새 필름",
+ "material_lot": "새 필름",
+ "exposure_time_s": 20,
+ "power_mw": 5,
+ "beam_ratio": "1:1",
+ "angle_deg": "45/0",
+ "temperature_c": 23,
+ "humidity_pct": 45,
+ "post_process": "UV 2분",
+ "efficiency_pct": 72,
+ "outcome": "성공",
+ "cause": "적절한 노출 시간과 조건으로 인해 높은 회절 효율을 얻음.",
+ "next_action": "이 조건을 기록하여 반복 실험.",
+ "missing_questions": [
+  "UV 경화 시간은 왜 2분으로 했는지?"
+ ]
+}

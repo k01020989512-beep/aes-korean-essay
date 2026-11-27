@@ -1,0 +1,28 @@
+{
+ "date": "2024-08-20",
+ "experimenter": "박선배",
+ "experiment": "회절 효율 측정",
+ "laser": "532nm",
+ "wavelength_nm": 532,
+ "material": "포토폴리머 필름",
+ "material_lot": "4개월 된 필름",
+ "exposure_time_s": null,
+ "power_mw": null,
+ "beam_ratio": null,
+ "angle_deg": null,
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": null,
+ "efficiency_pct": 50,
+ "outcome": "부분 성공",
+ "cause": "DE가 목표치에 미치지 못함. 필름의 상태가 원인일 수 있음.",
+ "next_action": "필름 상태 확인 후 다시 실험",
+ "missing_questions": [
+  "노출 시간은 얼마였나요?",
+  "빔 출력은 어떻게 되었나요?",
+  "빔 세기 비는 어떻게 되었나요?",
+  "빔 입사각은 어떻게 되었나요?",
+  "실험실 온도와 습도는 어떻게 되었나요?",
+  "후처리는 어떻게 되었나요?"
+ ]
+}

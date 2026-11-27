@@ -1,0 +1,251 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>Term Project 2 Step 1 제안서</title>
+<style>
+@page{size:1280px 720px;margin:0}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Malgun Gothic',sans-serif;color:#222;background:#fff}
+.s{width:1280px;height:720px;padding:50px 70px;position:relative;overflow:hidden;page-break-after:always}
+.s:last-child{page-break-after:auto}
+h1{font-size:34px;margin:0 0 6px;font-weight:700}
+.line{height:3px;background:#1f4e9c;width:100%;margin:0 0 24px}
+h2{font-size:21px;margin:16px 0 8px;color:#1f4e9c}
+p,li{font-size:19px;line-height:1.6;margin:0}
+ul{margin:0;padding-left:24px}li{margin:2px 0}
+.no{position:absolute;bottom:22px;right:40px;font-size:14px;color:#888}
+.note{font-size:15px;color:#666;margin-top:12px}
+table{border-collapse:collapse;width:100%;margin-top:4px}
+td,th{border:1px solid #bbb;padding:11px 14px;font-size:19px;text-align:left;vertical-align:top;line-height:1.5}
+th{background:#eef2f8;font-weight:700}
+.two{display:flex;gap:40px}.two>div{flex:1}
+.three{display:flex;gap:24px}.three>div{flex:1}
+.box{border:1px solid #bbb;padding:12px 16px;margin-top:6px}
+pre{font-family:'Malgun Gothic',sans-serif;white-space:pre-wrap;margin:0;font-size:16px;line-height:1.55}
+.flow{display:flex;align-items:stretch;gap:0}
+.stage{flex:1;border:2px solid #1f4e9c;padding:20px 20px;min-height:430px}
+.stage h3{margin:0 0 6px;font-size:24px;color:#1f4e9c}
+.stage .who{font-size:16px;color:#666;margin-bottom:12px}
+.stage li{font-size:18.5px;margin-top:6px}
+.stage pre{font-size:17.5px}
+.arr{width:46px;display:flex;align-items:center;justify-content:center;font-size:34px;color:#1f4e9c}
+</style></head><body>
+
+<section class="s" style="display:flex;flex-direction:column;justify-content:center;padding-left:110px">
+  <p style="font-size:20px;color:#555">자연어처리 Term Project #2 · Step 1 프로젝트 제안서</p>
+  <h1 style="font-size:44px;margin:16px 0 12px">연구실 인수인계 노트</h1>
+  <p style="font-size:24px;line-height:1.5">실험실 대학원생을 위한 LLM 기반 실험 기록·인수인계 도구<br><span style="color:#555">선배의 실험 조건을 받아 쓰고, 내 기록은 다음 사람에게 넘겨준다</span></p>
+  <div class="line" style="width:620px;margin-top:18px"></div>
+  <p>김세훈 (1102543003)</p>
+  <span class="no">1</span>
+</section>
+
+<section class="s">
+  <h1>1. 최종 사용자 프로필</h1><div class="line"></div>
+  <p>대상: 서울 소재 공과대학 실험 연구실의 석사 1년차 대학원생<br>대표 인물: 입학 3개월 차, 졸업한 선배가 하던 실험을 이어받아 다음 달 첫 단독 실험을 앞둔 A씨(25세)</p>
+  <div class="two">
+    <div>
+      <h2>인구통계학적 특성</h2>
+      <ul>
+        <li>24~27세, 이공계 학부 졸업 후 바로 진학</li>
+        <li>연구실 인원 5~10명, 교수 1명</li>
+        <li>정부·기업 연구 과제에 참여하며 인건비를 받음</li>
+        <li>하루 대부분을 연구실과 실험실에서 보냄</li>
+        <li>석사 2년 동안 실험을 배우고, 졸업 때 다음 사람에게 넘겨줌</li>
+      </ul>
+    </div>
+    <div>
+      <h2>심리적 특성</h2>
+      <ul>
+        <li>실험 실패에 대한 부담이 큼 (재료비, 장비 예약 시간이 한정)</li>
+        <li>졸업한 선배에게 연락해서 묻는 것을 어려워함</li>
+        <li>바쁜 연구실 선배에게 계속 묻는 것을 미안해함</li>
+        <li>졸업 요건(논문, 학회 발표)에 대한 압박</li>
+        <li>ChatGPT는 자주 쓰지만 숫자나 계산 결과는 잘 믿지 않음</li>
+      </ul>
+    </div>
+  </div>
+  <p style="margin-top:14px;font-size:18px">1년차를 대상으로 한 이유: 선배의 실험을 이어받아 <b>처음으로 혼자 실험 조건을 정해야 하는 시기</b>이고, 2년 뒤에는 본인이 넘겨줄 사람이 되기 때문</p>
+  <p class="note">※ 작성자의 연구실 생활을 바탕으로 정리한 사용자상</p>
+  <span class="no">2</span>
+</section>
+
+<section class="s">
+  <h1>1. 최종 사용자 프로필 (목표 및 행동 양식)</h1><div class="line"></div>
+  <div class="two">
+    <div>
+      <h2>목표</h2>
+      <ul>
+        <li>첫 학기 안에 혼자서 실험을 돌릴 수 있게 되기</li>
+        <li>선배가 하던 실험을 같은 품질로 재현하기</li>
+        <li>졸업 전 논문 게재, 후배에게 실험을 넘겨주고 졸업</li>
+      </ul>
+      <h2>행동 양식</h2>
+      <ul>
+        <li>선배가 남긴 폴더와 노트를 뒤져 실험 조건을 찾음</li>
+        <li>모자란 부분은 논문을 찾아 보충</li>
+        <li>필요한 계산은 그때그때 엑셀이나 코드로 새로 작성</li>
+        <li>실험 기록은 개인 노트나 파일에 각자 방식으로 남김</li>
+      </ul>
+    </div>
+    <div>
+      <h2>현재의 인수인계 모습</h2>
+      <table>
+        <tr><th style="width:36%">시점</th><th>실제 모습</th></tr>
+        <tr><td>선배 졸업 전</td><td>몇 주 동안 말로 설명, 폴더 하나 전달</td></tr>
+        <tr><td>선배 졸업 후</td><td>파일 이름, 약어, 손글씨 메모를 해석하며 조건 찾기</td></tr>
+        <tr><td>막혔을 때</td><td>졸업한 선배에게 연락하거나 처음부터 다시 시도</td></tr>
+        <tr><td>본인 졸업 전</td><td>바쁜 시기에 인수인계 문서를 급하게 작성</td></tr>
+      </table>
+    </div>
+  </div>
+  <span class="no">3</span>
+</section>
+
+<section class="s">
+  <h1>2. 문제 정의</h1><div class="line"></div>
+  <table>
+    <tr><th style="width:26%">불편한 점</th><th>실제 상황 예시</th></tr>
+    <tr><td>노하우가 전달 안 됨</td><td>잘 됐던 실험 조건, 실패 원인이 졸업한 선배의 노트와 기억에만 남아 있어 같은 실패를 반복</td></tr>
+    <tr><td>선배 기록이 있어도 쓰기 어려움</td><td>파일 형식과 약어가 제각각이고 "왜 이 값을 썼는지"가 빠져 있어 그대로 따라 하기 어려움</td></tr>
+    <tr><td>내 조건으로 바꾸다 실수</td><td>선배나 논문과 장비·재료가 달라 조건을 다시 계산해야 하는데, 단위 변환이나 보정을 빠뜨려 실험 실패</td></tr>
+    <tr><td>인수인계 문서 작성 부담</td><td>졸업 준비로 바쁜 시기에 2년치 실험을 정리해야 해서 문서가 짧고 빠진 내용이 많음</td></tr>
+  </table>
+  <div class="box" style="margin-top:16px"><p><b>문제 정의</b>: 실험 노하우가 개인 노트에 흩어져 있다가 졸업과 함께 사라지고, 신입생은 같은 시행착오를 반복한다. 기록을 남겨야 할 사람도, 받아야 할 사람도 각자 부담이 크다.</p></div>
+  <span class="no">4</span>
+</section>
+
+<section class="s">
+  <h1>2. 문제 정의 (기존 방법의 한계)</h1><div class="line"></div>
+  <table>
+    <tr><th style="width:23%">현재 방법</th><th style="width:33%">장점</th><th>단점</th></tr>
+    <tr><td>말로 하는 인수인계</td><td>맥락까지 전달 가능</td><td>짧은 기간에 끝나고, 들은 내용은 남지 않음</td></tr>
+    <tr><td>공유 폴더, 노션·위키</td><td>자료가 한 곳에 모임</td><td>정리하는 사람이 따로 시간을 써야 하고, 쌓일수록 찾기 어려움</td></tr>
+    <tr><td>선배, 교수님께 질문</td><td>정확하고 상황을 잘 앎</td><td>선배가 졸업하면 물어볼 수 없고, 자주 묻기 부담스러움</td></tr>
+    <tr><td>ChatGPT, 논문 AI 도구<br><span style="font-size:15px;color:#666">Elicit, SciSpace, NotebookLM 등</span></td><td>빠르고 논문 정리·설명이 쉬움</td><td>우리 연구실 장비와 과거 실험 기록을 모름. 기록을 쌓고 넘겨주는 흐름은 사용자가 직접 만들어야 함</td></tr>
+  </table>
+  <p style="margin-top:16px">→ 차별점: 기록이 <b>따로 정리하지 않아도 쌓이고</b> 연구노트 초안으로 정리되며, 그 기록을 근거로 답하고, 졸업 때 <b>인수인계 문서가 자동으로</b> 만들어짐</p>
+  <span class="no">5</span>
+</section>
+
+<section class="s">
+  <h1>3. LLM 활용 기회</h1><div class="line"></div>
+  <table>
+    <tr><th style="width:21%">단계</th><th style="width:53%">LLM으로 할 수 있는 것</th><th>사용 기술</th></tr>
+    <tr><td>기록 쌓기</td><td>말이나 사진으로 남긴 실험 내용을 조건·결과·실패 원인을 담은 연구노트 초안으로 정리, 본인이 확인 후 저장</td><td>정보 추출, 요약, 문서 생성</td></tr>
+    <tr><td>기록 받아 쓰기</td><td>"작년에 이 장비로 한 실험 조건"처럼 물으면 과거 기록을 근거로 답하고 출처 표시</td><td>RAG, 시맨틱 검색</td></tr>
+    <tr><td>내 조건으로 바꾸기</td><td>선배·논문 조건을 내 장비 기준으로 바꿀 때 필요한 계산을 판단해 계산 코드 실행</td><td>Tool calling</td></tr>
+    <tr><td>넘겨주기</td><td>쌓인 기록으로 장비별 조건표, 실패 사례, 주의사항을 담은 인수인계 문서 작성</td><td>문서 생성, 파인튜닝</td></tr>
+  </table>
+  <h2 style="margin-top:18px">구조: 연구실 인수인계 노트 + 공통 엔진 + 분야 팩</h2>
+  <div class="three">
+    <div class="box" style="border:2px solid #1f4e9c"><b>연구실 인수인계 노트</b> (핵심, 연구실 내부 전용)<br><span style="font-size:17px">보유 장비, 실험 기록, 성공·실패 조건</span></div>
+    <div class="box"><b>공통 엔진</b><br><span style="font-size:17px">검색, 출처 표시, 문서 생성, 체크리스트</span></div>
+    <div class="box"><b>분야 팩</b> (광학, 화학 등 교체)<br><span style="font-size:17px">기록 항목, 용어·단위, 계산 함수</span></div>
+  </div>
+  <p class="note">숫자 계산은 LLM이 아닌 검증된 코드가 담당. 새 분야는 대표 논문 몇 편으로 LLM이 분야 팩 초안을 만들고 사용자가 확인</p>
+  <span class="no">6</span>
+</section>
+
+<section class="s">
+  <h1>4. 활용 사례 (Use Case)</h1><div class="line"></div>
+  <p>A씨가 2년 동안 받는 사람에서 넘겨주는 사람이 되는 과정</p>
+  <div class="flow" style="margin-top:12px">
+    <div class="stage">
+      <h3>① 받기</h3><div class="who">1년차 · 첫 단독 실험 전</div>
+      <div class="box" style="margin:0 0 8px"><pre>선배가 작년에 이 레이저로 한
+실험 조건이랑 실패했던 이유 알려줘.
+우리 레이저는 파장이 조금 달라.</pre></div>
+      <ul><li>선배 기록에서 조건·실패 원인 찾아 출처와 함께 답변</li><li>파장 차이에 맞게 조건 변환 계산</li></ul>
+    </div>
+    <div class="arr">→</div>
+    <div class="stage">
+      <h3>② 쌓기</h3><div class="who">1~2년차 · 실험할 때마다</div>
+      <div class="box" style="margin:0 0 8px"><pre>오늘 노출 시간 30초로 했는데
+효율이 기대보다 낮았어.
+필름은 새로 산 걸로 썼어.</pre></div>
+      <ul><li>말이나 사진만으로 조건, 결과, 원인을 정리해 저장</li><li>빠진 항목(온도 등)을 되물어 보완</li><li>연구노트 초안 작성 → 본인 확인 후 저장</li></ul>
+    </div>
+    <div class="arr">→</div>
+    <div class="stage">
+      <h3>③ 넘겨주기</h3><div class="who">졸업 전 · 후배에게</div>
+      <div class="box" style="margin:0 0 8px"><pre>졸업 전에 후배한테 줄
+인수인계 문서 만들어줘.</pre></div>
+      <ul><li>2년치 기록으로 장비별 조건표, 실패 사례, 주의사항 문서 자동 작성</li><li>다음 신입생은 ①부터 시작</li></ul>
+    </div>
+  </div>
+  <p class="note">같은 흐름을 화학 연구실에서는 화학 분야 팩(시약, 농도, 반응 조건)으로 사용</p>
+  <span class="no">7</span>
+</section>
+
+<section class="s">
+  <h1>5. 기대 효과 및 중요성</h1><div class="line"></div>
+  <div class="three" style="margin-top:10px">
+    <div>
+      <h2>신입생 (받는 사람)</h2>
+      <ul>
+        <li>선배 실험을 혼자 재현하기까지 걸리는 기간 단축</li>
+        <li>같은 실패 반복 감소</li>
+      </ul>
+    </div>
+    <div>
+      <h2>졸업생 (넘겨주는 사람)</h2>
+      <ul>
+        <li>인수인계 문서를 따로 쓰지 않아도 쌓인 기록으로 초안 작성</li>
+        <li>인수인계 문서의 누락 항목 감소</li>
+        <li>졸업 후 후배 연락에 덜 시달림</li>
+      </ul>
+    </div>
+    <div>
+      <h2>교수·연구실 (도입 결정)</h2>
+      <ul>
+        <li>학생이 졸업해도 실험 노하우 유지</li>
+        <li>신입생이 연구에 투입되는 기간 단축</li>
+        <li>과제 실험의 연속성 확보</li>
+      </ul>
+    </div>
+  </div>
+  <div class="box" style="margin-top:22px;border:2px solid #1f4e9c"><p><b>기록할 동기: 어차피 써야 하는 연구노트 정리를 덜어 줌</b><br>실험 내용을 말이나 사진으로 남기면 연구실 양식의 연구노트 초안을 만들고, 본인은 확인·서명만 하면 됨. 매일 쓰는 연구노트가 그대로 인수인계 기록이 됨</p></div>
+  <div class="two" style="margin-top:14px">
+    <div>
+      <h2>핵심 가치</h2>
+      <p>선배의 실험 조건을 받아 내 실험에 맞게 쓰고, 내 기록은 따로 정리하지 않아도 다음 사람에게 넘어가는 것</p>
+    </div>
+    <div>
+      <h2>도입 방식</h2>
+      <p>연구실 단위로 설치하고 데이터는 내부에만 보관. 처음엔 기존 노트·파일을 올려 시작하고, 없으면 첫 사용자의 기록이 첫 데이터가 됨</p>
+    </div>
+  </div>
+  <p class="note" style="margin-top:14px">측정 방법(Step 2~3): 연구노트 정리·답변 정확도, 인수인계 문서의 누락 항목 수, 선배 기록만 보고 실험을 재현하는 데 걸린 시간(사용 전/후), 사용 후 설문</p>
+  <span class="no">8</span>
+</section>
+
+<section class="s">
+  <h1>부록 1. 데이터와 입출력</h1><div class="line"></div>
+  <style>.sm td,.sm th{font-size:16.5px;padding:7px 11px}</style>
+  <h2 style="margin-top:0">무엇을 넣으면 무엇을 주는가</h2>
+  <table class="sm">
+    <tr><th style="width:17%">기능</th><th style="width:34%">입력</th><th style="width:31%">출력</th><th>사용하는 것</th></tr>
+    <tr><td>연구노트 정리</td><td>"노출 30초, 효율 낮음, 새 필름" 같은 말·메모·사진</td><td>조건 표, 결과, 추정 원인이 담긴 연구노트 초안 (빠진 항목은 되물음, 본인 확인 후 저장)</td><td>분야 팩 기록 항목 + LLM</td></tr>
+    <tr><td>기록 받아 쓰기</td><td>"작년에 이 레이저로 한 실험 조건이랑 실패 이유?"</td><td>과거 연구노트를 근거로 한 답변과 출처</td><td>연구노트 검색(RAG)</td></tr>
+    <tr><td>조건 변환</td><td>선배 조건 + 내 장비 정보</td><td>바꿔야 할 값과 계산식</td><td>계산 코드</td></tr>
+    <tr><td>인수인계 문서</td><td>2년치 연구노트</td><td>장비별 조건표, 실패 사례, 주의사항</td><td>연구노트 + LLM</td></tr>
+  </table>
+  <h2>데이터별 역할</h2>
+  <table class="sm">
+    <tr><th style="width:24%">데이터</th><th style="width:17%">제공</th><th>역할</th></tr>
+    <tr><td>ScienceON 국가 R&amp;D 보고서</td><td>KISTI (공공)</td><td><b>검색·평가</b>: 실험 방법·결과가 담긴 보고서를 시험용 "선배 기록"으로 사용<br><b>학습</b>: 보고서에서 LLM으로 메모 형태를 만들어 "메모 → 연구노트" 학습 쌍 생성 (Step 3)</td></tr>
+    <tr><td>연구실 연구노트</td><td>작성자 본인, 구성원</td><td><b>검색·평가·학습</b>: 실제 메모의 약어·누락을 반영. Step 2는 본인 기록, Step 3는 구성원 동의 하에 사용 (외부 공개 안 함)</td></tr>
+    <tr><td>물질안전보건자료(MSDS)</td><td>안전보건공단 (공공)</td><td><b>참고</b>: 인수인계 문서·체크리스트의 안전 항목</td></tr>
+  </table>
+  <span class="no">9</span>
+</section>
+
+<section class="s">
+  <h1>부록 2. 향후 계획</h1><div class="line"></div>
+  <table>
+    <tr><th style="width:21%">단계</th><th>내용</th></tr>
+    <tr><td>Step 1 (현재)</td><td>사용자 정의, 문제 및 LLM 활용 기회 정리</td></tr>
+    <tr><td>Step 2 프로토타입</td><td>범위: 인수인계 핵심 흐름(연구노트 정리 → 검색·답변 → 인수인계 문서 작성), 광학 분야 팩 하나, 기존 LLM 그대로 사용 (학습 없음)<br>데이터: ScienceON R&amp;D 보고서 20~30건 + 작성자 본인 연구노트를 검색 대상으로, 정답 연구노트와 질문 50개를 평가용으로 구성<br>평가: 연구노트 정리 정확도, 답변 정확도와 출처 표시, 인수인계 문서 누락 항목 수</td></tr>
+    <tr><td>Step 3 고도화</td><td>ScienceON 보고서로 만든 "메모 → 연구노트" 학습 쌍 + 연구실 연구노트로 파인튜닝<br>연구실 서버의 오픈소스 모델로 내부 전용 운영<br>조건 변환 계산, MSDS 안전 항목 연동, 화학 분야 팩 자동 생성으로 확장성 검증<br>대학원생 대상 사용 전후 비교</td></tr>
+  </table>
+  <span class="no">10</span>
+</section>
+</body></html>

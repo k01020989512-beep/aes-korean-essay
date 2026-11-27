@@ -1,0 +1,21 @@
+{
+ "id": "N19",
+ "date": "2024-10-29",
+ "experimenter": "박선배",
+ "experiment": "3파장 순차 기록",
+ "laser": "633/532/473 nm",
+ "wavelength_nm": null,
+ "material": null,
+ "material_lot": null,
+ "exposure_time_s": null,
+ "power_mw": null,
+ "beam_ratio": null,
+ "angle_deg": null,
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": null,
+ "efficiency_pct": null,
+ "outcome": "성공",
+ "cause": "다중 기록 시 파장별 노출을 단일 기록의 약 70%로 줄이면 효율 균형",
+ "next_action": "3파장 기준 조건으로 사용"
+}

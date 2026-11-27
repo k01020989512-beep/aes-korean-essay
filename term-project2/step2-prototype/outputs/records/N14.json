@@ -1,0 +1,28 @@
+{
+ "date": "2024-07-11",
+ "experimenter": "박선배",
+ "experiment": "회절 효율 측정",
+ "laser": "미지정",
+ "wavelength_nm": null,
+ "material": "포토폴리머 필름",
+ "material_lot": null,
+ "exposure_time_s": null,
+ "power_mw": null,
+ "beam_ratio": null,
+ "angle_deg": null,
+ "temperature_c": null,
+ "humidity_pct": 47,
+ "post_process": null,
+ "efficiency_pct": 71,
+ "outcome": "성공",
+ "cause": "적절한 습도 조건 하에서 실험을 수행하였음.",
+ "next_action": "습도 조건을 지키면서 다른 변수를 조절해보기",
+ "missing_questions": [
+  "기록 날짜의 연도는 2024년이 맞나요?",
+  "사용한 레이저의 종류는 무엇인가요?",
+  "노출 시간과 빔 출력은 얼마인가요?",
+  "입사각은 어떻게 되었나요?",
+  "후처리 과정은 어떻게 진행되었나요?",
+  "사용한 포토폴리머 필름의 로트 또는 개봉 시기는 무엇인가요?"
+ ]
+}

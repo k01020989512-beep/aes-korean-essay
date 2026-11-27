@@ -1,0 +1,25 @@
+{
+ "date": "2024-09-24",
+ "experimenter": "박선배",
+ "experiment": "회절 효율 측정",
+ "laser": "532nm",
+ "wavelength_nm": 532,
+ "material": "포토폴리머",
+ "material_lot": "새 필름",
+ "exposure_time_s": 20,
+ "power_mw": 5,
+ "beam_ratio": null,
+ "angle_deg": null,
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": null,
+ "efficiency_pct": 70,
+ "outcome": "성공",
+ "cause": "기준파 각도를 변경했음에도 불구하고 회절 효율이 크게 변하지 않았습니다.",
+ "next_action": "기준파와 물체파 각도를 계속 조정하여 최적의 회절 효율을 찾을 것",
+ "missing_questions": [
+  "기준파 각도를 어떻게 변경했는지?",
+  "실험실 온도와 습도는 어떻게 되었는지?",
+  "후처리 과정은 어떻게 진행되었는지?"
+ ]
+}

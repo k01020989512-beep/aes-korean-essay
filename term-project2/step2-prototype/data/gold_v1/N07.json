@@ -1,0 +1,21 @@
+{
+ "id": "N07",
+ "date": "2024-04-18",
+ "experimenter": "박선배",
+ "experiment": "반사형 HOE 기록",
+ "laser": "532 nm DPSS",
+ "wavelength_nm": 532,
+ "material": "포토폴리머 필름(A사)",
+ "material_lot": null,
+ "exposure_time_s": 20,
+ "power_mw": 5,
+ "beam_ratio": "1:1",
+ "angle_deg": null,
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": "UV 경화 안 함",
+ "efficiency_pct": 52,
+ "outcome": "부분 성공",
+ "cause": "UV 경화 생략으로 효율 불안정",
+ "next_action": "UV 경화 2분 반드시"
+}

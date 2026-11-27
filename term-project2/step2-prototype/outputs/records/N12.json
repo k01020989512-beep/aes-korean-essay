@@ -1,0 +1,23 @@
+{
+ "date": "2024-06-13",
+ "experimenter": "박선배",
+ "experiment": "회절 효율 측정",
+ "laser": "473nm",
+ "wavelength_nm": 473,
+ "material": "포토폴리머",
+ "material_lot": null,
+ "exposure_time_s": 12,
+ "power_mw": 3,
+ "beam_ratio": "1:1",
+ "angle_deg": "45/0",
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": "UV2분",
+ "efficiency_pct": 69,
+ "outcome": "성공",
+ "cause": "적절한 노출 시간과 빔 세기로 목표 회절 효율을 달성",
+ "next_action": "다음 실험에서는 동일 조건으로 재현성을 확인",
+ "missing_questions": [
+  "매질 로트 또는 개봉 시기를 확인하세요."
+ ]
+}

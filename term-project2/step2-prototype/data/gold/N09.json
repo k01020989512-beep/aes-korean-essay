@@ -1,0 +1,21 @@
+{
+ "id": "N09",
+ "date": "2024-05-10",
+ "experimenter": "박선배",
+ "experiment": "반사형 HOE 기록",
+ "laser": "633 nm",
+ "wavelength_nm": 633,
+ "material": null,
+ "material_lot": null,
+ "exposure_time_s": 40,
+ "power_mw": null,
+ "beam_ratio": null,
+ "angle_deg": null,
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": null,
+ "efficiency_pct": 55,
+ "outcome": "부분 성공",
+ "cause": null,
+ "next_action": null
+}

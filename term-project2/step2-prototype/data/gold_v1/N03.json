@@ -1,0 +1,21 @@
+{
+ "id": "N03",
+ "date": "2024-03-19",
+ "experimenter": "박선배",
+ "experiment": "반사형 HOE 기록",
+ "laser": "532 nm DPSS",
+ "wavelength_nm": 532,
+ "material": "포토폴리머 필름(A사)",
+ "material_lot": null,
+ "exposure_time_s": 40,
+ "power_mw": 5,
+ "beam_ratio": "1:1",
+ "angle_deg": null,
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": null,
+ "efficiency_pct": 48,
+ "outcome": "부분 성공",
+ "cause": "과노출",
+ "next_action": "20초 유지"
+}

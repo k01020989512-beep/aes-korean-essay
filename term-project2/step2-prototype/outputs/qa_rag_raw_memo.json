@@ -1,0 +1,695 @@
+{
+ "Q01": {
+  "answer": "532 nm에서 레이저 출력은 5mW로 설정하고, 노출 시간은 노출량(출력 x 시간)을 맞추는 것이 핵심입니다. 기록에서 노출 시간은 명시되어 있지 않으나, DE(노출 효율)를 맞추기 위해 노출 시간을 조정하는 것이 중요합니다.",
+  "citations": [
+   "N23"
+  ],
+  "retrieved": [
+   "N23",
+   "N01",
+   "N19",
+   "N22",
+   "N21"
+  ],
+  "correct": false
+ },
+ "Q02": {
+  "answer": "532 nm에서 노출을 40초로 하면 DE 72%를 얻을 수 있을 것으로 예상됩니다.",
+  "citations": [
+   "N02"
+  ],
+  "retrieved": [
+   "N23",
+   "N09",
+   "N03",
+   "N02",
+   "N19"
+  ],
+  "correct": false
+ },
+ "Q03": {
+  "answer": "1:1",
+  "citations": [
+   "N04"
+  ],
+  "retrieved": [
+   "N17",
+   "N13",
+   "N22",
+   "N21",
+   "N04"
+  ],
+  "correct": true
+ },
+ "Q04": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N05",
+   "N17",
+   "N18",
+   "N08",
+   "N13"
+  ],
+  "correct": false
+ },
+ "Q05": {
+  "answer": "10분",
+  "citations": [
+   "N06",
+   "N24"
+  ],
+  "retrieved": [
+   "N06",
+   "N05",
+   "N24",
+   "N13",
+   "N22"
+  ],
+  "correct": true
+ },
+ "Q06": {
+  "answer": "UV 경화를 생략하면 불안정한 결과가 나올 수 있습니다.",
+  "citations": [
+   "N07"
+  ],
+  "retrieved": [
+   "N07",
+   "N10",
+   "N20",
+   "N01",
+   "N12"
+  ],
+  "correct": false
+ },
+ "Q07": {
+  "answer": "2분이면 충분합니다.",
+  "citations": [
+   "N20"
+  ],
+  "retrieved": [
+   "N07",
+   "N10",
+   "N20",
+   "N12",
+   "N01"
+  ],
+  "correct": true
+ },
+ "Q08": {
+  "answer": "633 nm HeNe로 기록할 때의 기준 노출 조건은 50초, 출력功率为10mW，1:1，45/0，UV 2分钟。此时的DE为66%。与532 nm相比，633 nm大约需要2.5倍的曝光量。",
+  "citations": [
+   "N10"
+  ],
+  "retrieved": [
+   "N08",
+   "N19",
+   "N09",
+   "N10",
+   "N21"
+  ],
+  "correct": false
+ },
+ "Q09": {
+  "answer": "2.5배 정도",
+  "citations": [
+   "N10"
+  ],
+  "retrieved": [
+   "N10",
+   "N09",
+   "N19",
+   "N08",
+   "N23"
+  ],
+  "correct": true
+ },
+ "Q10": {
+  "answer": "473 nm에서 12초, 3mW, 1:1 비율로 노출했을 때 DE 69%를 얻었습니다.",
+  "citations": [
+   "N12"
+  ],
+  "retrieved": [
+   "N19",
+   "N18",
+   "N12",
+   "N22",
+   "N11"
+  ],
+  "correct": false
+ },
+ "Q11": {
+  "answer": "473 nm에서 20초 노출 시 DE 41%로 과노광 느낌.",
+  "citations": [
+   "N11"
+  ],
+  "retrieved": [
+   "N11",
+   "N12",
+   "N19",
+   "N18",
+   "N23"
+  ],
+  "correct": false
+ },
+ "Q12": {
+  "answer": "습도 60 넘으면 기록하지 말 것",
+  "citations": [
+   "N14"
+  ],
+  "retrieved": [
+   "N14",
+   "N13",
+   "N20",
+   "N02",
+   "N24"
+  ],
+  "correct": true
+ },
+ "Q13": {
+  "answer": "습도 영향으로 DE가 44%로 떨어졌는데, 기록에서 해결 방법은 언급되어 있지 않습니다.",
+  "citations": [
+   "N13"
+  ],
+  "retrieved": [
+   "N13",
+   "N16",
+   "N03",
+   "N17",
+   "N23"
+  ],
+  "correct": false
+ },
+ "Q14": {
+  "answer": "필름은 개봉 후 3개월 내에 사용해야 합니다. 개봉 3개월过后3个月，胶片的效率会下降。",
+  "citations": [
+   "N16"
+  ],
+  "retrieved": [
+   "N16",
+   "N15",
+   "N18",
+   "N08",
+   "N13"
+  ],
+  "correct": true
+ },
+ "Q15": {
+  "answer": "DE 50%",
+  "citations": [
+   "N15"
+  ],
+  "retrieved": [
+   "N16",
+   "N15",
+   "N17",
+   "N08",
+   "N18"
+  ],
+  "correct": true
+ },
+ "Q16": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N17",
+   "N21",
+   "N15",
+   "N16",
+   "N13"
+  ],
+  "correct": false
+ },
+ "Q17": {
+  "answer": "기준 조건을 그대로 사용하면 각 파장별 노출 시간이 불균형이 될 수 있으며, 특히 마지막 파장의 DE 값이 낮게 나올 수 있습니다.",
+  "citations": [
+   "N18",
+   "N19"
+  ],
+  "retrieved": [
+   "N18",
+   "N13",
+   "N19",
+   "N22",
+   "N21"
+  ],
+  "correct": false
+ },
+ "Q18": {
+  "answer": "633 35s/532 14s/473 9s",
+  "citations": [
+   "N19"
+  ],
+  "retrieved": [
+   "N19",
+   "N18",
+   "N23",
+   "N17",
+   "N05"
+  ],
+  "correct": true
+ },
+ "Q19": {
+  "answer": "약 70%",
+  "citations": [
+   "N19"
+  ],
+  "retrieved": [
+   "N19",
+   "N17",
+   "N18",
+   "N05",
+   "N10"
+  ],
+  "correct": true
+ },
+ "Q20": {
+  "answer": "온도 22-24도로 맞추면 될듯",
+  "citations": [
+   "N21"
+  ],
+  "retrieved": [
+   "N21",
+   "N24",
+   "N02",
+   "N17",
+   "N05"
+  ],
+  "correct": true
+ },
+ "Q21": {
+  "answer": "약간 떨어짐",
+  "citations": [
+   "N21"
+  ],
+  "retrieved": [
+   "N21",
+   "N17",
+   "N14",
+   "N02",
+   "N08"
+  ],
+  "correct": false
+ },
+ "Q22": {
+  "answer": "레이저 출력이 떨어졌을 때는 노출 시간을 늘리는 방법으로 보정했습니다. 예를 들어, 532nm 레이저의 경우 26초에서 40초로 노출 시간을 늘렸습니다 (N03).",
+  "citations": [
+   "N03"
+  ],
+  "retrieved": [
+   "N23",
+   "N10",
+   "N03",
+   "N21",
+   "N16"
+  ],
+  "correct": true
+ },
+ "Q23": {
+  "answer": "노출량(출력×時間) 맞추는게 핵심",
+  "citations": [
+   "N23"
+  ],
+  "retrieved": [
+   "N23",
+   "N19",
+   "N02",
+   "N16",
+   "N04"
+  ],
+  "correct": false
+ },
+ "Q24": {
+  "answer": "532 nm 기준으로 얻은 회절 효율은 보통 72% 정도입니다.",
+  "citations": [
+   "N22",
+   "N16",
+   "N20"
+  ],
+  "retrieved": [
+   "N17",
+   "N22",
+   "N21",
+   "N16",
+   "N20"
+  ],
+  "correct": true
+ },
+ "Q25": {
+  "answer": "532nm, 20s, 5mW, 1:1, 45/0, 새필름, UV2분, 습도50%, 온도23℃, 테이블 10분 대기 후, DE 72%",
+  "citations": [
+   "N24"
+  ],
+  "retrieved": [
+   "N24",
+   "N18",
+   "N02",
+   "N13",
+   "N05"
+  ],
+  "correct": true
+ },
+ "Q26": {
+  "answer": "노광 시간이 짧아 보입니다. 기록 N01에 따르면 10초 노광 후 DE 31%로 노광이 부족한 것 같아서 다음 실험에서는 노광 시간을 늘려보라고 기록되어 있습니다.",
+  "citations": [
+   "N01"
+  ],
+  "retrieved": [
+   "N01",
+   "N17",
+   "N11",
+   "N05",
+   "N08"
+  ],
+  "correct": true
+ },
+ "Q27": {
+  "answer": "테이블 띄우고 10분 기다렸다 찍으면서 에어컨을 끈 것이 좋을 것 같습니다.",
+  "citations": [
+   "N06"
+  ],
+  "retrieved": [
+   "N05",
+   "N06",
+   "N17",
+   "N18",
+   "N08"
+  ],
+  "correct": false
+ },
+ "Q28": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N08",
+   "N17",
+   "N09",
+   "N10",
+   "N19"
+  ],
+  "correct": false
+ },
+ "Q29": {
+  "answer": "냉장보관+3개월내 사용",
+  "citations": [
+   "N16"
+  ],
+  "retrieved": [
+   "N15",
+   "N08",
+   "N16",
+   "N24",
+   "N01"
+  ],
+  "correct": false
+ },
+ "Q30": {
+  "answer": "기록 각도는 50도로 설정했습니다.",
+  "citations": [
+   "N17"
+  ],
+  "retrieved": [
+   "N17",
+   "N23",
+   "N05",
+   "N18",
+   "N08"
+  ],
+  "correct": false
+ },
+ "Q31": {
+  "answer": "과노출의 징후는 [N11]에서 확인되었습니다. 6/11일 실험에서 20초 동안 진행한 결과 DE 41%로 과노광 느낌을 받았습니다.",
+  "citations": [
+   "N11"
+  ],
+  "retrieved": [
+   "N11",
+   "N03",
+   "N19",
+   "N23",
+   "N05"
+  ],
+  "correct": false
+ },
+ "Q32": {
+  "answer": "3파장 순차기록 시도(N18)에서 마지막 473nm의 DE가 22%밖에 되지 않았습니다. 원인은 기록에 명시되어 있지 않으나, 다른 조건이 동일한 상태에서만 실험을 진행했으므로 필름 상태나 조건 변화가 아닌 다른 요인에 의해 발생할 가능성이 있습니다.",
+  "citations": [
+   "N18"
+  ],
+  "retrieved": [
+   "N16",
+   "N17",
+   "N18",
+   "N05",
+   "N13"
+  ],
+  "correct": false
+ },
+ "Q33": {
+  "answer": "UV 경화 시간을 5분으로 늘리면 2분과 큰 차이가 없으므로 효과는 없어 보인다.",
+  "citations": [
+   "N20"
+  ],
+  "retrieved": [
+   "N20",
+   "N07",
+   "N10",
+   "N01",
+   "N16"
+  ],
+  "correct": false
+ },
+ "Q34": {
+  "answer": "DE 44%",
+  "citations": [
+   "N13"
+  ],
+  "retrieved": [
+   "N13",
+   "N14",
+   "N07",
+   "N02",
+   "N08"
+  ],
+  "correct": false
+ },
+ "Q35": {
+  "answer": "습도가 실험 결과에 큰 영향을 미친다.",
+  "citations": [
+   "N13"
+  ],
+  "retrieved": [
+   "N24",
+   "N17",
+   "N02",
+   "N16",
+   "N13"
+  ],
+  "correct": false
+ },
+ "Q36": {
+  "answer": "2024년 8월 실험에서 얻은 교훈은 개봉 3개월 넘은 필름은 효율이 떨어진다는 점이다. 따라서 새필름을 사용하는 것이 좋으며, 필름은 냉장보관 후 3개월 내에 사용하는 것이 권장된다.",
+  "citations": [
+   "N16"
+  ],
+  "retrieved": [
+   "N15",
+   "N24",
+   "N16",
+   "N17",
+   "N02"
+  ],
+  "correct": false
+ },
+ "Q37": {
+  "answer": "473 nm의 노출을 줄여야 하는 이유는 기록 N11에서 20초 동안 노출했을 때 과노광 느낌이 들었기 때문입니다. 따라서 노출을 줄여야 균형을 맞출 수 있습니다.",
+  "citations": [
+   "N11"
+  ],
+  "retrieved": [
+   "N19",
+   "N12",
+   "N11",
+   "N18",
+   "N23"
+  ],
+  "correct": false
+ },
+ "Q38": {
+  "answer": "633 nm는 532 nm의 약 2.5배 노광 시간이 필요하다는 점에서 노출을 늘려야 한다.",
+  "citations": [
+   "N10"
+  ],
+  "retrieved": [
+   "N09",
+   "N10",
+   "N19",
+   "N08",
+   "N23"
+  ],
+  "correct": false
+ },
+ "Q39": {
+  "answer": "레이저 출력은 설정된 출력과 일치하는지 확인하기 위해 노출 직후 즉시 측정해야 한다.",
+  "citations": [
+   "N23"
+  ],
+  "retrieved": [
+   "N23",
+   "N07",
+   "N10",
+   "N13",
+   "N16"
+  ],
+  "correct": false
+ },
+ "Q40": {
+  "answer": "70%",
+  "citations": [
+   "N23"
+  ],
+  "retrieved": [
+   "N23",
+   "N17",
+   "N10",
+   "N22",
+   "N04"
+  ],
+  "correct": false
+ },
+ "Q41": {
+  "answer": "온도가 낮을 때는 히터를 사용하여 온도를 22-24도로 맞추는 것이 필요합니다.",
+  "citations": [
+   "N21"
+  ],
+  "retrieved": [
+   "N21",
+   "N13",
+   "N08",
+   "N18",
+   "N04"
+  ],
+  "correct": true
+ },
+ "Q42": {
+  "answer": "633→532→473",
+  "citations": [
+   "N18"
+  ],
+  "retrieved": [
+   "N18",
+   "N19",
+   "N17",
+   "N05",
+   "N08"
+  ],
+  "correct": true
+ },
+ "Q43": {
+  "answer": "633 파장의 효율은 48%, 532 파장의 효율은 51%, 473 파장의 효율은 46%.",
+  "citations": [
+   "N19"
+  ],
+  "retrieved": [
+   "N19",
+   "N18",
+   "N17",
+   "N16",
+   "N02"
+  ],
+  "correct": true
+ },
+ "Q44": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N04",
+   "N17",
+   "N08",
+   "N16",
+   "N02"
+  ],
+  "correct": false
+ },
+ "Q45": {
+  "answer": "기준 조건에서 온도는 23도, 습도는 45%입니다.",
+  "citations": [
+   "N02"
+  ],
+  "retrieved": [
+   "N22",
+   "N21",
+   "N02",
+   "N13",
+   "N14"
+  ],
+  "correct": true
+ },
+ "Q46": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N09",
+   "N19",
+   "N10",
+   "N17",
+   "N03"
+  ],
+  "correct": false
+ },
+ "Q47": {
+  "answer": "기록 후 바로 측정하면 안 되는 경우는 에어컨이 켜져 있는 상태에서 테이블을 띄우고 바로 측정한 경우입니다.",
+  "citations": [
+   "N05"
+  ],
+  "retrieved": [
+   "N07",
+   "N05",
+   "N17",
+   "N18",
+   "N23"
+  ],
+  "correct": false
+ },
+ "Q48": {
+  "answer": "532nm, 20s, 5mW, 1:1, 45/0, 새필름, UV2분, 습도 50, 온도 23",
+  "citations": [
+   "N24"
+  ],
+  "retrieved": [
+   "N22",
+   "N21",
+   "N24",
+   "N13",
+   "N02"
+  ],
+  "correct": false
+ },
+ "Q49": {
+  "answer": "532nm 레이저",
+  "citations": [
+   "N02",
+   "N11"
+  ],
+  "retrieved": [
+   "N23",
+   "N02",
+   "N13",
+   "N22",
+   "N11"
+  ],
+  "correct": false
+ },
+ "Q50": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N16",
+   "N08",
+   "N18",
+   "N13",
+   "N14"
+  ],
+  "correct": false
+ }
+}

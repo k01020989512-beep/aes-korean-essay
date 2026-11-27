@@ -1,0 +1,26 @@
+{
+ "date": "2024-12-03",
+ "experimenter": "박선배",
+ "experiment": "회절 효율 측정",
+ "laser": "532nm",
+ "wavelength_nm": 532,
+ "material": "포토폴리머",
+ "material_lot": "새 필름",
+ "exposure_time_s": null,
+ "power_mw": null,
+ "beam_ratio": null,
+ "angle_deg": null,
+ "temperature_c": 18,
+ "humidity_pct": null,
+ "post_process": null,
+ "efficiency_pct": 63,
+ "outcome": "부분 성공",
+ "cause": "기준파의 DE가 약간 떨어짐. 히터로 온도를 조절하면 개선될 수 있음.",
+ "next_action": "히터를 사용하여 실험실 온도를 22-24°C로 조절",
+ "missing_questions": [
+  "노출 시간은 얼마였습니까?",
+  "빔 세기 비는 어떻게 되었습니까?",
+  "입사각은 얼마나 되었습니까?",
+  "후처리 과정은 어떻게 진행되었습니까?"
+ ]
+}

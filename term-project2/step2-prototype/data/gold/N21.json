@@ -1,0 +1,21 @@
+{
+ "id": "N21",
+ "date": "2024-12-03",
+ "experimenter": "박선배",
+ "experiment": "반사형 HOE 기록",
+ "laser": "532 nm",
+ "wavelength_nm": 532,
+ "material": null,
+ "material_lot": null,
+ "exposure_time_s": null,
+ "power_mw": null,
+ "beam_ratio": null,
+ "angle_deg": null,
+ "temperature_c": 18,
+ "humidity_pct": null,
+ "post_process": null,
+ "efficiency_pct": 63,
+ "outcome": "부분 성공",
+ "cause": "낮은 온도(18°C)에서 효율 소폭 저하",
+ "next_action": "실험실 온도 22~24°C 유지"
+}

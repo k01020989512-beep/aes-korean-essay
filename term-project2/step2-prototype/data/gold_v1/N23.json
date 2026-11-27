@@ -1,0 +1,21 @@
+{
+ "id": "N23",
+ "date": "2025-01-14",
+ "experimenter": "박선배",
+ "experiment": "반사형 HOE 기록",
+ "laser": "532 nm DPSS",
+ "wavelength_nm": 532,
+ "material": "포토폴리머 필름(A사)",
+ "material_lot": null,
+ "exposure_time_s": 26,
+ "power_mw": 3.8,
+ "beam_ratio": "1:1",
+ "angle_deg": null,
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": null,
+ "efficiency_pct": 70,
+ "outcome": "성공",
+ "cause": "출력 저하를 노출 시간으로 보정, 노출량(출력×시간) 일정 유지가 핵심",
+ "next_action": "레이저 출력 매번 측정"
+}

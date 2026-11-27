@@ -1,0 +1,24 @@
+{
+ "date": "2024-04-18",
+ "experimenter": "박선배",
+ "experiment": "회절 효율 측정",
+ "laser": null,
+ "wavelength_nm": null,
+ "material": "포토폴리머 필름",
+ "material_lot": null,
+ "exposure_time_s": null,
+ "power_mw": null,
+ "beam_ratio": null,
+ "angle_deg": null,
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": "UV 경화",
+ "efficiency_pct": 68,
+ "outcome": "부분 성공",
+ "cause": "UV 경화 후 재측정 시 DE가 떨어짐",
+ "next_action": "UV 경화 후 재측정 필요",
+ "missing_questions": [
+  "UV 경화 시간은 얼마나 되었나요?",
+  "기록 파일 날짜가 2024년이지만, 실험 날짜는 4월 18일로 표기되어 있습니다. 실험 날짜는 언제인가요?"
+ ]
+}

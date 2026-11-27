@@ -1,0 +1,50 @@
+{"qid": "Q01", "question": "532 nm로 반사형 HOE를 기록할 때 기준 노출 시간과 출력은?", "answer": "20초, 5 mW", "sources": ["N02", "N24"]}
+{"qid": "Q02", "question": "532 nm에서 노출을 40초로 하면 어떻게 되나?", "answer": "과노출로 효율이 48%로 떨어짐", "sources": ["N03"]}
+{"qid": "Q03", "question": "물체파와 기준파 빔 세기 비는 얼마로 해야 하나?", "answer": "1:1 (1:3은 39%로 낮음)", "sources": ["N04"]}
+{"qid": "Q04", "question": "기록 직전에 줄무늬가 뭉개져 실패했던 원인은?", "answer": "광학 테이블을 띄운 직후 기록하고 에어컨 진동이 있었음", "sources": ["N05"]}
+{"qid": "Q05", "question": "광학 테이블을 띄운 뒤 얼마나 기다려야 하나?", "answer": "10분", "sources": ["N06"]}
+{"qid": "Q06", "question": "UV 경화를 생략하면 어떤 문제가 생기나?", "answer": "효율이 불안정해 다음날 52%로 떨어짐", "sources": ["N07"]}
+{"qid": "Q07", "question": "UV 경화는 몇 분 해야 하나?", "answer": "2분 (5분과 차이 없음)", "sources": ["N20", "N02"]}
+{"qid": "Q08", "question": "633 nm HeNe로 기록할 때 기준 노출 조건은?", "answer": "50초, 10 mW, R:O 1:1", "sources": ["N10"]}
+{"qid": "Q09", "question": "633 nm는 532 nm 대비 노출을 얼마나 더 줘야 하나?", "answer": "약 2.5배", "sources": ["N10"]}
+{"qid": "Q10", "question": "473 nm로 기록할 때 기준 노출 조건은?", "answer": "12초, 3 mW", "sources": ["N12"]}
+{"qid": "Q11", "question": "473 nm에서 20초 노출하면 어떻게 되나?", "answer": "과노출로 효율 41%", "sources": ["N11"]}
+{"qid": "Q12", "question": "습도가 몇 % 이상이면 기록을 피해야 하나?", "answer": "60%", "sources": ["N14"]}
+{"qid": "Q13", "question": "장마철에 효율이 떨어졌을 때 어떻게 해결했나?", "answer": "제습기로 습도를 47%까지 낮춰 71% 회복", "sources": ["N14", "N13"]}
+{"qid": "Q14", "question": "필름은 개봉 후 얼마 안에 써야 하나?", "answer": "3개월 이내, 냉장 보관", "sources": ["N16"]}
+{"qid": "Q15", "question": "개봉 4개월 된 필름으로 기록했을 때 효율은?", "answer": "50%", "sources": ["N15"]}
+{"qid": "Q16", "question": "기준파 각도를 50도로 바꾸면 효율이 달라지나?", "answer": "크게 달라지지 않음(70%), 재생 회절각만 바뀜", "sources": ["N17"]}
+{"qid": "Q17", "question": "3파장 순차 기록에서 기준 조건을 그대로 쓰면 어떤 문제가 있나?", "answer": "마지막 473 nm 효율이 22%로 낮음", "sources": ["N18"]}
+{"qid": "Q18", "question": "3파장 순차 기록 시 파장별 노출 시간은?", "answer": "633 35초, 532 14초, 473 9초", "sources": ["N19"]}
+{"qid": "Q19", "question": "다중 파장 기록 시 노출은 단일 기록의 몇 % 정도로 줄이나?", "answer": "약 70%", "sources": ["N19"]}
+{"qid": "Q20", "question": "실험실 온도는 몇 도로 맞춰야 하나?", "answer": "22~24°C", "sources": ["N21", "N22"]}
+{"qid": "Q21", "question": "온도 18도에서 기록하면 효율은?", "answer": "63%로 소폭 저하", "sources": ["N21"]}
+{"qid": "Q22", "question": "레이저 출력이 떨어졌을 때 어떻게 보정했나?", "answer": "노출 시간을 26초로 늘려 노출량을 맞춤", "sources": ["N23"]}
+{"qid": "Q23", "question": "노출 조건에서 핵심적으로 일정하게 맞춰야 하는 것은?", "answer": "노출량(출력×시간)", "sources": ["N23"]}
+{"qid": "Q24", "question": "532 nm 기준 조건으로 얻은 회절 효율은 보통 몇 %인가?", "answer": "약 72%", "sources": ["N02", "N24", "N22"]}
+{"qid": "Q25", "question": "졸업 전 마지막 재현 실험의 조건은?", "answer": "532 20초 5 mW 1:1 45/0 새 필름 UV 2분 습도 50 온도 23 테이블 10분 대기, DE 72%", "sources": ["N24"]}
+{"qid": "Q26", "question": "처음 HOE 기록 때 효율이 낮았던 이유는?", "answer": "노출 부족(10초)", "sources": ["N01"]}
+{"qid": "Q27", "question": "기록 전에 에어컨은 어떻게 해야 하나?", "answer": "끔 (진동 원인)", "sources": ["N05", "N06"]}
+{"qid": "Q28", "question": "633 nm에서 20초 노출했을 때 효율은?", "answer": "18%", "sources": ["N08"]}
+{"qid": "Q29", "question": "필름 보관 방법은?", "answer": "냉장 보관", "sources": ["N16"]}
+{"qid": "Q30", "question": "기록 각도는 어떻게 설정했나?", "answer": "기준파 45도, 물체파 0도", "sources": ["N02", "N06", "N24"]}
+{"qid": "Q31", "question": "과노출의 징후는 어떤 실험에서 확인됐나?", "answer": "532 40초(48%), 473 20초(41%)", "sources": ["N03", "N11"]}
+{"qid": "Q32", "question": "효율이 가장 낮았던 실험과 원인은?", "answer": "4/2 기록, 5%, 진동", "sources": ["N05"]}
+{"qid": "Q33", "question": "UV 경화를 5분으로 늘리면 효과가 있나?", "answer": "없음, 2분과 동일", "sources": ["N20"]}
+{"qid": "Q34", "question": "습도 68%에서 기록한 결과는?", "answer": "효율 44%", "sources": ["N13"]}
+{"qid": "Q35", "question": "2024년 7월 실험에서 얻은 교훈은?", "answer": "습도 60% 이하에서만 기록", "sources": ["N14"]}
+{"qid": "Q36", "question": "2024년 8월 실험에서 얻은 교훈은?", "answer": "필름은 개봉 후 3개월 내 사용, 냉장 보관", "sources": ["N16"]}
+{"qid": "Q37", "question": "473 nm는 왜 노출을 줄여야 하나?", "answer": "청색에서 필름 감도가 높아 과노출되기 쉬움", "sources": ["N11", "N12"]}
+{"qid": "Q38", "question": "633 nm는 왜 노출을 늘려야 하나?", "answer": "적색에서 필름 감도가 낮음", "sources": ["N08", "N10"]}
+{"qid": "Q39", "question": "레이저 출력은 언제 측정해야 하나?", "answer": "매번 (설정값과 실제가 다를 수 있음)", "sources": ["N23"]}
+{"qid": "Q40", "question": "532 nm 설정 5 mW일 때 실제 출력이 3.8 mW였던 때 효율은?", "answer": "노출 26초로 보정해 70%", "sources": ["N23"]}
+{"qid": "Q41", "question": "겨울철에 주의할 점은?", "answer": "온도가 낮으면 효율이 떨어지므로 히터로 22~24°C 유지", "sources": ["N21", "N22"]}
+{"qid": "Q42", "question": "3파장 순차 기록 시 기록 순서는?", "answer": "633 → 532 → 473", "sources": ["N18", "N19"]}
+{"qid": "Q43", "question": "3파장 균형 조건에서 각 파장 효율은?", "answer": "633 48%, 532 51%, 473 46%", "sources": ["N19"]}
+{"qid": "Q44", "question": "빔 비 1:3에서 효율이 낮은 이유는?", "answer": "빔 세기 불균형으로 간섭 대비 저하", "sources": ["N04"]}
+{"qid": "Q45", "question": "기준 조건에서 습도와 온도는?", "answer": "습도 45~50%, 온도 23°C", "sources": ["N02", "N24"]}
+{"qid": "Q46", "question": "633 nm 40초 노출 시 효율은?", "answer": "55%", "sources": ["N09"]}
+{"qid": "Q47", "question": "기록 후 바로 측정하면 안 되는 경우는?", "answer": "UV 경화를 안 했을 때 (효율이 변함)", "sources": ["N07"]}
+{"qid": "Q48", "question": "선배가 졸업 전에 후배에게 전달하려 한 기준 조건은?", "answer": "532 20초 5 mW 1:1 45/0 등 N24 조건", "sources": ["N24"]}
+{"qid": "Q49", "question": "이 연구실에서 쓰는 레이저 종류는?", "answer": "532 nm DPSS, 633 nm HeNe, 473 nm DPSS", "sources": ["N02", "N10", "N12"]}
+{"qid": "Q50", "question": "기록에 사용한 매질은?", "answer": "포토폴리머 필름(A사)", "sources": ["N01"]}

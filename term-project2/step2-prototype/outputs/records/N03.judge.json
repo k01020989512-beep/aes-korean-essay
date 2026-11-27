@@ -1,0 +1,11 @@
+{
+ "experimenter": false,
+ "experiment": false,
+ "laser": true,
+ "material": false,
+ "material_lot": false,
+ "angle_deg": false,
+ "post_process": false,
+ "cause": true,
+ "next_action": true
+}

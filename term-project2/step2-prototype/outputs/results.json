@@ -1,0 +1,72 @@
+{
+ "structure": {
+  "fact_field_accuracy": 0.8527777777777777,
+  "hallucination_rate": 0.1111111111111111,
+  "miss_rate": 0.013888888888888888,
+  "per_field": {
+   "wavelength_nm": 0.917,
+   "exposure_time_s": 0.917,
+   "power_mw": 1.0,
+   "temperature_c": 1.0,
+   "humidity_pct": 1.0,
+   "efficiency_pct": 0.917,
+   "date": 1.0,
+   "outcome": 0.917,
+   "beam_ratio": 0.708,
+   "experimenter": 1.0,
+   "laser": 0.75,
+   "material": 0.25,
+   "material_lot": 0.583,
+   "angle_deg": 0.875,
+   "post_process": 0.958
+  },
+  "narrative_bigram_f1": {
+   "experiment": 0.161,
+   "cause": 0.177,
+   "next_action": 0.196
+  },
+  "asked_when_required_missing": "21/21"
+ },
+ "qa": {
+  "closed_book": {
+   "accuracy": 0.04,
+   "recall@5": null,
+   "cites_gold_source": null
+  },
+  "rag_raw_memo": {
+   "accuracy": 0.36,
+   "recall@5": 0.92,
+   "cites_gold_source": 0.74
+  },
+  "rag_structured": {
+   "accuracy": 0.3,
+   "recall@5": 0.88,
+   "cites_gold_source": 0.62
+  },
+  "rag_structured_plus_memo": {
+   "accuracy": 0.42,
+   "recall@5": 0.92,
+   "cites_gold_source": 0.8
+  }
+ },
+ "handover": {
+  "from_structured_notes": {
+   "items_with_source": 1.0,
+   "invalid_source_ids": [],
+   "checklist_coverage_llm_judge_UNRELIABLE": 1.0,
+   "checklist_score_manual": "4/12"
+  },
+  "from_raw_memos": {
+   "items_with_source": 1.0,
+   "invalid_source_ids": [],
+   "checklist_coverage_llm_judge_UNRELIABLE": 1.0,
+   "checklist_score_manual": "8/12"
+  },
+  "from_digest": {
+   "items_with_source": 1.0,
+   "invalid_source_ids": [],
+   "checklist_coverage_llm_judge_UNRELIABLE": 1.0,
+   "checklist_score_manual": "9/12"
+  }
+ }
+}

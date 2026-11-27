@@ -1,0 +1,21 @@
+{
+ "id": "N13",
+ "date": "2024-07-09",
+ "experimenter": "박선배",
+ "experiment": "반사형 HOE 기록",
+ "laser": "532 nm DPSS",
+ "wavelength_nm": 532,
+ "material": "포토폴리머 필름(A사)",
+ "material_lot": null,
+ "exposure_time_s": 20,
+ "power_mw": 5,
+ "beam_ratio": "1:1",
+ "angle_deg": null,
+ "temperature_c": null,
+ "humidity_pct": 68,
+ "post_process": null,
+ "efficiency_pct": 44,
+ "outcome": "부분 성공",
+ "cause": "높은 습도 의심",
+ "next_action": "습도 낮춘 뒤 재시도"
+}

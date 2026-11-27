@@ -1,0 +1,21 @@
+{
+ "id": "N12",
+ "date": "2024-06-13",
+ "experimenter": "박선배",
+ "experiment": "반사형 HOE 기록",
+ "laser": "473 nm",
+ "wavelength_nm": 473,
+ "material": null,
+ "material_lot": null,
+ "exposure_time_s": 12,
+ "power_mw": 3,
+ "beam_ratio": "1:1",
+ "angle_deg": "기준파 45 / 물체파 0",
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": "UV 경화 2분",
+ "efficiency_pct": 69,
+ "outcome": "성공",
+ "cause": "청색은 짧은 노출이 적정",
+ "next_action": "473 기준 조건으로 사용"
+}

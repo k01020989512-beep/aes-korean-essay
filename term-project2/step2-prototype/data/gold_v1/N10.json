@@ -1,0 +1,21 @@
+{
+ "id": "N10",
+ "date": "2024-05-14",
+ "experimenter": "박선배",
+ "experiment": "반사형 HOE 기록",
+ "laser": "633 nm HeNe",
+ "wavelength_nm": 633,
+ "material": "포토폴리머 필름(A사)",
+ "material_lot": null,
+ "exposure_time_s": 50,
+ "power_mw": 10,
+ "beam_ratio": "1:1",
+ "angle_deg": "기준파 45 / 물체파 0",
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": "UV 경화 2분",
+ "efficiency_pct": 66,
+ "outcome": "성공",
+ "cause": "적색은 532 대비 약 2.5배 노출 필요",
+ "next_action": "633 기준 조건으로 사용"
+}

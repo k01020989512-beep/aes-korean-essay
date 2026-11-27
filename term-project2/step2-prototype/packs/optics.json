@@ -1,0 +1,31 @@
+{
+  "name": "optics",
+  "description": "홀로그래픽 광학소자(HOE) 기록·측정 실험용 분야 팩",
+  "fields": [
+    {"key": "date", "type": "string", "desc": "실험 날짜 (YYYY-MM-DD)", "required": true},
+    {"key": "experimenter", "type": "string", "desc": "실험자 이름", "required": true},
+    {"key": "experiment", "type": "string", "desc": "실험 종류 (예: 반사형 HOE 기록, 회절 효율 측정)", "required": true},
+    {"key": "laser", "type": "string", "desc": "사용 레이저 이름 또는 종류", "required": true},
+    {"key": "wavelength_nm", "type": "number", "desc": "기록 파장 (nm)", "required": true},
+    {"key": "material", "type": "string", "desc": "기록 매질 (예: 포토폴리머 필름 제품명)", "required": true},
+    {"key": "material_lot", "type": "string", "desc": "매질 로트 또는 개봉 시기 (예: 새 필름, 3개월 된 필름)", "required": false},
+    {"key": "exposure_time_s", "type": "number", "desc": "노출 시간 (초)", "required": true},
+    {"key": "power_mw", "type": "number", "desc": "빔 출력 (mW)", "required": false},
+    {"key": "beam_ratio", "type": "string", "desc": "물체파:기준파 빔 세기 비 (예: 1:1)", "required": false},
+    {"key": "angle_deg", "type": "string", "desc": "기록 빔 입사각 (도, 예: 기준파 45 / 물체파 0)", "required": false},
+    {"key": "temperature_c", "type": "number", "desc": "실험실 온도 (°C)", "required": false},
+    {"key": "humidity_pct", "type": "number", "desc": "실험실 습도 (%)", "required": false},
+    {"key": "post_process", "type": "string", "desc": "후처리 (예: UV 경화 시간, 베이킹)", "required": false},
+    {"key": "efficiency_pct", "type": "number", "desc": "측정한 회절 효율 (%)", "required": false},
+    {"key": "outcome", "type": "string", "enum": ["성공", "부분 성공", "실패", "미정"], "desc": "결과 판정", "required": true},
+    {"key": "cause", "type": "string", "desc": "결과의 원인 또는 추정 원인", "required": false},
+    {"key": "next_action", "type": "string", "desc": "다음 실험에서 바꿀 점", "required": false}
+  ],
+  "glossary": {
+    "HOE": "홀로그래픽 광학소자",
+    "DE": "회절 효율 (diffraction efficiency)",
+    "R:O": "기준파:물체파 빔 세기 비",
+    "PP": "포토폴리머",
+    "노광": "노출 (exposure)"
+  }
+}

@@ -1,0 +1,21 @@
+{
+ "id": "N04",
+ "date": "2024-03-26",
+ "experimenter": "박선배",
+ "experiment": "반사형 HOE 기록",
+ "laser": "532 nm DPSS",
+ "wavelength_nm": 532,
+ "material": "포토폴리머 필름(A사)",
+ "material_lot": null,
+ "exposure_time_s": 20,
+ "power_mw": 5,
+ "beam_ratio": "1:3",
+ "angle_deg": null,
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": null,
+ "efficiency_pct": 39,
+ "outcome": "부분 성공",
+ "cause": "빔 세기 비 불균형으로 간섭 대비 저하",
+ "next_action": "R:O 1:1 유지"
+}

@@ -1,0 +1,24 @@
+{
+ "date": "2024-03-19",
+ "experimenter": "박선배",
+ "experiment": "회절 효율 측정",
+ "laser": "532nm",
+ "wavelength_nm": 532,
+ "material": "PP",
+ "material_lot": null,
+ "exposure_time_s": 40,
+ "power_mw": 5,
+ "beam_ratio": "1:1",
+ "angle_deg": null,
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": null,
+ "efficiency_pct": 48,
+ "outcome": "부분 성공",
+ "cause": "과노광인듯",
+ "next_action": "노출 시간을 20초로 줄여보기",
+ "missing_questions": [
+  "노출 시간 20초가 적절한지 확인하기 위해 필요한 후처리 단계는?",
+  "실험실의 온도와 습도는 어떻게 되었나요?"
+ ]
+}

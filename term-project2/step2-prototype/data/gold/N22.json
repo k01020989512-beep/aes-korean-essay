@@ -1,0 +1,21 @@
+{
+ "id": "N22",
+ "date": "2024-12-05",
+ "experimenter": "박선배",
+ "experiment": "반사형 HOE 기록",
+ "laser": "532 nm",
+ "wavelength_nm": 532,
+ "material": null,
+ "material_lot": null,
+ "exposure_time_s": null,
+ "power_mw": null,
+ "beam_ratio": null,
+ "angle_deg": null,
+ "temperature_c": 23,
+ "humidity_pct": null,
+ "post_process": null,
+ "efficiency_pct": 72,
+ "outcome": "성공",
+ "cause": "온도 23°C에서 정상 효율",
+ "next_action": null
+}

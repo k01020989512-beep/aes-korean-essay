@@ -1,0 +1,24 @@
+{
+ "date": "2024-08-22",
+ "experimenter": "박선배",
+ "experiment": "회절 효율 측정",
+ "laser": null,
+ "wavelength_nm": null,
+ "material": "포토폴리머 필름",
+ "material_lot": "새 필름",
+ "exposure_time_s": null,
+ "power_mw": null,
+ "beam_ratio": null,
+ "angle_deg": null,
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": null,
+ "efficiency_pct": 73,
+ "outcome": "성공",
+ "cause": "개봉 3개월 넘은 필름은 효율 떨어짐",
+ "next_action": "냉장보관+3개월내 사용",
+ "missing_questions": [
+  "기록 날짜와 동일한 날 실험을 진행했는가?",
+  "사용한 레이저의 파장은?"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "N06",
+ "date": "2024-04-04",
+ "experimenter": "박선배",
+ "experiment": "반사형 HOE 기록",
+ "laser": "532 nm DPSS",
+ "wavelength_nm": 532,
+ "material": "포토폴리머 필름(A사)",
+ "material_lot": null,
+ "exposure_time_s": 20,
+ "power_mw": 5,
+ "beam_ratio": "1:1",
+ "angle_deg": "기준파 45 / 물체파 0",
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": null,
+ "efficiency_pct": 70,
+ "outcome": "성공",
+ "cause": "안정화 10분 대기 + 에어컨 끔",
+ "next_action": "기록 전 10분 대기를 규칙으로"
+}

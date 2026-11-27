@@ -1,0 +1,23 @@
+{
+ "date": "2025-02-11",
+ "experimenter": "박선배",
+ "experiment": "반사형 HOE 기록",
+ "laser": "532nm",
+ "wavelength_nm": 532,
+ "material": "새 필름",
+ "material_lot": "새 필름",
+ "exposure_time_s": 20,
+ "power_mw": 5,
+ "beam_ratio": "",
+ "angle_deg": "45/0",
+ "temperature_c": 23,
+ "humidity_pct": 50,
+ "post_process": "UV 2분 경화",
+ "efficiency_pct": 72,
+ "outcome": "성공",
+ "cause": "재현됨",
+ "next_action": null,
+ "missing_questions": [
+  "물체파와 기준파의 빔 세기 비율은 얼마였나요?"
+ ]
+}

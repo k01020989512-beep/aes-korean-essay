@@ -1,0 +1,24 @@
+{
+ "date": "2025-01-14",
+ "experimenter": "박선배",
+ "experiment": "회절 효율 측정",
+ "laser": "532nm 레이저",
+ "wavelength_nm": 532,
+ "material": "포토폴리머 필름",
+ "material_lot": "새 필름",
+ "exposure_time_s": 26,
+ "power_mw": 3.8,
+ "beam_ratio": "1:1",
+ "angle_deg": "기준파 45 / 물체파 0",
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": null,
+ "efficiency_pct": 70,
+ "outcome": "성공",
+ "cause": "레이저 출력이 5mW로 설정되었으나 측정값이 3.8mW로 떨어졌기 때문에 노출 시간을 보정하여 DE 70%를 얻음",
+ "next_action": "레이저 출력을 정확하게 조절하여 노출량을 정확히 맞추는 것이 핵심",
+ "missing_questions": [
+  "실험실 온도는 몇 도였나요?",
+  "실험실 습도는 몇 퍼센트였나요?"
+ ]
+}

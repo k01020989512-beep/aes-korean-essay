@@ -1,0 +1,26 @@
+{
+ "date": "2024-10-29",
+ "experimenter": "박선배",
+ "experiment": "3파장 순차 기록",
+ "laser": "3개 레이저",
+ "wavelength_nm": null,
+ "material": "포토폴리머 필름",
+ "material_lot": null,
+ "exposure_time_s": 633,
+ "power_mw": null,
+ "beam_ratio": null,
+ "angle_deg": null,
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": null,
+ "efficiency_pct": 48,
+ "outcome": "성공",
+ "cause": "노출 시간을 줄여 균형을 맞추었음",
+ "next_action": "다중 기록 시 노출 시간 조정 필요",
+ "missing_questions": [
+  "3개 레이저의 파장은?",
+  "매질 로트 또는 개봉 시기는?",
+  "후처리는?",
+  "실험실 온도와 습도는?"
+ ]
+}

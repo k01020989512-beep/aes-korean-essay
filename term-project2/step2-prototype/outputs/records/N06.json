@@ -1,0 +1,28 @@
+{
+ "date": "2024-04-04",
+ "experimenter": "박선배",
+ "experiment": "회절 효율 측정",
+ "laser": "미지정",
+ "wavelength_nm": null,
+ "material": "포토폴리머 필름",
+ "material_lot": null,
+ "exposure_time_s": null,
+ "power_mw": null,
+ "beam_ratio": null,
+ "angle_deg": null,
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": null,
+ "efficiency_pct": 70,
+ "outcome": "성공",
+ "cause": "10분 대기 후 측정으로 인해 DE가 70%를 기록",
+ "next_action": "기준 조건을 유지하고 동일한 결과를 확인하기 위해 동일한 조건으로 재시도",
+ "missing_questions": [
+  "기록 날짜와 시간은 무엇인가요?",
+  "사용한 레이저의 종류와 파장은 무엇인가요?",
+  "노출 시간과 빔 출력은 얼마인가요?",
+  "입사각은 어떻게 되었나요?",
+  "후처리 과정은 무엇인가요?",
+  "매질의 로트 또는 개봉 시기는 언제인가요?"
+ ]
+}

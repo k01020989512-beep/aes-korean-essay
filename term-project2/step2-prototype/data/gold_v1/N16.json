@@ -1,0 +1,21 @@
+{
+ "id": "N16",
+ "date": "2024-08-22",
+ "experimenter": "박선배",
+ "experiment": "반사형 HOE 기록",
+ "laser": "532 nm DPSS",
+ "wavelength_nm": 532,
+ "material": "포토폴리머 필름(A사)",
+ "material_lot": "새 필름",
+ "exposure_time_s": 20,
+ "power_mw": 5,
+ "beam_ratio": "1:1",
+ "angle_deg": null,
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": null,
+ "efficiency_pct": 73,
+ "outcome": "성공",
+ "cause": "개봉 3개월 넘은 필름은 효율 저하",
+ "next_action": "필름 냉장 보관, 개봉 후 3개월 내 사용"
+}

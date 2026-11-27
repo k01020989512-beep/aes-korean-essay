@@ -1,0 +1,24 @@
+{
+ "date": "2024-04-02",
+ "experimenter": "박선배",
+ "experiment": "회절 효율 측정",
+ "laser": "532nm Nd:YAG 레이저",
+ "wavelength_nm": 532,
+ "material": "포토폴리머 필름 A",
+ "material_lot": "새 필름",
+ "exposure_time_s": null,
+ "power_mw": null,
+ "beam_ratio": "1:1",
+ "angle_deg": "기준파 45 / 물체파 0",
+ "temperature_c": null,
+ "humidity_pct": null,
+ "post_process": null,
+ "efficiency_pct": 5,
+ "outcome": "실패",
+ "cause": "줄무늬가 뭉개져서 정확한 측정이 불가능함. 에어컨이 켜져 있어 온도와 습도가 제어되지 않았음. 진동이 의심됨.",
+ "next_action": "온도와 습도를 제어한 상태에서 다시 실험. 진동을 줄이기 위한 조치 필요.",
+ "missing_questions": [
+  "노출 시간은 얼마나 되었나요?",
+  "레이저의 출력功率是多少单位？"
+ ]
+}
