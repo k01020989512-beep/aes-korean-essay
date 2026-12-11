@@ -7,7 +7,7 @@
 - 표기 변형(약어·단위·어순·날짜 형식)과 판단·교훈 문장을 섞는다.
 - 평가용 Step 2 메모 24건과는 별개로 생성하며, 그 문장을 재사용하지 않는다.
 
-python data/gen_synth.py  ->  data/train.jsonl (1000), data/dev.jsonl (100)
+python data/gen_synth.py [--v2 | --v3]  ->  data/train[_v2|_v3].jsonl (1000), data/dev[_v2|_v3].jsonl (100)
 """
 import json, random, pathlib
 
@@ -31,6 +31,34 @@ MATERIALS = [(["PP필름", "포토폴리머 필름", "PP"], "포토폴리머 필
 EXPERIMENTS = [(["HOE 기록", "HOE 찍음", "홀로그램 기록"], "HOE 기록"), (["반사형 HOE 기록", "반사형 기록"], "반사형 HOE 기록"),
                (["투과형 HOE 기록", "투과형 기록"], "투과형 HOE 기록"), (["효율 측정", "DE 측정"], "회절 효율 측정")]
 REFS = ["같은조건", "나머지 지난번이랑 같음", "기준조건대로", "어제랑 동일 세팅", "조건 그대로"]
+
+
+# v3: 원인·다음 할 일을 자유 문장으로 쓴다 (v1/v2는 정해진 문구 6종뿐이라 파인튜닝 모델이 자유 문장 서술을 버렸다).
+# test3(v3 학습 전에 작성)에 쓴 원인(워밍업, 홀더, 현상액, 미러 각도, 베이킹 온도, 633 노출 배수, 투과형 노출)은 일부러 넣지 않았다.
+V3 = False
+NARR = {  # DE 구간별 (원인, 다음 할 일). 한쪽만 쓰는 경우도 생성한다.
+    "low": [("바닥 진동", "테이블 공기압 확인 후 재기록"), ("셔터 오작동", "셔터 점검"), ("편광 방향 불일치", "반파장판으로 편광 맞추기"),
+            ("레이저 모드 호핑", "레이저 안정화 확인"), ("공조기 바람", "커튼 치고 기록"), ("빔 정렬 틀어짐", "정렬 다시 하고 재시도")],
+    "mid": [("노출 부족", "노출 시간 늘리기"), ("과노출", "노출 시간 줄이기"), ("빔 세기 비 불균형", "빔비 1:1로 맞추기"),
+            ("실내 온도 변화", "온도 안정된 뒤 기록"), ("렌즈 먼지", "렌즈 닦고 재시도"), ("UV 경화 부족", "경화 시간 늘리기"),
+            ("두 빔 경로차", "두 빔 경로 길이 맞추기"), ("라미네이트 기포", "라미네이트 다시 하기"), ("습도 높음", "습도 낮추고 재시도")],
+    "high": [("빔비 조정", "이 빔비 유지"), ("진동 차단", "이 방식 유지"), ("조건 적절", "이 조건 유지"), ("경화 시간 늘림", "경화 시간 고정")],
+}
+C_TPL = ["{c} 때문인 듯", "아마 {c} 때문인 것 같다", "원인: {c}", "{c} 탓인 것 같음", "생각해보니 {c} 문제였음", "{c} 의심", "{c} 영향인 듯"]
+A_TPL = ["다음엔 {a}", "{a} 해볼 것", "앞으로는 {a}부터", "{a} 필요", "-> {a}", "교훈: {a}", "{a} 하자"]
+
+
+def free_narrative(g, tail):
+    de = g["efficiency_pct"]
+    band = "any" if de is None else ("low" if de < 15 else "mid" if de < 65 else "high")
+    c, a = random.choice(NARR["mid"] if band == "any" else NARR[band])
+    mode = random.choice(["both", "both", "cause", "action"])
+    bits = []
+    if mode in ("both", "cause"):
+        g["cause"] = c; bits.append(random.choice(C_TPL).format(c=c))
+    if mode in ("both", "action"):
+        g["next_action"] = a; bits.append(random.choice(A_TPL).format(a=a))
+    tail.append(random.choice([". ", ", ", " "]).join(bits))
 
 
 def pick(p):
@@ -126,7 +154,9 @@ def make_sample(idx: int, v2: bool = False):
         tail.append(random.choice([f"{other}초가 맞는듯", f"{other}초보다 나은지 모르겠음"]))
     if v2 and g["outcome"] == "성공" and pick(0.3):  # v2: 중립적인 부정어가 있어도 효율 기준으로 판정
         tail.append(random.choice(["2분이랑 차이없음", "전보다 조금 떨어짐", "재생 각도는 바뀜"]))
-    if pick(0.55):  # 판단과 교훈
+    if V3 and pick(0.75):
+        free_narrative(g, tail)
+    elif not V3 and pick(0.55):  # 판단과 교훈
         de = g["efficiency_pct"]
         if de is not None and de < 15:
             c, n = random.choice([("진동 의심", "테이블 안정화 후 재시도"), ("빔 정렬 틀어짐", "정렬 다시 하고 재시도")])
@@ -168,9 +198,11 @@ def multi_wavelength_sample(idx: int):
 
 def main():
     import sys
-    v2 = "--v2" in sys.argv
-    random.seed(2027 if v2 else 2026)
-    suffix = "_v2" if v2 else ""
+    global V3
+    V3 = "--v3" in sys.argv  # v3 = v2 유형 + 자유 문장 서술
+    v2 = "--v2" in sys.argv or V3
+    random.seed(2028 if V3 else 2027 if v2 else 2026)
+    suffix = "_v3" if V3 else "_v2" if v2 else ""
     for name, n, start in [("train", 1000, 0), ("dev", 100, 1000)]:
         with open(ROOT / f"{name}{suffix}.jsonl", "w", encoding="utf-8") as f:
             for i in range(start, start + n):

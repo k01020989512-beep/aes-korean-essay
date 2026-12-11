@@ -1,0 +1,84 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.39s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.76s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.85s/it]
+C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\generation\configuration_utils.py:567: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\generation\configuration_utils.py:572: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\generation\configuration_utils.py:589: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+8/24
+16/24
+24/24
+{"n": 24, "parse_fail": 0, "fact_field_accuracy": 0.975, "hallucination_rate": 0.0028, "miss_rate": 0.0056, "per_field": {"wavelength_nm": 1.0, "exposure_time_s": 1.0, "power_mw": 1.0, "temperature_c": 1.0, "humidity_pct": 1.0, "efficiency_pct": 1.0, "date": 1.0, "outcome": 0.875, "beam_ratio": 1.0, "experimenter": 1.0, "laser": 1.0, "material": 0.917, "material_lot": 0.917, "angle_deg": 0.958, "post_process": 0.958}, "narrative_bigram_f1": {"experiment": 0.1, "cause": 0.089, "next_action": 0.173}, "narrative_filled": {"cause": "4/23", "next_action": "2/21"}, "narrative_invented": {"cause": "0/1", "next_action": "0/3"}, "asked_when_required_missing": "20/21", "seconds": 64.7}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.46s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.79s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.89s/it]
+C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\generation\configuration_utils.py:567: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\generation\configuration_utils.py:572: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\generation\configuration_utils.py:589: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+8/12
+12/12
+{"n": 12, "parse_fail": 0, "fact_field_accuracy": 0.9722, "hallucination_rate": 0.0, "miss_rate": 0.0, "per_field": {"wavelength_nm": 1.0, "exposure_time_s": 1.0, "power_mw": 1.0, "temperature_c": 1.0, "humidity_pct": 1.0, "efficiency_pct": 1.0, "date": 1.0, "outcome": 0.75, "beam_ratio": 1.0, "experimenter": 1.0, "laser": 1.0, "material": 1.0, "material_lot": 1.0, "angle_deg": 1.0, "post_process": 0.833}, "narrative_bigram_f1": {"experiment": 0.917, "cause": 0.611, "next_action": 0.968}, "narrative_filled": {"cause": "2/5", "next_action": "2/2"}, "narrative_invented": {"cause": "1/7", "next_action": "0/10"}, "asked_when_required_missing": "11/12", "seconds": 51.1}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.55s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.86s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.96s/it]
+C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\generation\configuration_utils.py:567: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\generation\configuration_utils.py:572: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\generation\configuration_utils.py:589: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+8/16
+16/16
+{"n": 16, "parse_fail": 0, "fact_field_accuracy": 0.9667, "hallucination_rate": 0.0, "miss_rate": 0.0042, "per_field": {"wavelength_nm": 1.0, "exposure_time_s": 1.0, "power_mw": 1.0, "temperature_c": 1.0, "humidity_pct": 1.0, "efficiency_pct": 1.0, "date": 1.0, "outcome": 0.625, "beam_ratio": 1.0, "experimenter": 1.0, "laser": 1.0, "material": 1.0, "material_lot": 0.875, "angle_deg": 1.0, "post_process": 1.0}, "narrative_bigram_f1": {"experiment": 1.0, "cause": 0.512, "next_action": 0.677}, "narrative_filled": {"cause": "4/10", "next_action": "7/9"}, "narrative_invented": {"cause": "0/6", "next_action": "0/7"}, "asked_when_required_missing": "16/16", "seconds": 49.1}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.47s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.79s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.89s/it]
+C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\generation\configuration_utils.py:567: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\generation\configuration_utils.py:572: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\generation\configuration_utils.py:589: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+8/100
+16/100
+24/100
+32/100
+40/100
+48/100
+56/100
+64/100
+72/100
+80/100
+88/100
+96/100
+100/100
+{"n": 100, "parse_fail": 0, "fact_field_accuracy": 0.9893, "hallucination_rate": 0.0067, "miss_rate": 0.0, "per_field": {"wavelength_nm": 1.0, "exposure_time_s": 0.98, "power_mw": 1.0, "temperature_c": 1.0, "humidity_pct": 1.0, "efficiency_pct": 1.0, "date": 0.94, "outcome": 0.94, "beam_ratio": 1.0, "experimenter": 1.0, "laser": 1.0, "material": 1.0, "material_lot": 1.0, "angle_deg": 0.99, "post_process": 0.99}, "narrative_bigram_f1": {"experiment": 0.994, "cause": 0.99, "next_action": 0.98}, "narrative_filled": {"cause": "52/52", "next_action": "55/56"}, "narrative_invented": {"cause": "1/48", "next_action": "1/44"}, "asked_when_required_missing": "82/85", "seconds": 337.2}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.54s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.81s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.92s/it]
+C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\generation\configuration_utils.py:567: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\generation\configuration_utils.py:572: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\generation\configuration_utils.py:589: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+8/16
+16/16
+{"n": 16, "parse_fail": 0, "fact_field_accuracy": 0.9417, "hallucination_rate": 0.0208, "miss_rate": 0.0083, "per_field": {"wavelength_nm": 1.0, "exposure_time_s": 1.0, "power_mw": 1.0, "temperature_c": 1.0, "humidity_pct": 1.0, "efficiency_pct": 1.0, "date": 1.0, "outcome": 0.562, "beam_ratio": 1.0, "experimenter": 1.0, "laser": 1.0, "material": 1.0, "material_lot": 0.875, "angle_deg": 0.938, "post_process": 0.75}, "narrative_bigram_f1": {"experiment": 0.927, "cause": 0.535, "next_action": 0.621}, "narrative_filled": {"cause": "7/10", "next_action": "6/9"}, "narrative_invented": {"cause": "0/6", "next_action": "1/7"}, "asked_when_required_missing": "16/16", "seconds": 51.4}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.47s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.81s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.91s/it]
+C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\generation\configuration_utils.py:567: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\generation\configuration_utils.py:572: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\generation\configuration_utils.py:589: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+8/16
+16/16
+{"n": 16, "parse_fail": 0, "fact_field_accuracy": 0.9667, "hallucination_rate": 0.0, "miss_rate": 0.0125, "per_field": {"wavelength_nm": 1.0, "exposure_time_s": 1.0, "power_mw": 1.0, "temperature_c": 1.0, "humidity_pct": 1.0, "efficiency_pct": 1.0, "date": 1.0, "outcome": 0.688, "beam_ratio": 1.0, "experimenter": 1.0, "laser": 1.0, "material": 1.0, "material_lot": 0.875, "angle_deg": 1.0, "post_process": 0.938}, "narrative_bigram_f1": {"experiment": 1.0, "cause": 0.482, "next_action": 0.642}, "narrative_filled": {"cause": "5/10", "next_action": "7/9"}, "narrative_invented": {"cause": "0/6", "next_action": "1/7"}, "asked_when_required_missing": "16/16", "seconds": 51.8}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.53s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.82s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.93s/it]
+C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\generation\configuration_utils.py:567: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\generation\configuration_utils.py:572: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+C:\Users\User\AppData\Local\Programs\Python\Python311\Lib\site-packages\transformers\generation\configuration_utils.py:589: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+8/16
+16/16
+{"n": 16, "parse_fail": 0, "fact_field_accuracy": 0.675, "hallucination_rate": 0.1625, "miss_rate": 0.0333, "per_field": {"wavelength_nm": 0.5, "exposure_time_s": 0.875, "power_mw": 1.0, "temperature_c": 0.938, "humidity_pct": 1.0, "efficiency_pct": 0.438, "date": 1.0, "outcome": 0.312, "beam_ratio": 0.25, "experimenter": 1.0, "laser": 0.5, "material": 0.312, "material_lot": 0.688, "angle_deg": 0.375, "post_process": 0.938}, "narrative_bigram_f1": {"experiment": 0.17, "cause": 0.536, "next_action": 0.663}, "narrative_filled": {"cause": "10/10", "next_action": "9/9"}, "narrative_invented": {"cause": "1/6", "next_action": "1/7"}, "asked_when_required_missing": "14/16", "seconds": 57.9}
+{"n": 16, "parse_fail": 0, "fact_field_accuracy": 0.8542, "hallucination_rate": 0.0917, "miss_rate": 0.0, "per_field": {"wavelength_nm": 0.812, "exposure_time_s": 0.875, "power_mw": 1.0, "temperature_c": 1.0, "humidity_pct": 1.0, "efficiency_pct": 1.0, "date": 1.0, "outcome": 0.625, "beam_ratio": 0.938, "experimenter": 1.0, "laser": 0.812, "material": 0.312, "material_lot": 0.625, "angle_deg": 0.875, "post_process": 0.938}, "narrative_bigram_f1": {"experiment": 0.16, "cause": 0.493, "next_action": 0.494}, "narrative_filled": {"cause": "10/10", "next_action": "9/9"}, "narrative_invented": {"cause": "2/6", "next_action": "4/7"}, "asked_when_required_missing": "16/16", "seconds": 66.6}
+V3_DONE

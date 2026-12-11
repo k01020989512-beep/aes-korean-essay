@@ -1,0 +1,465 @@
+[
+ {
+  "id": "U01",
+  "raw": "{\"date\": \"2026-01-08\", \"experimenter\": \"한도윤\", \"experiment\": \"회절 효율 측정\", \"laser\": \"532nm 레이저\", \"wavelength_nm\": 532, \"material\": \"포토폴리머\", \"material_lot\": \"새 필름\", \"exposure_time_s\": 12, \"power_mw\": 4, \"beam_ratio\": \"1:1\", \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": 33, \"outcome\": \"부분 성공\", \"cause\": \"레이저 출력이 흔들렸음\", \"next_action\": \"30분 워밍업 후 기록\", \"missing_questions\": [\"노출 시간은 12초였지만, 왜 12초로 설정했는지?\", \"실험실의 온도와 습도는 어떻게 되었나요?\", \"후처리 과정은 있었나요?\"]}",
+  "pred": {
+   "date": "2026-01-08",
+   "experimenter": "한도윤",
+   "experiment": "회절 효율 측정",
+   "laser": "532nm 레이저",
+   "wavelength_nm": 532,
+   "material": "포토폴리머",
+   "material_lot": "새 필름",
+   "exposure_time_s": 12,
+   "power_mw": 4,
+   "beam_ratio": "1:1",
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": 33,
+   "outcome": "부분 성공",
+   "cause": "레이저 출력이 흔들렸음",
+   "next_action": "30분 워밍업 후 기록",
+   "missing_questions": [
+    "노출 시간은 12초였지만, 왜 12초로 설정했는지?",
+    "실험실의 온도와 습도는 어떻게 되었나요?",
+    "후처리 과정은 있었나요?"
+   ]
+  }
+ },
+ {
+  "id": "U02",
+  "raw": "{\"date\": \"2026-01-09\", \"experimenter\": \"한도윤\", \"experiment\": \"회절 효율 측정\", \"laser\": \" Nd:YAG\", \"wavelength_nm\": 532, \"material\": \"PP-1234\", \"material_lot\": \"새 필름\", \"exposure_time_s\": 100, \"power_mw\": null, \"beam_ratio\": \"1:1\", \"angle_deg\": \"基线波45 / 物体波0\", \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": 61, \"outcome\": \"성공\", \"cause\": \"워밍업 후 동일 조건에서 실험을 진행했음\", \"next_action\": \"워밍업 시간을 실험에 반영\", \"missing_questions\": [\"워밍업 시간은 얼마나 되었나요?\", \"실험실 온도와 습도는 어떻게 되었나요?\", \"후처리 과정은 진행되었나요?\"]}",
+  "pred": {
+   "date": "2026-01-09",
+   "experimenter": "한도윤",
+   "experiment": "회절 효율 측정",
+   "laser": " Nd:YAG",
+   "wavelength_nm": 532,
+   "material": "PP-1234",
+   "material_lot": "새 필름",
+   "exposure_time_s": 100,
+   "power_mw": null,
+   "beam_ratio": "1:1",
+   "angle_deg": "基线波45 / 物体波0",
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": 61,
+   "outcome": "성공",
+   "cause": "워밍업 후 동일 조건에서 실험을 진행했음",
+   "next_action": "워밍업 시간을 실험에 반영",
+   "missing_questions": [
+    "워밍업 시간은 얼마나 되었나요?",
+    "실험실 온도와 습도는 어떻게 되었나요?",
+    "후처리 과정은 진행되었나요?"
+   ]
+  }
+ },
+ {
+  "id": "U03",
+  "raw": "{\"date\": \"2026-01-12\", \"experimenter\": \"한도윤\", \"experiment\": \"반사형 HOE 기록\", \"laser\": \"HeNe\", \"wavelength_nm\": 633, \"material\": \"포토폴리머 필름\", \"material_lot\": \"새 필름\", \"exposure_time_s\": 40, \"power_mw\": null, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": 66, \"outcome\": \"성공\", \"cause\": \"633nm 레이저는 노출 시간이 더 길어져야 할 것으로 보임. 532nm 기준의 3배 정도의 시간이 필요할 것으로 추정됨.\", \"next_action\": \"532nm 레이저 기준으로 노출 시간 재조정\", \"missing_questions\": [\"633nm 레이저의 빔 출력은 얼마인가요?\", \"물체파와 기준파의 입사각은 각각 얼마인가요?\", \"실험실의 온도와 습도는 어떻게 되었나요?\"]}",
+  "pred": {
+   "date": "2026-01-12",
+   "experimenter": "한도윤",
+   "experiment": "반사형 HOE 기록",
+   "laser": "HeNe",
+   "wavelength_nm": 633,
+   "material": "포토폴리머 필름",
+   "material_lot": "새 필름",
+   "exposure_time_s": 40,
+   "power_mw": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": 66,
+   "outcome": "성공",
+   "cause": "633nm 레이저는 노출 시간이 더 길어져야 할 것으로 보임. 532nm 기준의 3배 정도의 시간이 필요할 것으로 추정됨.",
+   "next_action": "532nm 레이저 기준으로 노출 시간 재조정",
+   "missing_questions": [
+    "633nm 레이저의 빔 출력은 얼마인가요?",
+    "물체파와 기준파의 입사각은 각각 얼마인가요?",
+    "실험실의 온도와 습도는 어떻게 되었나요?"
+   ]
+  }
+ },
+ {
+  "id": "U04",
+  "raw": "{\"date\": \"2026-01-13\", \"experimenter\": \"한도윤\", \"experiment\": \"반사형 HOE 기록\", \"laser\": \"473nm DPSS\", \"wavelength_nm\": 473, \"material\": \"PP\", \"material_lot\": \"새 필름\", \"exposure_time_s\": 10, \"power_mw\": 3, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": null, \"outcome\": \"미정\", \"cause\": null, \"next_action\": \"결과 확인 후 분석\", \"missing_questions\": [\"노출 시간과 빔 세기의 조합이 적절한지 확인하기 위해 필요한 후처리 단계는 무엇인가요?\", \"기준파와 물체파의 입사각은 어떻게 설정되었나요?\", \"실험실의 온도와 습도는 얼마나 되었나요?\"]}",
+  "pred": {
+   "date": "2026-01-13",
+   "experimenter": "한도윤",
+   "experiment": "반사형 HOE 기록",
+   "laser": "473nm DPSS",
+   "wavelength_nm": 473,
+   "material": "PP",
+   "material_lot": "새 필름",
+   "exposure_time_s": 10,
+   "power_mw": 3,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": null,
+   "outcome": "미정",
+   "cause": null,
+   "next_action": "결과 확인 후 분석",
+   "missing_questions": [
+    "노출 시간과 빔 세기의 조합이 적절한지 확인하기 위해 필요한 후처리 단계는 무엇인가요?",
+    "기준파와 물체파의 입사각은 어떻게 설정되었나요?",
+    "실험실의 온도와 습도는 얼마나 되었나요?"
+   ]
+  }
+ },
+ {
+  "id": "U05",
+  "raw": "{\"date\": \"2026-01-15\", \"experimenter\": \"한도윤\", \"experiment\": \"회절 효율 측정\", \"laser\": \"532nm\", \"wavelength_nm\": 532, \"material\": \"포토폴리머\", \"material_lot\": null, \"exposure_time_s\": 20, \"power_mw\": null, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": 9, \"outcome\": \"부분 성공\", \"cause\": \"홀더 나사가 풀려 있었다.\", \"next_action\": \"기록 전에 홀더 고정을 꼭 확인\", \"missing_questions\": [\"노출 시간은 20초였지만, 이 값이 정확한가요?\", \"532nm 레이저의 출력功率是多少？单位应如何表示？这段文字似乎包含了一些不完整的或不相关的部分，特别是“诺输出功率是多少？单位应如何表示？”这部分。根据您提供的信息，我将这部分翻译成中文，并给出正确的单位表示方式。以下是翻译和解释：\"]}",
+  "pred": {
+   "date": "2026-01-15",
+   "experimenter": "한도윤",
+   "experiment": "회절 효율 측정",
+   "laser": "532nm",
+   "wavelength_nm": 532,
+   "material": "포토폴리머",
+   "material_lot": null,
+   "exposure_time_s": 20,
+   "power_mw": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": 9,
+   "outcome": "부분 성공",
+   "cause": "홀더 나사가 풀려 있었다.",
+   "next_action": "기록 전에 홀더 고정을 꼭 확인",
+   "missing_questions": [
+    "노출 시간은 20초였지만, 이 값이 정확한가요?",
+    "532nm 레이저의 출력功率是多少？单位应如何表示？这段文字似乎包含了一些不完整的或不相关的部分，特别是“诺输出功率是多少？单位应如何表示？”这部分。根据您提供的信息，我将这部分翻译成中文，并给出正确的单位表示方式。以下是翻译和解释："
+   ]
+  }
+ },
+ {
+  "id": "U06",
+  "raw": "{\"date\": \"2026-01-16\", \"experimenter\": \"한도윤\", \"experiment\": \"반사형 HOE 기록\", \"laser\": \"532nm\", \"wavelength_nm\": 532, \"material\": \"포토폴리머\", \"material_lot\": null, \"exposure_time_s\": 20, \"power_mw\": 5, \"beam_ratio\": \"1:2\", \"angle_deg\": \"45/0\", \"temperature_c\": 22, \"humidity_pct\": 41, \"post_process\": \"UV 3분\", \"efficiency_pct\": 74, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"새 필름인지, 3개월 된 필름인지?\"]}",
+  "pred": {
+   "date": "2026-01-16",
+   "experimenter": "한도윤",
+   "experiment": "반사형 HOE 기록",
+   "laser": "532nm",
+   "wavelength_nm": 532,
+   "material": "포토폴리머",
+   "material_lot": null,
+   "exposure_time_s": 20,
+   "power_mw": 5,
+   "beam_ratio": "1:2",
+   "angle_deg": "45/0",
+   "temperature_c": 22,
+   "humidity_pct": 41,
+   "post_process": "UV 3분",
+   "efficiency_pct": 74,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "새 필름인지, 3개월 된 필름인지?"
+   ]
+  }
+ },
+ {
+  "id": "U07",
+  "raw": "{\"date\": \"2026-01-19\", \"experimenter\": \"한도윤\", \"experiment\": \"회절 효율 측정\", \"laser\": \"532nm\", \"wavelength_nm\": 532, \"material\": \"포토폴리머\", \"material_lot\": \"null\", \"exposure_time_s\": 20, \"power_mw\": null, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": 58, \"post_process\": null, \"efficiency_pct\": 48, \"outcome\": \"부분 성공\", \"cause\": \"습도가 58%로 높아져서 효율이 떨어짐\", \"next_action\": \"습도를 50% 아래로 낮추고 다시 실험\", \"missing_questions\": [\"실험실 온도는 몇 도였나요?\", \"실험실의 빔 세기 비는 어떻게 되었나요?\", \"기준파와 물체파의 입사각은 각각 몇 도였나요?\"]}",
+  "pred": {
+   "date": "2026-01-19",
+   "experimenter": "한도윤",
+   "experiment": "회절 효율 측정",
+   "laser": "532nm",
+   "wavelength_nm": 532,
+   "material": "포토폴리머",
+   "material_lot": "null",
+   "exposure_time_s": 20,
+   "power_mw": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": 58,
+   "post_process": null,
+   "efficiency_pct": 48,
+   "outcome": "부분 성공",
+   "cause": "습도가 58%로 높아져서 효율이 떨어짐",
+   "next_action": "습도를 50% 아래로 낮추고 다시 실험",
+   "missing_questions": [
+    "실험실 온도는 몇 도였나요?",
+    "실험실의 빔 세기 비는 어떻게 되었나요?",
+    "기준파와 물체파의 입사각은 각각 몇 도였나요?"
+   ]
+  }
+ },
+ {
+  "id": "U08",
+  "raw": "{\"date\": \"2026-01-20\", \"experimenter\": \"한도윤\", \"experiment\": \"회절 효율 측정\", \"laser\": \"532nm\", \"wavelength_nm\": 6, \"material\": \"은염 건판\", \"material_lot\": null, \"exposure_time_s\": 4, \"power_mw\": null, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": \"현상\", \"efficiency_pct\": 52, \"outcome\": \"부분 성공\", \"cause\": \"현상액이 오래되어 색이 탁해서 회절 효율이 떨어졌을 가능성이 있다.\", \"next_action\": \"현상액을 새로 만들어 다시 실험\", \"missing_questions\": [\"노출 시간은 얼마나 되었나요?\", \"레이저의 출력功率是多少单位？\"]}",
+  "pred": {
+   "date": "2026-01-20",
+   "experimenter": "한도윤",
+   "experiment": "회절 효율 측정",
+   "laser": "532nm",
+   "wavelength_nm": 6,
+   "material": "은염 건판",
+   "material_lot": null,
+   "exposure_time_s": 4,
+   "power_mw": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": "현상",
+   "efficiency_pct": 52,
+   "outcome": "부분 성공",
+   "cause": "현상액이 오래되어 색이 탁해서 회절 효율이 떨어졌을 가능성이 있다.",
+   "next_action": "현상액을 새로 만들어 다시 실험",
+   "missing_questions": [
+    "노출 시간은 얼마나 되었나요?",
+    "레이저의 출력功率是多少单位？"
+   ]
+  }
+ },
+ {
+  "id": "U09",
+  "raw": "{\"date\": \"2026-01-21\", \"experimenter\": \"한도윤\", \"experiment\": \"회절 효율 측정\", \"laser\": null, \"wavelength_nm\": null, \"material\": null, \"material_lot\": \"새 현상액\", \"exposure_time_s\": null, \"power_mw\": null, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": 70, \"outcome\": \"성공\", \"cause\": \"새 현상액 사용으로 인해 성공\", \"next_action\": \"현상액 교체 주기 2주로 정함\", \"missing_questions\": [\"어제 실험의 실험 세부 정보 (레이저 종류, 매질, 노출 시간 등)는 무엇인가요?\"]}",
+  "pred": {
+   "date": "2026-01-21",
+   "experimenter": "한도윤",
+   "experiment": "회절 효율 측정",
+   "laser": null,
+   "wavelength_nm": null,
+   "material": null,
+   "material_lot": "새 현상액",
+   "exposure_time_s": null,
+   "power_mw": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": 70,
+   "outcome": "성공",
+   "cause": "새 현상액 사용으로 인해 성공",
+   "next_action": "현상액 교체 주기 2주로 정함",
+   "missing_questions": [
+    "어제 실험의 실험 세부 정보 (레이저 종류, 매질, 노출 시간 등)는 무엇인가요?"
+   ]
+  }
+ },
+ {
+  "id": "U10",
+  "raw": "{\"date\": \"2026-01-22\", \"experimenter\": \"한도윤\", \"experiment\": \"회절 효율 측정\", \"laser\": \"520 다이오드\", \"wavelength_nm\": 520, \"material\": \"PP\", \"material_lot\": null, \"exposure_time_s\": 25, \"power_mw\": 6, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": 63, \"outcome\": \"성공\", \"cause\": \"기준파와 물체파의 빔 세기 비율이 명확하지 않아 원인을 파악하기 어렵습니다. 또한, 테이블 높이와 기다리는 시간이 실험 결과에 미치는 영향을 확인해야 합니다.\", \"next_action\": \"물체파와 기준파의 빔 세기 비를 조절하고, 테이블 높이와 기다리는 시간이 실험 결과에 미치는 영향을 확인합니다.\", \"missing_questions\": [\"테이블 높이와 기다리는 시간이 실험 결과에 미치는 영향은 무엇인가요?\"]}",
+  "pred": {
+   "date": "2026-01-22",
+   "experimenter": "한도윤",
+   "experiment": "회절 효율 측정",
+   "laser": "520 다이오드",
+   "wavelength_nm": 520,
+   "material": "PP",
+   "material_lot": null,
+   "exposure_time_s": 25,
+   "power_mw": 6,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": 63,
+   "outcome": "성공",
+   "cause": "기준파와 물체파의 빔 세기 비율이 명확하지 않아 원인을 파악하기 어렵습니다. 또한, 테이블 높이와 기다리는 시간이 실험 결과에 미치는 영향을 확인해야 합니다.",
+   "next_action": "물체파와 기준파의 빔 세기 비를 조절하고, 테이블 높이와 기다리는 시간이 실험 결과에 미치는 영향을 확인합니다.",
+   "missing_questions": [
+    "테이블 높이와 기다리는 시간이 실험 결과에 미치는 영향은 무엇인가요?"
+   ]
+  }
+ },
+ {
+  "id": "U11",
+  "raw": "{\"date\": \"2026-01-26\", \"experimenter\": \"한도윤\", \"experiment\": \"회절 효율 측정\", \"laser\": \"532nm\", \"wavelength_nm\": 532, \"material\": \"포토폴리머 필름\", \"material_lot\": \"4개월 된 필름\", \"exposure_time_s\": 20, \"power_mw\": null, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": 41, \"outcome\": \"부분 성공\", \"cause\": \"오래된 필름의 성능 저하\", \"next_action\": \"오래된 필름은 테스트용으로만 사용\", \"missing_questions\": [\"노출 시간은 20초로 고정되었나요?\", \"레이저의 출력功率是多少单位？\"]}",
+  "pred": {
+   "date": "2026-01-26",
+   "experimenter": "한도윤",
+   "experiment": "회절 효율 측정",
+   "laser": "532nm",
+   "wavelength_nm": 532,
+   "material": "포토폴리머 필름",
+   "material_lot": "4개월 된 필름",
+   "exposure_time_s": 20,
+   "power_mw": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": 41,
+   "outcome": "부분 성공",
+   "cause": "오래된 필름의 성능 저하",
+   "next_action": "오래된 필름은 테스트용으로만 사용",
+   "missing_questions": [
+    "노출 시간은 20초로 고정되었나요?",
+    "레이저의 출력功率是多少单位？"
+   ]
+  }
+ },
+ {
+  "id": "U12",
+  "raw": "{\"date\": \"2026-01-27\", \"experimenter\": \"한도윤\", \"experiment\": \"회절 효율 측정\", \"laser\": \"532nm\", \"wavelength_nm\": 20, \"material\": \"PP\", \"material_lot\": null, \"exposure_time_s\": 20, \"power_mw\": null, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": 68, \"outcome\": \"성공\", \"cause\": \"물체파 쪽 미러 각도가 틀어져 있었음\", \"next_action\": \"미러 각도 확인 및 정렬\", \"missing_questions\": [\"노출 시간은 20초였지만, 정확한 빔 출력은 무엇인가요?\", \"물체파와 기준파의 빔 세기 비율은 어떻게 되었나요?\", \"기준파와 물체파의 입사각은 각각 어떻게 되었나요?\", \"실험실의 온도와 습도는 어떻게 되었나요?\", \"후처리 과정은 있었나요? 없으면 UV 경화 시간은?\"]}",
+  "pred": {
+   "date": "2026-01-27",
+   "experimenter": "한도윤",
+   "experiment": "회절 효율 측정",
+   "laser": "532nm",
+   "wavelength_nm": 20,
+   "material": "PP",
+   "material_lot": null,
+   "exposure_time_s": 20,
+   "power_mw": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": 68,
+   "outcome": "성공",
+   "cause": "물체파 쪽 미러 각도가 틀어져 있었음",
+   "next_action": "미러 각도 확인 및 정렬",
+   "missing_questions": [
+    "노출 시간은 20초였지만, 정확한 빔 출력은 무엇인가요?",
+    "물체파와 기준파의 빔 세기 비율은 어떻게 되었나요?",
+    "기준파와 물체파의 입사각은 각각 어떻게 되었나요?",
+    "실험실의 온도와 습도는 어떻게 되었나요?",
+    "후처리 과정은 있었나요? 없으면 UV 경화 시간은?"
+   ]
+  }
+ },
+ {
+  "id": "U13",
+  "raw": "{\"date\": \"2026-01-28\", \"experimenter\": \"한도윤\", \"experiment\": \"투과형 HOE 기록\", \"laser\": \"532nm\", \"wavelength_nm\": 532, \"material\": null, \"material_lot\": null, \"exposure_time_s\": 15, \"power_mw\": 4, \"beam_ratio\": null, \"angle_deg\": \"30-10\", \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": 57, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록된 매질은 무엇인가요?\", \"매질의 로트 또는 개봉 시기는 어떻게 되나요?\", \"물체파와 기준파의 빔 세기 비율은 어떻게 되었나요?\", \"실험실의 온도와 습도는 어떻게 되었나요?\", \"후처리 과정은 어떻게 진행되었나요?\"]}",
+  "pred": {
+   "date": "2026-01-28",
+   "experimenter": "한도윤",
+   "experiment": "투과형 HOE 기록",
+   "laser": "532nm",
+   "wavelength_nm": 532,
+   "material": null,
+   "material_lot": null,
+   "exposure_time_s": 15,
+   "power_mw": 4,
+   "beam_ratio": null,
+   "angle_deg": "30-10",
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": 57,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록된 매질은 무엇인가요?",
+    "매질의 로트 또는 개봉 시기는 어떻게 되나요?",
+    "물체파와 기준파의 빔 세기 비율은 어떻게 되었나요?",
+    "실험실의 온도와 습도는 어떻게 되었나요?",
+    "후처리 과정은 어떻게 진행되었나요?"
+   ]
+  }
+ },
+ {
+  "id": "U14",
+  "raw": "{\"date\": \"2026-01-29\", \"experimenter\": \"한도윤\", \"experiment\": \"투과형 HOE 노출 시간 조정\", \"laser\": null, \"wavelength_nm\": null, \"material\": \"PP\", \"material_lot\": null, \"exposure_time_s\": 25, \"power_mw\": null, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": 69, \"outcome\": \"부분 성공\", \"cause\": \"투과형은 반사형보다 노출 시간을 더 줄 필요가 있음\", \"next_action\": \"투과형의 노출 시간을 추가로 늘려보기\", \"missing_questions\": [\"기록 파일 날짜: 2026년의 정확한 연도는?\", \"사용한 레이저의 종류는?\", \"기록한 매질의 로트 또는 개봉 시기는?\", \"기준파와 물체파의 빔 세기 비율은?\", \"기록 빔의 입사각은?\", \"실험실의 온도와 습도는?\", \"후처리 과정은?\"]}",
+  "pred": {
+   "date": "2026-01-29",
+   "experimenter": "한도윤",
+   "experiment": "투과형 HOE 노출 시간 조정",
+   "laser": null,
+   "wavelength_nm": null,
+   "material": "PP",
+   "material_lot": null,
+   "exposure_time_s": 25,
+   "power_mw": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": 69,
+   "outcome": "부분 성공",
+   "cause": "투과형은 반사형보다 노출 시간을 더 줄 필요가 있음",
+   "next_action": "투과형의 노출 시간을 추가로 늘려보기",
+   "missing_questions": [
+    "기록 파일 날짜: 2026년의 정확한 연도는?",
+    "사용한 레이저의 종류는?",
+    "기록한 매질의 로트 또는 개봉 시기는?",
+    "기준파와 물체파의 빔 세기 비율은?",
+    "기록 빔의 입사각은?",
+    "실험실의 온도와 습도는?",
+    "후처리 과정은?"
+   ]
+  }
+ },
+ {
+  "id": "U15",
+  "raw": "{\"date\": \"2026-02-02\", \"experimenter\": \"한도윤\", \"experiment\": \"회절 효율 측정\", \"laser\": \"DCG\", \"wavelength_nm\": 457, \"material\": \"포토폴리머\", \"material_lot\": \"새 필름\", \"exposure_time_s\": 50, \"power_mw\": null, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": \"10분 베이킹\", \"efficiency_pct\": 4, \"outcome\": \"부분 성공\", \"cause\": \"베이킹 온도가 너무 높았을 가능성이 있음\", \"next_action\": \"베이킹 온도를 낮춰서 다시 시도\", \"missing_questions\": [\"노출 시간과 빔 출력은 무엇인가요?\", \"물체파와 기준파의 입사각은 어떻게 되었나요?\", \"실험실의 온도와 습도는 얼마나 되었나요?\"]}",
+  "pred": {
+   "date": "2026-02-02",
+   "experimenter": "한도윤",
+   "experiment": "회절 효율 측정",
+   "laser": "DCG",
+   "wavelength_nm": 457,
+   "material": "포토폴리머",
+   "material_lot": "새 필름",
+   "exposure_time_s": 50,
+   "power_mw": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": "10분 베이킹",
+   "efficiency_pct": 4,
+   "outcome": "부분 성공",
+   "cause": "베이킹 온도가 너무 높았을 가능성이 있음",
+   "next_action": "베이킹 온도를 낮춰서 다시 시도",
+   "missing_questions": [
+    "노출 시간과 빔 출력은 무엇인가요?",
+    "물체파와 기준파의 입사각은 어떻게 되었나요?",
+    "실험실의 온도와 습도는 얼마나 되었나요?"
+   ]
+  }
+ },
+ {
+  "id": "U16",
+  "raw": "{\"date\": \"2026-02-03\", \"experimenter\": \"한도윤\", \"experiment\": \"회절 효율 측정\", \"laser\": \"532nm\", \"wavelength_nm\": 532, \"material\": \"포토폴리머\", \"material_lot\": null, \"exposure_time_s\": 20, \"power_mw\": 5, \"beam_ratio\": \"1:1\", \"angle_deg\": \"45\", \"temperature_c\": null, \"humidity_pct\": 45, \"post_process\": null, \"efficiency_pct\": 72, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"실험실 온도는 얼마였습니까?\", \"후처리 과정은 무엇이었습니까?\", \"매질의 로트 또는 개봉 시기는 무엇입니까?\"]}",
+  "pred": {
+   "date": "2026-02-03",
+   "experimenter": "한도윤",
+   "experiment": "회절 효율 측정",
+   "laser": "532nm",
+   "wavelength_nm": 532,
+   "material": "포토폴리머",
+   "material_lot": null,
+   "exposure_time_s": 20,
+   "power_mw": 5,
+   "beam_ratio": "1:1",
+   "angle_deg": "45",
+   "temperature_c": null,
+   "humidity_pct": 45,
+   "post_process": null,
+   "efficiency_pct": 72,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "실험실 온도는 얼마였습니까?",
+    "후처리 과정은 무엇이었습니까?",
+    "매질의 로트 또는 개봉 시기는 무엇입니까?"
+   ]
+  }
+ }
+]

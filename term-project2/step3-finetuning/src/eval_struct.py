@@ -13,6 +13,7 @@ import pipeline as P2
 ap = argparse.ArgumentParser()
 ap.add_argument("--system", required=True); ap.add_argument("--set", required=True)
 ap.add_argument("--adapter", default=str(ADAPTER_DIR)); ap.add_argument("--tag", default=None)
+ap.add_argument("--rescore", action="store_true")
 args = ap.parse_args()
 tag = args.tag or args.system
 FACT = [k for k in S2.NUM + S2.EXACT + S2.TEXT if k not in S2.NARR]
@@ -64,6 +65,7 @@ def run_ollama(rows):
 
 def score(rows, preds):
     stats = {k: {"correct": 0, "total": 0, "halluc": 0, "miss": 0} for k in FACT}
+    nf = {k: [0, 0, 0, 0] for k in ("cause", "next_action")}
     narr = {k: [] for k in S2.NARR}; parse_fail = 0; asked = [0, 0]; per = []
     for r, p in zip(rows, preds):
         g = r["gold"]
@@ -84,6 +86,9 @@ def score(rows, preds):
             s["halluc"] += (gv is None and pv is not None); s["miss"] += (gv is not None and pv is None)
         for k in S2.NARR:
             narr[k].append(S2.bigram_f1(g.get(k), p.get(k)))
+        for k in ("cause", "next_action"):  # 서술 항목을 채웠는지: 정답이 있을 때 채운 비율, 없을 때 지어낸 비율
+            gk, pk = bool(g.get(k)), bool(isinstance(p.get(k), str) and p.get(k).strip())
+            nf[k][0] += gk and pk; nf[k][1] += gk; nf[k][2] += (not gk) and pk; nf[k][3] += not gk
         req_missing = [f["key"] for f in P2.FIELDS if f.get("required") and g.get(f["key"]) is None]
         if req_missing:
             asked[1] += 1; asked[0] += bool(p.get("missing_questions"))
@@ -96,12 +101,18 @@ def score(rows, preds):
             "per_field": {k: round(s["correct"] / s["total"], 3) for k, s in stats.items()},
             "per_field_halluc": {k: s["halluc"] for k, s in stats.items()},
             "narrative_bigram_f1": {k: round(sum(v) / len(v), 3) for k, v in narr.items()},
+            "narrative_filled": {k: f"{v[0]}/{v[1]}" for k, v in nf.items()},
+            "narrative_invented": {k: f"{v[2]}/{v[3]}" for k, v in nf.items()},
             "asked_when_required_missing": f"{asked[0]}/{asked[1]}", "per_note": per}
 
 
 rows = load_set(args.set)
 t0 = time.time()
-raw = run_ollama(rows) if args.system == "ollama7b" else run_hf(rows, use_adapter=(args.system.startswith("ft")))
+prev_p = ROOT / "outputs" / f"preds_{tag}_{args.set}.json"
+if args.rescore:  # 이미 만든 예측을 새 지표로 다시 채점
+    raw = [x["raw"] for x in json.loads(prev_p.read_text(encoding="utf-8"))]
+else:
+    raw = run_ollama(rows) if args.system == "ollama7b" else run_hf(rows, use_adapter=(args.system.startswith("ft")))
 sec = time.time() - t0
 preds = [parse_json(x) for x in raw]
 res = score(rows, preds); res["seconds"] = round(sec, 1)
@@ -110,6 +121,8 @@ out = ROOT / "outputs"; out.mkdir(exist_ok=True)
                                                              ensure_ascii=False, indent=1), encoding="utf-8")
 allres_p = out / "struct_results.json"
 allres = json.loads(allres_p.read_text(encoding="utf-8")) if allres_p.exists() else {}
+if args.rescore:
+    res["seconds"] = allres.get(f"{tag}|{args.set}", {}).get("seconds")
 allres[f"{tag}|{args.set}"] = res
 allres_p.write_text(json.dumps(allres, ensure_ascii=False, indent=1), encoding="utf-8")
 print(json.dumps({k: v for k, v in res.items() if k not in ("per_note", "per_field_halluc")}, ensure_ascii=False))
