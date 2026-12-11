@@ -5,6 +5,7 @@
 | **Term Project #1** | 한국어 서술형 글쓰기 자동 채점 (AES) | 저장소 루트 (이 문서 아래 내용, 보고서 `1102543003.pdf`) |
 | **Term Project #2 · Step 1** | 프로젝트 제안서: 연구실 인수인계 노트 | [`term-project2/step1-proposal/`](term-project2/step1-proposal/) |
 | **Term Project #2 · Step 2** | 프로토타입: 로컬 LLM 기반 연구노트 정리·질의응답·인수인계 | [`term-project2/step2-prototype/`](term-project2/step2-prototype/) (보고서 `report/1102543003_step2.pdf`) |
+| **Term Project #2 · Step 3** | 데이터 확장·파인튜닝: 합성 메모 1,000건, Qwen2.5 3B QLoRA | [`term-project2/step3-finetuning/`](term-project2/step3-finetuning/) (보고서 `report/1102543003_step3.pdf`) |
 
 ---
 

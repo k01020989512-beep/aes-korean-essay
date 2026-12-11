@@ -1,0 +1,100 @@
+{
+ "seconds": 799,
+ "n_train": 1000,
+ "epochs": 1,
+ "log": [
+  {
+   "loss": 1.4645,
+   "grad_norm": 1.013261318206787,
+   "learning_rate": 0.00019985334138511237,
+   "epoch": 0.08,
+   "step": 5
+  },
+  {
+   "loss": 0.584,
+   "grad_norm": 0.7263698577880859,
+   "learning_rate": 0.00019476531711828027,
+   "epoch": 0.16,
+   "step": 10
+  },
+  {
+   "loss": 0.1628,
+   "grad_norm": 0.585941731929779,
+   "learning_rate": 0.00018276889981568906,
+   "epoch": 0.24,
+   "step": 15
+  },
+  {
+   "loss": 0.0765,
+   "grad_norm": 0.42792385816574097,
+   "learning_rate": 0.00016473862847818277,
+   "epoch": 0.32,
+   "step": 20
+  },
+  {
+   "loss": 0.0332,
+   "grad_norm": 0.23790664970874786,
+   "learning_rate": 0.00014198891015602646,
+   "epoch": 0.4,
+   "step": 25
+  },
+  {
+   "loss": 0.0216,
+   "grad_norm": 0.29543498158454895,
+   "learning_rate": 0.0001161781996552765,
+   "epoch": 0.48,
+   "step": 30
+  },
+  {
+   "loss": 0.013,
+   "grad_norm": 0.2417200207710266,
+   "learning_rate": 8.918809815760585e-05,
+   "epoch": 0.56,
+   "step": 35
+  },
+  {
+   "loss": 0.0082,
+   "grad_norm": 0.1810770183801651,
+   "learning_rate": 6.298618446600856e-05,
+   "epoch": 0.64,
+   "step": 40
+  },
+  {
+   "loss": 0.0084,
+   "grad_norm": 0.1335563361644745,
+   "learning_rate": 3.948257848062351e-05,
+   "epoch": 0.72,
+   "step": 45
+  },
+  {
+   "loss": 0.0045,
+   "grad_norm": 0.1484953910112381,
+   "learning_rate": 2.0390693429435627e-05,
+   "epoch": 0.8,
+   "step": 50
+  },
+  {
+   "loss": 0.0047,
+   "grad_norm": 0.07956966012716293,
+   "learning_rate": 7.102328018320858e-06,
+   "epoch": 0.88,
+   "step": 55
+  },
+  {
+   "loss": 0.003,
+   "grad_norm": 0.13731123507022858,
+   "learning_rate": 5.862042845640403e-07,
+   "epoch": 0.96,
+   "step": 60
+  },
+  {
+   "train_runtime": 798.8177,
+   "train_samples_per_second": 1.252,
+   "train_steps_per_second": 0.078,
+   "total_flos": 6260073099608064.0,
+   "train_loss": 0.19240376864740205,
+   "epoch": 0.992,
+   "step": 62
+  }
+ ]
+}

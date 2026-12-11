@@ -1,0 +1,480 @@
+[
+ {
+  "id": "N01",
+  "raw": "```json\n{\n  \"date\": \"2024-03-12\",\n  \"recorded_by\": \"박선배\",\n  \"experiment_details\": {\n    \"first_experiment_record\": true,\n    \"exposure_time\": \"10초\",\n    \"power\": \"5mW\",\n    \"ratio\": \"R:O 1:1\",\n    \"uv_heating_time\": \"2분\",\n    \"development_percentage\": \"31%\",\n    \"notes\": \"노광 부족한듯 다음엔 늘려보기\"\n  },\n  \"parameters\": {\n    \"film_type\": \"PP필름 새거\",\n    \"temperature\": \"45/0도\",\n    \"exposure_power\": \"532 DPSS\",\n    \"exposure_duration\": \"10초\",\n    \"heating_time\": \"2분\",\n    \"development_percentage\": \"31%\"\n  },\n  \"missing_questions\": []\n}\n```",
+  "pred": {
+   "date": "2024-03-12",
+   "recorded_by": "박선배",
+   "experiment_details": {
+    "first_experiment_record": true,
+    "exposure_time": "10초",
+    "power": "5mW",
+    "ratio": "R:O 1:1",
+    "uv_heating_time": "2분",
+    "development_percentage": "31%",
+    "notes": "노광 부족한듯 다음엔 늘려보기"
+   },
+   "parameters": {
+    "film_type": "PP필름 새거",
+    "temperature": "45/0도",
+    "exposure_power": "532 DPSS",
+    "exposure_duration": "10초",
+    "heating_time": "2분",
+    "development_percentage": "31%"
+   },
+   "missing_questions": []
+  }
+ },
+ {
+  "id": "N02",
+  "raw": "```json\n{\n  \"date\": \"2024년 3월 15일\",\n  \"experimenter\": \"박선배\",\n  \"conditions\": {\n    \"frequency\": \"532\",\n    \"duration_increase\": \"20초\",\n    \"previous_conditions\": \"3/12\",\n    \"power\": \"5mW\",\n    \"ratio\": \"1:1\",\n    \"angle\": \"45/0\",\n    \"film\": \"새필름\",\n    \"uv_time\": \"2분\",\n    \"temperature\": \"23\",\n    \"humidity\": \"45\",\n    \"de\": \"72%\"\n  },\n  \"notes\": null,\n  \"missing_questions\": null\n}\n```",
+  "pred": {
+   "date": "2024년 3월 15일",
+   "experimenter": "박선배",
+   "conditions": {
+    "frequency": "532",
+    "duration_increase": "20초",
+    "previous_conditions": "3/12",
+    "power": "5mW",
+    "ratio": "1:1",
+    "angle": "45/0",
+    "film": "새필름",
+    "uv_time": "2분",
+    "temperature": "23",
+    "humidity": "45",
+    "de": "72%"
+   },
+   "notes": null,
+   "missing_questions": null
+  }
+ },
+ {
+  "id": "N03",
+  "raw": "```json\n{\n  \"date\": \"2024-03-19\",\n  \"duration\": \"40초\",\n  \"power\": {\n    \"532nm\": \"5mW\"\n  },\n  \"beam_ratio\": \"1:1\",\n  \"efficiency\": {\n    \"DE\": \"48%\"\n  },\n  \"observation\": \"과노광인듯\",\n  \"notes\": null,\n  \"missing_questions\": null\n}\n```",
+  "pred": {
+   "date": "2024-03-19",
+   "duration": "40초",
+   "power": {
+    "532nm": "5mW"
+   },
+   "beam_ratio": "1:1",
+   "efficiency": {
+    "DE": "48%"
+   },
+   "observation": "과노광인듯",
+   "notes": null,
+   "missing_questions": null
+  }
+ },
+ {
+  "id": "N04",
+  "raw": "```json\n{\n  \"date\": \"2024-03-26\",\n  \"experimenter\": \"박선배\",\n  \"experiment_details\": {\n    \"condition\": \"R:O 1:3\",\n    \"duration\": \"20초\",\n    \"power\": \"5mW\",\n    \"DE\": \"39%\",\n    \"beam_diversity\": \"1:1\"\n  },\n  \"results\": {\n    \"comparison\": \"빔비 1:1이 훨씬 나음\"\n  },\n  \"missing_questions\": []\n}\n```",
+  "pred": {
+   "date": "2024-03-26",
+   "experimenter": "박선배",
+   "experiment_details": {
+    "condition": "R:O 1:3",
+    "duration": "20초",
+    "power": "5mW",
+    "DE": "39%",
+    "beam_diversity": "1:1"
+   },
+   "results": {
+    "comparison": "빔비 1:1이 훨씬 나음"
+   },
+   "missing_questions": []
+  }
+ },
+ {
+  "id": "N05",
+  "raw": "```json\n{\n  \"date\": \"2024-04-02\",\n  \"failure_reason\": \"4/2 기록 실패\",\n  \"notes\": \"줄무늬 다 뭉개짐 DE 5%\",\n  \"environment\": {\n    \"vibration\": \"진동 의심\"\n  },\n  \"equipment\": {\n    \"air_conditioner\": true\n  },\n  \"actions_taken\": null,\n  \"missing_questions\": null\n}\n```",
+  "pred": {
+   "date": "2024-04-02",
+   "failure_reason": "4/2 기록 실패",
+   "notes": "줄무늬 다 뭉개짐 DE 5%",
+   "environment": {
+    "vibration": "진동 의심"
+   },
+   "equipment": {
+    "air_conditioner": true
+   },
+   "actions_taken": null,
+   "missing_questions": null
+  }
+ },
+ {
+  "id": "N06",
+  "raw": "```json\n{\n  \"date\": \"2024-04-04\",\n  \"research_notes\": {\n    \"experiment_date\": null,\n    \"temperature_control\": \"AC off\",\n    \"condition_value\": \"DE 70%\",\n    \"waiting_time\": \"10 minutes\",\n    \"repeated_experiment\": true,\n    \"table_used\": true\n  },\n  \"missing_questions\": [\n    \"experiment_date\"\n  ]\n}\n```",
+  "pred": {
+   "date": "2024-04-04",
+   "research_notes": {
+    "experiment_date": null,
+    "temperature_control": "AC off",
+    "condition_value": "DE 70%",
+    "waiting_time": "10 minutes",
+    "repeated_experiment": true,
+    "table_used": true
+   },
+   "missing_questions": [
+    "experiment_date"
+   ]
+  }
+ },
+ {
+  "id": "N07",
+  "raw": "```json\n{\n  \"date\": \"2024-04-18\",\n  \"exposure_time\": \"UV 경화\",\n  \"status\": \"깜빡\",\n  \"measurement_1\": {\n    \"value\": \"DE 68%\",\n    \"date\": \"2024-04-18\"\n  },\n  \"measurement_2\": {\n    \"value\": \"DE 52%\",\n    \"date\": \"2024-04-19\"\n  },\n  \"condition\": \"경화 안됨\",\n  \"consequence\": \"불안정\"\n}\n```\nmissing_questions: [\"경화 성공 여부\"]\n",
+  "pred": {
+   "date": "2024-04-18",
+   "exposure_time": "UV 경화",
+   "status": "깜빡",
+   "measurement_1": {
+    "value": "DE 68%",
+    "date": "2024-04-18"
+   },
+   "measurement_2": {
+    "value": "DE 52%",
+    "date": "2024-04-19"
+   },
+   "condition": "경화 안됨",
+   "consequence": "불안정"
+  }
+ },
+ {
+  "id": "N08",
+  "raw": "```json\n{\n  \"date\": \"2024-05-07\",\n  \"experimenter\": \"박선배\",\n  \"experiment_date\": \"2024-05-07\",\n  \"equipment_used\": {\n    \"type\": \"HeNe\",\n    \"model\": \"633\"\n  },\n  \"duration\": 20,\n  \"result\": {\n    \"DE\": 18,\n    \"color\": \"빨강\",\n    \"film_density\": \"낮음\"\n  },\n  \"notes\": null,\n  \"missing_questions\": null\n}\n```",
+  "pred": {
+   "date": "2024-05-07",
+   "experimenter": "박선배",
+   "experiment_date": "2024-05-07",
+   "equipment_used": {
+    "type": "HeNe",
+    "model": "633"
+   },
+   "duration": 20,
+   "result": {
+    "DE": 18,
+    "color": "빨강",
+    "film_density": "낮음"
+   },
+   "notes": null,
+   "missing_questions": null
+  }
+ },
+ {
+  "id": "N09",
+  "raw": "```json\n{\n  \"date\": \"2024-05-10\",\n  \"trial_number\": 633,\n  \"duration\": \"40초\",\n  \"DE_percentage\": 55,\n  \"experiments\": null,\n  \"missing_questions\": null\n}\n```",
+  "pred": {
+   "date": "2024-05-10",
+   "trial_number": 633,
+   "duration": "40초",
+   "DE_percentage": 55,
+   "experiments": null,
+   "missing_questions": null
+  }
+ },
+ {
+  "id": "N10",
+  "raw": "```json\n{\n  \"date\": \"2024-05-14\",\n  \"wavelength\": \"633 nm\",\n  \"duration\": \"50 초\",\n  \"power_output\": \"10 mW\",\n  \"ratio\": \"1:1\",\n  \"angle\": \"45/0\",\n  \"uv_duration\": \"2 분\",\n  \"efficiency\": \"66%\",\n  \"comparison_wavelength\": \"532 nm\",\n  \"comparison_ratio\": \"2.5 배\",\n  \"missing_questions\": []\n}\n```",
+  "pred": {
+   "date": "2024-05-14",
+   "wavelength": "633 nm",
+   "duration": "50 초",
+   "power_output": "10 mW",
+   "ratio": "1:1",
+   "angle": "45/0",
+   "uv_duration": "2 분",
+   "efficiency": "66%",
+   "comparison_wavelength": "532 nm",
+   "comparison_ratio": "2.5 배",
+   "missing_questions": []
+  }
+ },
+ {
+  "id": "N11",
+  "raw": "```json\n{\n  \"date\": \"2024-06-11\",\n  \"experimenter\": \"박선배\",\n  \"experiment_date\": null,\n  \"experiment_name\": null,\n  \"experiment_number\": \"6/11\",\n  \"subject_number\": null,\n  \"subject_names\": [\"DPSS\", \"532\"],\n  \"duration\": \"20초\",\n  \"results\": {\n    \"DE\": \"41%\",\n    \"feeling\": \"과노광\"\n  },\n  \"notes\": null,\n  \"missing_questions\": null\n}\n```",
+  "pred": {
+   "date": "2024-06-11",
+   "experimenter": "박선배",
+   "experiment_date": null,
+   "experiment_name": null,
+   "experiment_number": "6/11",
+   "subject_number": null,
+   "subject_names": [
+    "DPSS",
+    "532"
+   ],
+   "duration": "20초",
+   "results": {
+    "DE": "41%",
+    "feeling": "과노광"
+   },
+   "notes": null,
+   "missing_questions": null
+  }
+ },
+ {
+  "id": "N12",
+  "raw": "```json\n{\n  \"date\": \"2024-06-13\",\n  \"powerSetting\": {\n    \"frequency\": 473,\n    \"duration\": 12,\n    \"powerLevel\": 3,\n    \"ratio\": 1,\n    \"targetAngle\": 45,\n    \"missing_questions\": null,\n    \"depletionTime\": \"UV2분\",\n    \"efficiency\": \"69%\",\n    \"color\": \"파란색\",\n    \"notes\": \"짧게\"\n  },\n  \"missing_questions\": null\n}\n```",
+  "pred": {
+   "date": "2024-06-13",
+   "powerSetting": {
+    "frequency": 473,
+    "duration": 12,
+    "powerLevel": 3,
+    "ratio": 1,
+    "targetAngle": 45,
+    "missing_questions": null,
+    "depletionTime": "UV2분",
+    "efficiency": "69%",
+    "color": "파란색",
+    "notes": "짧게"
+   },
+   "missing_questions": null
+  }
+ },
+ {
+  "id": "N13",
+  "raw": "```json\n{\n  \"date\": \"2024년 7월 9일\",\n  \"recorded_by\": \"박선배\",\n  \"experiment_details\": {\n    \"condition\": {\n      \"duration\": \"20s\",\n      \"power\": \"5mW\",\n      \"ratio\": \"1:1\"\n    },\n    \"result\": {\n      \"DE\": \"44%\"\n    },\n    \"environmental_factors\": {\n      \"humidity\": \"68%\"\n    },\n    \"causes_of_variations\": {\n      \"possible_influence\": \"습도\"\n    }\n  },\n  \"missing_questions\": []\n}\n```",
+  "pred": {
+   "date": "2024년 7월 9일",
+   "recorded_by": "박선배",
+   "experiment_details": {
+    "condition": {
+     "duration": "20s",
+     "power": "5mW",
+     "ratio": "1:1"
+    },
+    "result": {
+     "DE": "44%"
+    },
+    "environmental_factors": {
+     "humidity": "68%"
+    },
+    "causes_of_variations": {
+     "possible_influence": "습도"
+    }
+   },
+   "missing_questions": []
+  }
+ },
+ {
+  "id": "N14",
+  "raw": "```json\n{\n  \"date\": \"2024-07-11\",\n  \"experiments\": [\n    {\n      \"condition\": \"제습기 작동\",\n      \"duration\": \"3시간\",\n      \"humidity_target\": \"47%\",\n      \"humidity_actual\": \"47%\",\n      \"dehumidification_efficiency\": \"DE 71%\"\n    }\n  ],\n  \"notes\": \"습도가 60% 이상이 되면 기록하지 않도록 한다.\",\n  \"missing_questions\": []\n}\n```",
+  "pred": {
+   "date": "2024-07-11",
+   "experiments": [
+    {
+     "condition": "제습기 작동",
+     "duration": "3시간",
+     "humidity_target": "47%",
+     "humidity_actual": "47%",
+     "dehumidification_efficiency": "DE 71%"
+    }
+   ],
+   "notes": "습도가 60% 이상이 되면 기록하지 않도록 한다.",
+   "missing_questions": []
+  }
+ },
+ {
+  "id": "N15",
+  "raw": "```json\n{\n  \"date\": \"2024년 8월 20일\",\n  \"recorded_by\": \"박선배\",\n  \"experiment_notes\": {\n    \"condition\": \"기준조건\",\n    \"DE_percentage\": 50,\n    \"film_age\": \"4개월\",\n    \"film_open_date\": null,\n    \"filming_location\": null,\n    \"camera_model\": null,\n    \"shooting_duration\": null,\n    \"lighting_conditions\": null,\n    \"weather_conditions\": null,\n    \"sound_quality\": null,\n    \"color_balance\": null,\n    \"sharpness\": null,\n    \"contrast\": null,\n    \"resolution\": null,\n    \"shutter_speed\": null,\n    \"aperture\": null,\n    \"exposure_time\": null,\n    \"iso_sensitivity\": null,\n    \"color_temperature\": null,\n    \"white_balance\": null,\n    \"cropping\": null,\n    \"post_production\": null,\n    \"editing_software\": null,\n    \"audio_levels\": null,\n    \"audio_mixing\": null,\n    \"audio_recording_device\": null,\n    \"audio_recording_format\": null,\n    \"audio_channels\": null,\n    \"audio_sample_rate\": null,\n    \"audio_bit_depth\": null,\n    \"audio_preemphasis\": null,\n    \"audio_normalization\": null,\n    \"audio_compression\": null,\n    \"audio_effects\": null,\n    \"audio_levels_adjustment\": null,\n    \"audio_mixing_adjustment\": null,\n    \"audio_recording_device_type\": null,\n    \"audio_recording_device_brand\": null,\n    \"audio_recording_device_model\": null,\n    \"audio_recording_device_serial_number\": null,\n    \"audio_recording_device_license_key\": null,\n    \"audio_recording_device_license_status\": null,\n    \"audio_recording_device_license_expiration_date\": null,\n    \"audio_recording_device_license_usage_limit\": null,\n    \"audio_recording_device_license_usage_count\": null,\n    \"audio_recording_device_license_usage_remaining\": null,\n    \"audio_recording_device_license_usage_limit_remaining\": null,\n    \"audio_recording_device_license_usage_limit_remaining_percentage\": null,\n    \"audio_recording_device_license_usage_limit_remaining_percentage_value\": null,\n    \"audio_recording_device_license_usage_limit_remaining_percentage_value_value\": null,\n    \"audio_recording_device_license_usage_limit_remaining_percentage_value_value_value\": null,\n    \"audio_recording_device",
+  "pred": null
+ },
+ {
+  "id": "N16",
+  "raw": "```json\n{\n  \"date\": \"2024년 8월 22일\",\n  \"author\": \"박선배\",\n  \"notes\": {\n    \"experiment\": null,\n    \"condition\": \"새필름\",\n    \"effect\": \"DE 73%\",\n    \"observation\": \"개봉 3개월 넘은 필름은 효율 떨어짐\",\n    \"recommendation\": \"냉장보관+3개월 내 사용\"\n  }\n}\n```",
+  "pred": {
+   "date": "2024년 8월 22일",
+   "author": "박선배",
+   "notes": {
+    "experiment": null,
+    "condition": "새필름",
+    "effect": "DE 73%",
+    "observation": "개봉 3개월 넘은 필름은 효율 떨어짐",
+    "recommendation": "냉장보관+3개월 내 사용"
+   }
+  }
+ },
+ {
+  "id": "N17",
+  "raw": "```json\n{\n  \"date\": \"2024년 9월 24일\",\n  \"experimenter\": \"박선배\",\n  \"conditions\": {\n    \"baseline_angle\": \"50도\",\n    \"object_wave\": \"0\",\n    \"duration\": \"20초\",\n    \"power\": \"5mW\",\n    \"ratio\": \"1:1\",\n    \"efficiency\": \"70%\",\n    \"reflection_angle_change\": true,\n    \"angle_adjusted\": true,\n    \"efficiency_stable\": true\n  },\n  \"notes\": null,\n  \"missing_questions\": null\n}\n```",
+  "pred": {
+   "date": "2024년 9월 24일",
+   "experimenter": "박선배",
+   "conditions": {
+    "baseline_angle": "50도",
+    "object_wave": "0",
+    "duration": "20초",
+    "power": "5mW",
+    "ratio": "1:1",
+    "efficiency": "70%",
+    "reflection_angle_change": true,
+    "angle_adjusted": true,
+    "efficiency_stable": true
+   },
+   "notes": null,
+   "missing_questions": null
+  }
+ },
+ {
+  "id": "N18",
+  "raw": "```json\n{\n  \"date\": \"2024-10-15\",\n  \"experimenter\": \"박선배\",\n  \"experiment_details\": {\n    \"date\": \"2024-10-15\",\n    \"experiment_type\": \"순차기록 실험\",\n    \"film_sequence\": [\"633\", \"532\", \"473\"],\n    \"conditions\": {\n      \"same_condition\": null,\n      \"parameters\": null,\n      \"environment\": null\n    },\n    \"results\": {\n      \"DE_value\": 22,\n      \"DE_percentage\": 22,\n      \"film_number\": \"473\",\n      \"DE_measurement\": null\n    },\n    \"notes\": null,\n    \"missing_questions\": [\n      \"기준 조건\",\n      \"파라미터\",\n      \"환경\"\n    ]\n  }\n}\n```",
+  "pred": {
+   "date": "2024-10-15",
+   "experimenter": "박선배",
+   "experiment_details": {
+    "date": "2024-10-15",
+    "experiment_type": "순차기록 실험",
+    "film_sequence": [
+     "633",
+     "532",
+     "473"
+    ],
+    "conditions": {
+     "same_condition": null,
+     "parameters": null,
+     "environment": null
+    },
+    "results": {
+     "DE_value": 22,
+     "DE_percentage": 22,
+     "film_number": "473",
+     "DE_measurement": null
+    },
+    "notes": null,
+    "missing_questions": [
+     "기준 조건",
+     "파라미터",
+     "환경"
+    ]
+   }
+  }
+ },
+ {
+  "id": "N19",
+  "raw": "```json\n{\n  \"date\": \"2024-10-29\",\n  \"exposure\": {\n    \"633\": 35,\n    \"532\": 14,\n    \"473\": 9\n  },\n  \"efficiency\": {\n    \"633\": 48,\n    \"532\": 51,\n    \"473\": 46\n  },\n  \"balance\": \"균형 맞음\",\n  \"multi_record\": {\n    \"efficiency\": 70\n  },\n  \"notes\": \"다중기록은 단일의 약 70%씩 노출\"\n}\n```",
+  "pred": {
+   "date": "2024-10-29",
+   "exposure": {
+    "633": 35,
+    "532": 14,
+    "473": 9
+   },
+   "efficiency": {
+    "633": 48,
+    "532": 51,
+    "473": 46
+   },
+   "balance": "균형 맞음",
+   "multi_record": {
+    "efficiency": 70
+   },
+   "notes": "다중기록은 단일의 약 70%씩 노출"
+  }
+ },
+ {
+  "id": "N20",
+  "raw": "```json\n{\n  \"date\": \"2024년\",\n  \"author\": \"박선배\",\n  \"experiments\": [\n    {\n      \"condition\": \"UV 경화 시간\",\n      \"initial_value\": \"5분\",\n      \"new_value\": \"5분\",\n      \"comparison\": {\n        \"control_value\": \"2분\",\n        \"difference\": \"차이 없음\"\n      },\n      \"result\": {\n        \"DE\": \"72%\"\n      }\n    }\n  ],\n  \"missing_questions\": []\n}\n```",
+  "pred": {
+   "date": "2024년",
+   "author": "박선배",
+   "experiments": [
+    {
+     "condition": "UV 경화 시간",
+     "initial_value": "5분",
+     "new_value": "5분",
+     "comparison": {
+      "control_value": "2분",
+      "difference": "차이 없음"
+     },
+     "result": {
+      "DE": "72%"
+     }
+    }
+   ],
+   "missing_questions": []
+  }
+ },
+ {
+  "id": "N21",
+  "raw": "```json\n{\n  \"date\": \"2024-12-03\",\n  \"temperature\": {\n    \"ambient\": 18,\n    \"heater_target\": null\n  },\n  \"humidity\": {\n    \"current\": 63,\n    \"desired\": null\n  },\n  \"notes\": \"히터로 22-24도 맞추면 될 듯\",\n  \"missing_questions\": []\n}\n```",
+  "pred": {
+   "date": "2024-12-03",
+   "temperature": {
+    "ambient": 18,
+    "heater_target": null
+   },
+   "humidity": {
+    "current": 63,
+    "desired": null
+   },
+   "notes": "히터로 22-24도 맞추면 될 듯",
+   "missing_questions": []
+  }
+ },
+ {
+  "id": "N22",
+  "raw": "```json\n{\n  \"date\": \"2024-12-05\",\n  \"temperature\": {\n    \"heater_on\": true,\n    \"set_temperature\": 23,\n    \"baseline_temperature\": 532\n  },\n  \"dew_point\": 72,\n  \"notes\": null,\n  \"missing_questions\": [\n    \"기온 설정\"\n  ]\n}\n```",
+  "pred": {
+   "date": "2024-12-05",
+   "temperature": {
+    "heater_on": true,
+    "set_temperature": 23,
+    "baseline_temperature": 532
+   },
+   "dew_point": 72,
+   "notes": null,
+   "missing_questions": [
+    "기온 설정"
+   ]
+  }
+ },
+ {
+  "id": "N23",
+  "raw": "```json\n{\n  \"date\": \"2025년 1월 14일\",\n  \"experimenter\": \"박선배\",\n  \"notes\": {\n    \"experiment_details\": {\n      \"date\": \"2025년 1월 14일\",\n      \"laser_output_issue\": {\n        \"issue_description\": \"레이저 출력이 작동하지 않아 5mW 설정이 3.8mW로 측정됨\",\n        \"adjustment\": {\n          \"adjustment_method\": \"노출 시간을 26초로 보정하여 DE 70%로 맞춤\",\n          \"output_setting\": \"5mW 설정\",\n          \"measured_output\": \"3.8mW\"\n        }\n      },\n      \"key_factor\": {\n        \"factor\": \"노출량(출력x시간)의 정확한 맞춤이 중요\"\n      }\n    },\n    \"missing_questions\": []\n  }\n}\n```",
+  "pred": {
+   "date": "2025년 1월 14일",
+   "experimenter": "박선배",
+   "notes": {
+    "experiment_details": {
+     "date": "2025년 1월 14일",
+     "laser_output_issue": {
+      "issue_description": "레이저 출력이 작동하지 않아 5mW 설정이 3.8mW로 측정됨",
+      "adjustment": {
+       "adjustment_method": "노출 시간을 26초로 보정하여 DE 70%로 맞춤",
+       "output_setting": "5mW 설정",
+       "measured_output": "3.8mW"
+      }
+     },
+     "key_factor": {
+      "factor": "노출량(출력x시간)의 정확한 맞춤이 중요"
+     }
+    },
+    "missing_questions": []
+   }
+  }
+ },
+ {
+  "id": "N24",
+  "raw": "```json\n{\n  \"date\": \"2025년 2월 11일\",\n  \"researcher\": \"박선배\",\n  \"experiment_details\": {\n    \"date\": null,\n    \"duration\": \"20s\",\n    \"power\": \"5mW\",\n    \"ratio\": \"1:1\",\n    \"film_type\": \"새필름\",\n    \"exposure_time\": \"UV 2분\",\n    \"humidity\": \"50%\",\n    \"temperature\": \"23°C\",\n    \"table\": \"테이블\",\n    \"waiting_time\": \"10분대기\",\n    \"development_efficacy\": \"DE 72%\",\n    \"reproduction\": \"재현됨\"\n  },\n  \"missing_questions\": []\n}\n```",
+  "pred": {
+   "date": "2025년 2월 11일",
+   "researcher": "박선배",
+   "experiment_details": {
+    "date": null,
+    "duration": "20s",
+    "power": "5mW",
+    "ratio": "1:1",
+    "film_type": "새필름",
+    "exposure_time": "UV 2분",
+    "humidity": "50%",
+    "temperature": "23°C",
+    "table": "테이블",
+    "waiting_time": "10분대기",
+    "development_efficacy": "DE 72%",
+    "reproduction": "재현됨"
+   },
+   "missing_questions": []
+  }
+ }
+]

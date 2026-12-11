@@ -1,0 +1,233 @@
+[
+ {
+  "id": "T01",
+  "raw": "```json\n{\n  \"date\": \"2025-03-04\",\n  \"experimenter\": \"최유진\",\n  \"experiment_details\": {\n    \"laser_wavelength\": \"532nm\",\n    \"experiment_duration\": \"15s\",\n    \"power_output\": \"4mW\",\n    \"ratio_of_interest\": \"1:1\",\n    \"relative_humidity\": \"48%\",\n    \"temperature\": \"22C\",\n    \"uv_curing_time\": \"2min\",\n    \"degradation_efficiency\": \"67%\"\n  },\n  \"notes\": \"ok\"\n}\n```",
+  "pred": {
+   "date": "2025-03-04",
+   "experimenter": "최유진",
+   "experiment_details": {
+    "laser_wavelength": "532nm",
+    "experiment_duration": "15s",
+    "power_output": "4mW",
+    "ratio_of_interest": "1:1",
+    "relative_humidity": "48%",
+    "temperature": "22C",
+    "uv_curing_time": "2min",
+    "degradation_efficiency": "67%"
+   },
+   "notes": "ok"
+  }
+ },
+ {
+  "id": "T02",
+  "raw": "```json\n{\n  \"date\": \"2025-03-06\",\n  \"experimenter\": \"최유진\",\n  \"experiment_details\": {\n    \"condition\": \"633\",\n    \"exposure_time\": null,\n    \"efficiency\": \"21%\",\n    \"next_plan\": \"시간 두 배로\"\n  },\n  \"missing_questions\": [\n    \"노출 시간\",\n    \"효율성 원인\"\n  ]\n}\n```",
+  "pred": {
+   "date": "2025-03-06",
+   "experimenter": "최유진",
+   "experiment_details": {
+    "condition": "633",
+    "exposure_time": null,
+    "efficiency": "21%",
+    "next_plan": "시간 두 배로"
+   },
+   "missing_questions": [
+    "노출 시간",
+    "효율성 원인"
+   ]
+  }
+ },
+ {
+  "id": "T03",
+  "raw": "```json\n{\n  \"date\": \"2025-03-07\",\n  \"exposure_time\": \"30초\",\n  \"DE_percentage\": \"54%\",\n  \"settings\": null,\n  \"missing_questions\": null\n}\n```",
+  "pred": {
+   "date": "2025-03-07",
+   "exposure_time": "30초",
+   "DE_percentage": "54%",
+   "settings": null,
+   "missing_questions": null
+  }
+ },
+ {
+  "id": "T04",
+  "raw": "```json\n{\n  \"date\": \"2025년\",\n  \"recorded_by\": \"최유진\",\n  \"experiments\": [\n    {\n      \"date\": \"2025년 3월 10일\",\n      \"equipment_used\": {\n        \"type\": \"PP film\",\n        \"condition\": \"오픈된 약 5개월\"\n      },\n      \"settings\": {\n        \"pulse_diameter\": \"473 μm\",\n        \"pulsing_duration\": \"10s\",\n        \"power\": \"3mW\",\n        \"detection_efficiency\": \"38%\"\n      },\n      \"results\": {\n        \"notes\": \"필름 탓인듯\"\n      }\n    }\n  ],\n  \"missing_questions\": []\n}\n```",
+  "pred": {
+   "date": "2025년",
+   "recorded_by": "최유진",
+   "experiments": [
+    {
+     "date": "2025년 3월 10일",
+     "equipment_used": {
+      "type": "PP film",
+      "condition": "오픈된 약 5개월"
+     },
+     "settings": {
+      "pulse_diameter": "473 μm",
+      "pulsing_duration": "10s",
+      "power": "3mW",
+      "detection_efficiency": "38%"
+     },
+     "results": {
+      "notes": "필름 탓인듯"
+     }
+    }
+   ],
+   "missing_questions": []
+  }
+ },
+ {
+  "id": "T05",
+  "raw": "```json\n{\n  \"date\": \"2025-03-12\",\n  \"experiments\": [\n    {\n      \"condition\": \"테이블 띄우자마자\",\n      \"result\": {\n        \"success\": false,\n        \"reason\": \"줄무늬 없음\",\n        \"failure_reason\": \"DE 2%\"\n      }\n    }\n  ],\n  \"missing_questions\": []\n}\n```",
+  "pred": {
+   "date": "2025-03-12",
+   "experiments": [
+    {
+     "condition": "테이블 띄우자마자",
+     "result": {
+      "success": false,
+      "reason": "줄무늬 없음",
+      "failure_reason": "DE 2%"
+     }
+    }
+   ],
+   "missing_questions": []
+  }
+ },
+ {
+  "id": "T06",
+  "raw": "```json\n{\n  \"date\": \"2025년 3월 13일\",\n  \"experimenter\": \"최유진\",\n  \"experiment\": {\n    \"diode\": {\n      \"type\": \"3/13 520 다이오드\",\n      \"measurement\": {\n        \"output_power\": 6.2,\n        \"time\": \"20초\",\n        \"humidity\": 52,\n        \"DE\": 59\n      }\n    },\n    \"notes\": null,\n    \"missing_questions\": [\"측정 시 사용된 전압\", \"측정 시 사용된 저항\"]\n  }\n}\n```",
+  "pred": {
+   "date": "2025년 3월 13일",
+   "experimenter": "최유진",
+   "experiment": {
+    "diode": {
+     "type": "3/13 520 다이오드",
+     "measurement": {
+      "output_power": 6.2,
+      "time": "20초",
+      "humidity": 52,
+      "DE": 59
+     }
+    },
+    "notes": null,
+    "missing_questions": [
+     "측정 시 사용된 전압",
+     "측정 시 사용된 저항"
+    ]
+   }
+  }
+ },
+ {
+  "id": "T07",
+  "raw": "```json\n{\n  \"date\": \"2025년 3월 17일\",\n  \"experiments\": [\n    {\n      \"experiment_date\": \"2025년 3월 17일\",\n      \"material_used\": \"은염 건판\",\n      \"time\": \"532 초\",\n      \"development_efficacy\": \"44%\",\n      \"conditions\": null,\n      \"missing_questions\": null\n    }\n  ],\n  \"notes\": null,\n  \"details\": null\n}\n```",
+  "pred": {
+   "date": "2025년 3월 17일",
+   "experiments": [
+    {
+     "experiment_date": "2025년 3월 17일",
+     "material_used": "은염 건판",
+     "time": "532 초",
+     "development_efficacy": "44%",
+     "conditions": null,
+     "missing_questions": null
+    }
+   ],
+   "notes": null,
+   "details": null
+  }
+ },
+ {
+  "id": "T08",
+  "raw": "```json\n{\n  \"date\": \"2025년 3월 18일\",\n  \"performer\": \"최유진\",\n  \"conditions\": {\n    \"temperature\": null,\n    \"humidity\": 65,\n    \"DE\": 47\n  },\n  \"notes\": \"습도 영향 확인 필요\",\n  \"missing_questions\": []\n}\n```",
+  "pred": {
+   "date": "2025년 3월 18일",
+   "performer": "최유진",
+   "conditions": {
+    "temperature": null,
+    "humidity": 65,
+    "DE": 47
+   },
+   "notes": "습도 영향 확인 필요",
+   "missing_questions": []
+  }
+ },
+ {
+  "id": "T09",
+  "raw": "```json\n{\n  \"date\": \"2025년 3월 19일\",\n  \"experimenter\": \"최유진\",\n  \"experiment_details\": {\n    \"type\": \"투과형\",\n    \"parameters\": {\n      \"power\": null,\n      \"beam_ratio\": \"2:1\",\n      \"angle\": \"30/10\",\n      \"material\": \"UV 경화 생략\"\n    },\n    \"results\": {\n      \"transmittance\": \"71%\",\n      \"time\": \"25초\",\n      \"wavelength\": \"5mW\"\n    }\n  },\n  \"missing_questions\": [\n    \"UV 경화 시간\",\n    \"물질 이름\"\n  ]\n}\n```",
+  "pred": {
+   "date": "2025년 3월 19일",
+   "experimenter": "최유진",
+   "experiment_details": {
+    "type": "투과형",
+    "parameters": {
+     "power": null,
+     "beam_ratio": "2:1",
+     "angle": "30/10",
+     "material": "UV 경화 생략"
+    },
+    "results": {
+     "transmittance": "71%",
+     "time": "25초",
+     "wavelength": "5mW"
+    }
+   },
+   "missing_questions": [
+    "UV 경화 시간",
+    "물질 이름"
+   ]
+  }
+ },
+ {
+  "id": "T10",
+  "raw": "```json\n{\n  \"date\": \"2025년 3월 20일\",\n  \"temperature\": \"19도\",\n  \"heater_status\": \"고장\",\n  \"laser_model\": \"633 HeNe\",\n  \"pulse_duration\": \"45s\",\n  \"power_output\": \"10mW\",\n  \"beam_ratio\": \"1:1\",\n  \"efficiency\": \"52%\",\n  \"notes\": null,\n  \"missing_questions\": null\n}\n```",
+  "pred": {
+   "date": "2025년 3월 20일",
+   "temperature": "19도",
+   "heater_status": "고장",
+   "laser_model": "633 HeNe",
+   "pulse_duration": "45s",
+   "power_output": "10mW",
+   "beam_ratio": "1:1",
+   "efficiency": "52%",
+   "notes": null,
+   "missing_questions": null
+  }
+ },
+ {
+  "id": "T11",
+  "raw": "```json\n{\n  \"date\": \"2025-03-24\",\n  \"experiment\": {\n    \"type\": \"photolithography\",\n    \"tool\": \"DCG\",\n    \"wavelength\": \"457nm\",\n    \"exposure_time\": \"60초\",\n    \"baking_time\": \"15분\",\n    \"measurement\": \"미complete\"\n  },\n  \"notes\": null,\n  \"missing_questions\": [\n    \"측정 결과는?\"\n  ]\n}\n```",
+  "pred": {
+   "date": "2025-03-24",
+   "experiment": {
+    "type": "photolithography",
+    "tool": "DCG",
+    "wavelength": "457nm",
+    "exposure_time": "60초",
+    "baking_time": "15분",
+    "measurement": "미complete"
+   },
+   "notes": null,
+   "missing_questions": [
+    "측정 결과는?"
+   ]
+  }
+ },
+ {
+  "id": "T12",
+  "raw": "```json\n{\n  \"date\": \"2025년 3월 25일\",\n  \"author\": \"최유진\",\n  \"experiment_details\": {\n    \"condition\": null,\n    \"result\": \"78%\",\n    \"record\": null,\n    \"note\": \"에어컨 끄고 10분 대기한게 효과있는듯\"\n  },\n  \"missing_questions\": [\n    \"반복 횟수\",\n    \"기온 조건\",\n    \"기타 특별 조건\"\n  ]\n}\n```",
+  "pred": {
+   "date": "2025년 3월 25일",
+   "author": "최유진",
+   "experiment_details": {
+    "condition": null,
+    "result": "78%",
+    "record": null,
+    "note": "에어컨 끄고 10분 대기한게 효과있는듯"
+   },
+   "missing_questions": [
+    "반복 횟수",
+    "기온 조건",
+    "기타 특별 조건"
+   ]
+  }
+ }
+]

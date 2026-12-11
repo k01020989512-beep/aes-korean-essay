@@ -1,0 +1,697 @@
+{
+ "Q01": {
+  "answer": "기준 노출 시간은 20초이고, 빔 출력은 5 mW입니다.",
+  "citations": [
+   "N04",
+   "N17"
+  ],
+  "retrieved": [
+   "N01",
+   "N04",
+   "N17",
+   "N13",
+   "N23"
+  ],
+  "correct": true
+ },
+ "Q02": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N09",
+   "N21",
+   "N13",
+   "N20",
+   "N04"
+  ],
+  "correct": false
+ },
+ "Q03": {
+  "answer": "물체파와 기준파 빔 세기 비는 1:1로 해야 합니다.",
+  "citations": [
+   "N17",
+   "N12",
+   "N24"
+  ],
+  "retrieved": [
+   "N17",
+   "N10",
+   "N12",
+   "N02",
+   "N24"
+  ],
+  "correct": true
+ },
+ "Q04": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N05",
+   "N13",
+   "N11",
+   "N23",
+   "N03"
+  ],
+  "correct": false
+ },
+ "Q05": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N13",
+   "N08",
+   "N02",
+   "N17",
+   "N10"
+  ],
+  "correct": false
+ },
+ "Q06": {
+  "answer": "UV 경화를 생략하면 실험 결과가 불안정할 수 있습니다.",
+  "citations": [
+   "N07",
+   "N06"
+  ],
+  "retrieved": [
+   "N07",
+   "N20",
+   "N14",
+   "N06",
+   "N10"
+  ],
+  "correct": false
+ },
+ "Q07": {
+  "answer": "UV 경화 시간은 실험에 따라 다르다. 10분, 5분, 2분 등이 기록에 나와 있다. 실험 결과에 따라 적절한 시간을 선택해야 한다.",
+  "citations": [
+   "N06",
+   "N20",
+   "N12"
+  ],
+  "retrieved": [
+   "N07",
+   "N06",
+   "N20",
+   "N10",
+   "N12"
+  ],
+  "correct": false
+ },
+ "Q08": {
+  "answer": "기준 노출 조건은 노출 시간 20초, 기록 파장 633 nm, 사용 레이저 633 nm HeNe입니다.",
+  "citations": [
+   "N08"
+  ],
+  "retrieved": [
+   "N08",
+   "N09",
+   "N10",
+   "N19",
+   "N18"
+  ],
+  "correct": false
+ },
+ "Q09": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N09",
+   "N08",
+   "N10",
+   "N18",
+   "N19"
+  ],
+  "correct": false
+ },
+ "Q10": {
+  "answer": "- 기준 노출 조건은 다음과 같습니다.\n  - 노출 시간: 12초\n  - 빔 출력: 3 mW\n  - 물체파:기준파 빔 세기 비: 1:1\n  - 기록 빔 입사각: 기준파 45 / 물체파 0",
+  "citations": [
+   "N12"
+  ],
+  "retrieved": [
+   "N12",
+   "N11",
+   "N19",
+   "N18",
+   "N10"
+  ],
+  "correct": true
+ },
+ "Q11": {
+  "answer": "473 nm에서 20초 노출 시 부분 성공으로 판정되었으며, 회절 효율은 41%로 나타났습니다.",
+  "citations": [
+   "N11"
+  ],
+  "retrieved": [
+   "N11",
+   "N12",
+   "N18",
+   "N19",
+   "N13"
+  ],
+  "correct": true
+ },
+ "Q12": {
+  "answer": "습도가 60% 이상이면 기록을 피해야 합니다.",
+  "citations": [
+   "N14"
+  ],
+  "retrieved": [
+   "N13",
+   "N14",
+   "N02",
+   "N24",
+   "N20"
+  ],
+  "correct": true
+ },
+ "Q13": {
+  "answer": "장마철의 습도 영향으로 인해 효율이 떨어졌던 N13의 실험에서, 습도가 결과에 영향을 미쳤다는 추정이 있었으나, 구체적인 해결 방법은 기록에서 찾을 수 없습니다.",
+  "citations": [
+   "N13"
+  ],
+  "retrieved": [
+   "N20",
+   "N13",
+   "N08",
+   "N07",
+   "N24"
+  ],
+  "correct": false
+ },
+ "Q14": {
+  "answer": "필름은 개봉 후 4개월 내에 사용하는 것이 좋다.",
+  "citations": [
+   "N15",
+   "N16"
+  ],
+  "retrieved": [
+   "N16",
+   "N15",
+   "N01",
+   "N07",
+   "N08"
+  ],
+  "correct": false
+ },
+ "Q15": {
+  "answer": "50%",
+  "citations": [
+   "N15"
+  ],
+  "retrieved": [
+   "N15",
+   "N16",
+   "N01",
+   "N08",
+   "N02"
+  ],
+  "correct": true
+ },
+ "Q16": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N17",
+   "N10",
+   "N24",
+   "N12",
+   "N02"
+  ],
+  "correct": false
+ },
+ "Q17": {
+  "answer": "3파장 순차 기록에서 기준 조건을 그대로 사용하면 각 파장별로 다른 조건을 유지하기 어려울 수 있습니다. 예를 들어, 파장별로 다른 온도, 습도, 노출 시간 등을 고려해야 할 수 있습니다.",
+  "citations": [
+   "N21",
+   "N20",
+   "N18"
+  ],
+  "retrieved": [
+   "N18",
+   "N21",
+   "N20",
+   "N01",
+   "N14"
+  ],
+  "correct": false
+ },
+ "Q18": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N18",
+   "N01",
+   "N08",
+   "N04",
+   "N13"
+  ],
+  "correct": false
+ },
+ "Q19": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N19",
+   "N24",
+   "N13",
+   "N08",
+   "N01"
+  ],
+  "correct": false
+ },
+ "Q20": {
+  "answer": "실험실 온도는 22-24°C로 맞추면 될 것 같습니다.",
+  "citations": [
+   "N21",
+   "N22"
+  ],
+  "retrieved": [
+   "N21",
+   "N22",
+   "N02",
+   "N24",
+   "N13"
+  ],
+  "correct": true
+ },
+ "Q21": {
+  "answer": "63%",
+  "citations": [
+   "N21"
+  ],
+  "retrieved": [
+   "N14",
+   "N21",
+   "N07",
+   "N22",
+   "N08"
+  ],
+  "correct": false
+ },
+ "Q22": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N13",
+   "N20",
+   "N04",
+   "N23",
+   "N03"
+  ],
+  "correct": false
+ },
+ "Q23": {
+  "answer": "노출 시간",
+  "citations": [
+   "N01",
+   "N13",
+   "N23"
+  ],
+  "retrieved": [
+   "N21",
+   "N23",
+   "N01",
+   "N14",
+   "N13"
+  ],
+  "correct": false
+ },
+ "Q24": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N22",
+   "N17",
+   "N04",
+   "N13",
+   "N21"
+  ],
+  "correct": false
+ },
+ "Q25": {
+  "answer": "실험 날짜: 2025-01-14, 사용 레이저 이름 또는 종류: 532 nm, 기록 파장: 532 nm, 노출 시간: 26초, 빔 출력: 5 mW, 측정한 회절 효율: 70%, 결과 판정: 성공, 결과의 원인 또는 추정 원인: 노출량 맞추기",
+  "citations": [
+   "N23"
+  ],
+  "retrieved": [
+   "N07",
+   "N13",
+   "N05",
+   "N11",
+   "N23"
+  ],
+  "correct": false
+ },
+ "Q26": {
+  "answer": "습도 영향?",
+  "citations": [
+   "N13"
+  ],
+  "retrieved": [
+   "N01",
+   "N08",
+   "N20",
+   "N13",
+   "N24"
+  ],
+  "correct": false
+ },
+ "Q27": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N13",
+   "N08",
+   "N16",
+   "N02",
+   "N24"
+  ],
+  "correct": false
+ },
+ "Q28": {
+  "answer": "18%",
+  "citations": [
+   "N08"
+  ],
+  "retrieved": [
+   "N09",
+   "N08",
+   "N10",
+   "N13",
+   "N19"
+  ],
+  "correct": true
+ },
+ "Q29": {
+  "answer": "필름은 개봉 3개월 내에 사용하는 것이 좋으며, 가능한 냉장 보관을 추천합니다.",
+  "citations": [
+   "N16"
+  ],
+  "retrieved": [
+   "N16",
+   "N15",
+   "N01",
+   "N08",
+   "N02"
+  ],
+  "correct": true
+ },
+ "Q30": {
+  "answer": "기록 각도는 기록 빔 입사각을 기준으로 설정했습니다. N02 기록에서 기록 빔 입사각은 기준파 45° / 물체파 0°로 설정되었습니다.",
+  "citations": [
+   "N02"
+  ],
+  "retrieved": [
+   "N13",
+   "N08",
+   "N02",
+   "N15",
+   "N01"
+  ],
+  "correct": true
+ },
+ "Q31": {
+  "answer": "473 nm DPSS 실험에서 과노출의 징후가 확인되었습니다.",
+  "citations": [
+   "N11"
+  ],
+  "retrieved": [
+   "N11",
+   "N03",
+   "N06",
+   "N07",
+   "N20"
+  ],
+  "correct": false
+ },
+ "Q32": {
+  "answer": "효율이 가장 낮았던 실험은 [N05]에서 측정한 회절 효율이 5%로 가장 낮았으며, 원인은 진동 의심입니다.",
+  "citations": [
+   "N05"
+  ],
+  "retrieved": [
+   "N13",
+   "N05",
+   "N07",
+   "N11",
+   "N23"
+  ],
+  "correct": true
+ },
+ "Q33": {
+  "answer": "효과는 있을 수 있습니다. 기록 N20에서 UV 경화 시간을 5분으로 늘렸을 때 회절 효율이 72%로 향상되었으므로, UV 경화 시간을 늘리는 것은 회절 효율을 향상시키는 데 도움이 될 수 있습니다.",
+  "citations": [
+   "N20"
+  ],
+  "retrieved": [
+   "N20",
+   "N07",
+   "N14",
+   "N06",
+   "N01"
+  ],
+  "correct": false
+ },
+ "Q34": {
+  "answer": "회절 효율: 44%, 결과 판정: 부분 성공",
+  "citations": [
+   "N13"
+  ],
+  "retrieved": [
+   "N13",
+   "N14",
+   "N07",
+   "N02",
+   "N08"
+  ],
+  "correct": false
+ },
+ "Q35": {
+  "answer": "실험실 습도가 60%를 넘으면 기록하지 말 것.",
+  "citations": [
+   "N14"
+  ],
+  "retrieved": [
+   "N06",
+   "N20",
+   "N14",
+   "N21",
+   "N07"
+  ],
+  "correct": true
+ },
+ "Q36": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N06",
+   "N20",
+   "N21",
+   "N14",
+   "N07"
+  ],
+  "correct": false
+ },
+ "Q37": {
+  "answer": "473 nm 레이저의 노출 시간을 줄여야 하는 이유는 과노출 때문입니다. 기록 N11에서 노출 시간이 20초였을 때 부분 성공이었으나, 노출 시간을 줄인 12초로 변경한 N12 실험에서는 회절 효율이 69%로 향상되었습니다. 이는 과노출이 회절 효율을 저하시키는 것을 나타냅니다.",
+  "citations": [
+   "N11",
+   "N12"
+  ],
+  "retrieved": [
+   "N11",
+   "N12",
+   "N18",
+   "N19",
+   "N09"
+  ],
+  "correct": false
+ },
+ "Q38": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N09",
+   "N08",
+   "N10",
+   "N18",
+   "N19"
+  ],
+  "correct": false
+ },
+ "Q39": {
+  "answer": "레이저 출력은 실험에서 지정된 노출 시간 동안 측정해야 합니다.",
+  "citations": [
+   "N13",
+   "N04",
+   "N03",
+   "N17"
+  ],
+  "retrieved": [
+   "N13",
+   "N04",
+   "N23",
+   "N03",
+   "N17"
+  ],
+  "correct": false
+ },
+ "Q40": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N04",
+   "N13",
+   "N23",
+   "N03",
+   "N17"
+  ],
+  "correct": false
+ },
+ "Q41": {
+  "answer": "겨울철에 습도가 낮아질 수 있으므로, 습도가 60%를 넘으면 기록하지 않는 것이 좋습니다.",
+  "citations": [
+   "N14"
+  ],
+  "retrieved": [
+   "N13",
+   "N06",
+   "N20",
+   "N07",
+   "N14"
+  ],
+  "correct": false
+ },
+ "Q42": {
+  "answer": "기록 순서는 633 nm, 532 nm, 473 nm 파장 순으로 진행되었습니다.",
+  "citations": [
+   "N18"
+  ],
+  "retrieved": [
+   "N18",
+   "N08",
+   "N01",
+   "N12",
+   "N02"
+  ],
+  "correct": true
+ },
+ "Q43": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N20",
+   "N14",
+   "N21",
+   "N01",
+   "N06"
+  ],
+  "correct": false
+ },
+ "Q44": {
+  "answer": "습도 영향?",
+  "citations": [
+   "N13"
+  ],
+  "retrieved": [
+   "N04",
+   "N13",
+   "N01",
+   "N10",
+   "N12"
+  ],
+  "correct": false
+ },
+ "Q45": {
+  "answer": "기준 조건에서 습도는 45%, 온도는 23°C입니다.",
+  "citations": [
+   "N02"
+  ],
+  "retrieved": [
+   "N14",
+   "N13",
+   "N02",
+   "N24",
+   "N21"
+  ],
+  "correct": false
+ },
+ "Q46": {
+  "answer": "55%",
+  "citations": [
+   "N09"
+  ],
+  "retrieved": [
+   "N09",
+   "N08",
+   "N10",
+   "N19",
+   "N11"
+  ],
+  "correct": true
+ },
+ "Q47": {
+  "answer": "기록 후 바로 측정하면 안 되는 경우는 UV 경화 시간이 부족할 때입니다. 예를 들어, N07에서는 2분 UV 경화 후에만 실험을 진행했고, N14에서는 3시간 UV 경화 후에 성공한 결과가 나왔습니다.",
+  "citations": [
+   "N07",
+   "N14"
+  ],
+  "retrieved": [
+   "N07",
+   "N21",
+   "N01",
+   "N14",
+   "N17"
+  ],
+  "correct": false
+ },
+ "Q48": {
+  "answer": "기준 조건은 다음과 같습니다.\n- 사용 레이저 파장: 532 nm\n- 노출 시간: 20초\n- 빔 출력: 5 mW\n- 물체파:기준파 빔 세기 비: 1:1\n- 기록 빔 입사각: 기준파 50 / 물체파 0\n- 후처리: UV 경화 5분",
+  "citations": [
+   "N20",
+   "N17",
+   "N13"
+  ],
+  "retrieved": [
+   "N20",
+   "N17",
+   "N13",
+   "N10",
+   "N12"
+  ],
+  "correct": false
+ },
+ "Q49": {
+  "answer": "532 nm",
+  "citations": [
+   "N20",
+   "N21",
+   "N13",
+   "N22"
+  ],
+  "retrieved": [
+   "N20",
+   "N21",
+   "N13",
+   "N01",
+   "N22"
+  ],
+  "correct": false
+ },
+ "Q50": {
+  "answer": "포토폴리머 필름",
+  "citations": [
+   "N16",
+   "N01"
+  ],
+  "retrieved": [
+   "N15",
+   "N08",
+   "N16",
+   "N01",
+   "N02"
+  ],
+  "correct": true
+ }
+}

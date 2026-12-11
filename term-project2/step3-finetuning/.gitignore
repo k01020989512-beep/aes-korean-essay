@@ -1,0 +1,4 @@
+.venv/
+outputs/lora_*/
+outputs/ckpt/
+__pycache__/

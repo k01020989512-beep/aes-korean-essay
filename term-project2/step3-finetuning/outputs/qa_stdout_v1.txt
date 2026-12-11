@@ -1,0 +1,33 @@
+{
+ "notes_from": "ft3b",
+ "with_ft_notes": {
+  "rag_structured": {
+   "accuracy": 0.3,
+   "recall@5": 0.76,
+   "cites_gold_source": 0.52
+  },
+  "rag_structured_plus_memo": {
+   "accuracy": 0.4,
+   "recall@5": 0.9,
+   "cites_gold_source": 0.74
+  }
+ },
+ "step2_reference": {
+  "rag_structured": {
+   "accuracy": 0.3,
+   "recall@5": 0.88,
+   "cites_gold_source": 0.62
+  },
+  "rag_structured_plus_memo": {
+   "accuracy": 0.42,
+   "recall@5": 0.92,
+   "cites_gold_source": 0.8
+  },
+  "rag_raw_memo": {
+   "accuracy": 0.36,
+   "recall@5": 0.92,
+   "cites_gold_source": 0.74
+  }
+ }
+}
+QA_DONE

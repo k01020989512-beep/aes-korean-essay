@@ -1,0 +1,696 @@
+{
+ "Q01": {
+  "answer": "기준 노출 시간은 20초이고, 빔 출력은 5 mW입니다.",
+  "citations": [
+   "N01",
+   "N04",
+   "N13",
+   "N17",
+   "N23"
+  ],
+  "retrieved": [
+   "N01",
+   "N17",
+   "N04",
+   "N23",
+   "N13"
+  ],
+  "correct": true
+ },
+ "Q02": {
+  "answer": "532 nm에서 노출 시간을 40초로 하면, N03과 N21에서 각각 48%와 63%의 회절 효율을 얻었습니다.",
+  "citations": [
+   "N03",
+   "N21"
+  ],
+  "retrieved": [
+   "N03",
+   "N09",
+   "N21",
+   "N20",
+   "N13"
+  ],
+  "correct": false
+ },
+ "Q03": {
+  "answer": "물체파와 기준파 빔 세기 비는 1:1로 해야 합니다.",
+  "citations": [
+   "N17",
+   "N10",
+   "N12",
+   "N02",
+   "N24"
+  ],
+  "retrieved": [
+   "N17",
+   "N10",
+   "N12",
+   "N02",
+   "N24"
+  ],
+  "correct": true
+ },
+ "Q04": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N05",
+   "N13",
+   "N03",
+   "N16",
+   "N07"
+  ],
+  "correct": false
+ },
+ "Q05": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N13",
+   "N17",
+   "N10",
+   "N12",
+   "N02"
+  ],
+  "correct": false
+ },
+ "Q06": {
+  "answer": "UV 경화를 생략하면 실험체의 안정성이 저하될 수 있습니다.",
+  "citations": [
+   "N07"
+  ],
+  "retrieved": [
+   "N07",
+   "N20",
+   "N10",
+   "N12",
+   "N02"
+  ],
+  "correct": false
+ },
+ "Q07": {
+  "answer": "UV 경화는 2분이면 충분한 것으로 나타났습니다.",
+  "citations": [
+   "N20",
+   "N12"
+  ],
+  "retrieved": [
+   "N07",
+   "N20",
+   "N10",
+   "N12",
+   "N02"
+  ],
+  "correct": true
+ },
+ "Q08": {
+  "answer": "기준 노출 조건은 노출 시간 20초, 빔 출력 1 mW, 물체파:기준파 빔 세기 비 1:1, 기록 빔 입사각 기준파 45 / 물체파 0, 후처리 UV 경화 2분입니다.",
+  "citations": [
+   "N10"
+  ],
+  "retrieved": [
+   "N08",
+   "N09",
+   "N10",
+   "N19",
+   "N12"
+  ],
+  "correct": false
+ },
+ "Q09": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N09",
+   "N08",
+   "N10",
+   "N13",
+   "N04"
+  ],
+  "correct": false
+ },
+ "Q10": {
+  "answer": "- 노출 시간: 20초\n- 빔 출력: 3 mW\n- 물체파:기준파 빔 세기 비: 1:1\n- 기록 빔 입사각: 기준파 45 / 물체파 0",
+  "citations": [
+   "N12"
+  ],
+  "retrieved": [
+   "N11",
+   "N12",
+   "N19",
+   "N18",
+   "N10"
+  ],
+  "correct": false
+ },
+ "Q11": {
+  "answer": "473 nm에서 20초 노출 시, 회절 효율은 41%로 부분 성공입니다.",
+  "citations": [
+   "N11"
+  ],
+  "retrieved": [
+   "N11",
+   "N12",
+   "N13",
+   "N19",
+   "N08"
+  ],
+  "correct": false
+ },
+ "Q12": {
+  "answer": "습도 60 넘으면 기록하지 말 것",
+  "citations": [
+   "N14"
+  ],
+  "retrieved": [
+   "N13",
+   "N14",
+   "N20",
+   "N02",
+   "N24"
+  ],
+  "correct": true
+ },
+ "Q13": {
+  "answer": "습도 영향을 고려하여 실험실의 습도를 낮추는 등의 조치를 취했을 가능성이 있습니다.",
+  "citations": [
+   "N13"
+  ],
+  "retrieved": [
+   "N13",
+   "N08",
+   "N06",
+   "N24",
+   "N22"
+  ],
+  "correct": false
+ },
+ "Q14": {
+  "answer": "필름은 개봉 후 4개월 내에 사용하는 것이 좋다.",
+  "citations": [
+   "N15",
+   "N16"
+  ],
+  "retrieved": [
+   "N16",
+   "N15",
+   "N02",
+   "N01",
+   "N07"
+  ],
+  "correct": false
+ },
+ "Q15": {
+  "answer": "50%",
+  "citations": [
+   "N15"
+  ],
+  "retrieved": [
+   "N15",
+   "N16",
+   "N02",
+   "N01",
+   "N08"
+  ],
+  "correct": true
+ },
+ "Q16": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N17",
+   "N10",
+   "N24",
+   "N12",
+   "N02"
+  ],
+  "correct": false
+ },
+ "Q17": {
+  "answer": "3파장 순차 기록에서 기준 조건을 그대로 사용하면, 각 파장별로 다른 조건을 적용해야 하는 실험과는 맞지 않을 수 있습니다. 예를 들어, 파장별로 다른 빔 출력, 노출 시간, 후처리 시간 등이 필요할 수 있습니다.",
+  "citations": [
+   "N19",
+   "N18",
+   "N21"
+  ],
+  "retrieved": [
+   "N19",
+   "N18",
+   "N21",
+   "N01",
+   "N20"
+  ],
+  "correct": false
+ },
+ "Q18": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N19",
+   "N18",
+   "N01",
+   "N04",
+   "N23"
+  ],
+  "correct": false
+ },
+ "Q19": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N13",
+   "N01",
+   "N19",
+   "N08",
+   "N18"
+  ],
+  "correct": false
+ },
+ "Q20": {
+  "answer": "실험실 온도는 23°C로 맞추는 것이 좋을 것 같습니다.",
+  "citations": [
+   "N22",
+   "N02",
+   "N24"
+  ],
+  "retrieved": [
+   "N21",
+   "N22",
+   "N02",
+   "N24",
+   "N13"
+  ],
+  "correct": true
+ },
+ "Q21": {
+  "answer": "63%",
+  "citations": [
+   "N21"
+  ],
+  "retrieved": [
+   "N14",
+   "N21",
+   "N07",
+   "N22",
+   "N08"
+  ],
+  "correct": false
+ },
+ "Q22": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N13",
+   "N04",
+   "N23",
+   "N17",
+   "N03"
+  ],
+  "correct": false
+ },
+ "Q23": {
+  "answer": "노출 시간",
+  "citations": [
+   "N01",
+   "N13"
+  ],
+  "retrieved": [
+   "N21",
+   "N01",
+   "N14",
+   "N13",
+   "N09"
+  ],
+  "correct": false
+ },
+ "Q24": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N22",
+   "N17",
+   "N04",
+   "N13",
+   "N23"
+  ],
+  "correct": false
+ },
+ "Q25": {
+  "answer": "2024-08-22, 532 nm 레이저, 노출 시간 20초, 빔 출력 5 mW, 물체파:기준파 빔 세기 비 1:1, 기록 파장 532 nm, 매질: 개봉 3개월 넘은 필름, 회절 효율 73%.",
+  "citations": [
+   "N16"
+  ],
+  "retrieved": [
+   "N13",
+   "N05",
+   "N07",
+   "N03",
+   "N16"
+  ],
+  "correct": false
+ },
+ "Q26": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N01",
+   "N08",
+   "N13",
+   "N24",
+   "N20"
+  ],
+  "correct": false
+ },
+ "Q27": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N13",
+   "N16",
+   "N17",
+   "N08",
+   "N15"
+  ],
+  "correct": false
+ },
+ "Q28": {
+  "answer": "18%",
+  "citations": [
+   "N08"
+  ],
+  "retrieved": [
+   "N09",
+   "N08",
+   "N10",
+   "N11",
+   "N13"
+  ],
+  "correct": true
+ },
+ "Q29": {
+  "answer": "필름은 개봉 후 3개월 내에 사용하는 것이 좋습니다.",
+  "citations": [
+   "N16",
+   "N15"
+  ],
+  "retrieved": [
+   "N16",
+   "N15",
+   "N02",
+   "N01",
+   "N08"
+  ],
+  "correct": false
+ },
+ "Q30": {
+  "answer": "기록 각도는 기준파 45°, 물체파 0°로 설정했습니다.",
+  "citations": [
+   "N02"
+  ],
+  "retrieved": [
+   "N13",
+   "N15",
+   "N17",
+   "N08",
+   "N02"
+  ],
+  "correct": true
+ },
+ "Q31": {
+  "answer": "과노출의 징후는 N03 실험에서 확인되었습니다.",
+  "citations": [
+   "N03"
+  ],
+  "retrieved": [
+   "N07",
+   "N20",
+   "N14",
+   "N21",
+   "N03"
+  ],
+  "correct": false
+ },
+ "Q32": {
+  "answer": "효율이 가장 낮았던 실험은 N05에서 측정한 실험으로, 회절 효율이 5%였으며, 원인은 진동 의심입니다.",
+  "citations": [
+   "N05"
+  ],
+  "retrieved": [
+   "N05",
+   "N13",
+   "N16",
+   "N07",
+   "N03"
+  ],
+  "correct": true
+ },
+ "Q33": {
+  "answer": "기록에서 UV 경화 시간을 5분으로 늘렸을 때의 직접적인 결과는 없습니다. 하지만 N20에서 UV 경화 시간을 2분에서 5분으로 늘린 후 실험은 성공적으로 진행되었으므로, UV 경화 시간을 늘리는 것은 실험의 성공 가능성에 도움이 될 수 있습니다.",
+  "citations": [
+   "N20"
+  ],
+  "retrieved": [
+   "N20",
+   "N07",
+   "N01",
+   "N10",
+   "N12"
+  ],
+  "correct": false
+ },
+ "Q34": {
+  "answer": "회절 효율: 44%, 결과 판정: 부분 성공",
+  "citations": [
+   "N13"
+  ],
+  "retrieved": [
+   "N13",
+   "N14",
+   "N21",
+   "N20",
+   "N02"
+  ],
+  "correct": false
+ },
+ "Q35": {
+  "answer": "실험실 습도가 60%를 넘으면 기록하지 말 것.",
+  "citations": [
+   "N14"
+  ],
+  "retrieved": [
+   "N20",
+   "N14",
+   "N07",
+   "N21",
+   "N01"
+  ],
+  "correct": true
+ },
+ "Q36": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N20",
+   "N14",
+   "N07",
+   "N21",
+   "N01"
+  ],
+  "correct": false
+ },
+ "Q37": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N11",
+   "N12",
+   "N19",
+   "N18",
+   "N09"
+  ],
+  "correct": false
+ },
+ "Q38": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N09",
+   "N08",
+   "N10",
+   "N19",
+   "N18"
+  ],
+  "correct": false
+ },
+ "Q39": {
+  "answer": "레이저 출력은 실험에서 사용되는 빔의 세기와 관련된 정보로, 실험 진행 중에 측정되어야 합니다.",
+  "citations": [],
+  "retrieved": [
+   "N13",
+   "N04",
+   "N23",
+   "N17",
+   "N03"
+  ],
+  "correct": false
+ },
+ "Q40": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N23",
+   "N04",
+   "N13",
+   "N03",
+   "N17"
+  ],
+  "correct": false
+ },
+ "Q41": {
+  "answer": "겨울철에 주의할 점은 실험실의 습도와 온도 변화에 따른 영향입니다. 습도가 높아지면 회절 효율이 감소할 수 있으며, 온도가 낮아지면 안정성이 저하될 수 있습니다.",
+  "citations": [
+   "N13",
+   "N07",
+   "N21"
+  ],
+  "retrieved": [
+   "N13",
+   "N20",
+   "N14",
+   "N07",
+   "N21"
+  ],
+  "correct": false
+ },
+ "Q42": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N19",
+   "N18",
+   "N01",
+   "N12",
+   "N08"
+  ],
+  "correct": false
+ },
+ "Q43": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N19",
+   "N18",
+   "N20",
+   "N21",
+   "N01"
+  ],
+  "correct": false
+ },
+ "Q44": {
+  "answer": "기록에서 찾을 수 없음",
+  "citations": [],
+  "retrieved": [
+   "N13",
+   "N17",
+   "N01",
+   "N04",
+   "N10"
+  ],
+  "correct": false
+ },
+ "Q45": {
+  "answer": "기준 조건에서 습도는 45%, 온도는 23°C입니다.",
+  "citations": [
+   "N02"
+  ],
+  "retrieved": [
+   "N14",
+   "N13",
+   "N02",
+   "N24",
+   "N21"
+  ],
+  "correct": false
+ },
+ "Q46": {
+  "answer": "55%",
+  "citations": [
+   "N09"
+  ],
+  "retrieved": [
+   "N09",
+   "N08",
+   "N10",
+   "N03",
+   "N11"
+  ],
+  "correct": true
+ },
+ "Q47": {
+  "answer": "UV 경화를 하지 않으면 안 되는 경우입니다.",
+  "citations": [
+   "N07",
+   "N20",
+   "N21"
+  ],
+  "retrieved": [
+   "N07",
+   "N20",
+   "N21",
+   "N01",
+   "N10"
+  ],
+  "correct": false
+ },
+ "Q48": {
+  "answer": "기준 조건은 다음과 같습니다.\n- 사용 레이저 파장: 532 nm\n- 노출 시간: 20초\n- 빔 출력: 5 mW\n- 물체파:기준파 빔 세기 비: 1:1\n- 기록 빔 입사각: 기준파 45도 / 물체파 0도\n- 후처리: UV 경화 2분",
+  "citations": [
+   "N13",
+   "N02",
+   "N17"
+  ],
+  "retrieved": [
+   "N10",
+   "N12",
+   "N13",
+   "N02",
+   "N17"
+  ],
+  "correct": false
+ },
+ "Q49": {
+  "answer": "532 nm DPSS",
+  "citations": [
+   "N01",
+   "N13",
+   "N20",
+   "N21"
+  ],
+  "retrieved": [
+   "N20",
+   "N21",
+   "N13",
+   "N01",
+   "N19"
+  ],
+  "correct": false
+ },
+ "Q50": {
+  "answer": "필름",
+  "citations": [
+   "N15",
+   "N02",
+   "N16",
+   "N01",
+   "N08"
+  ],
+  "retrieved": [
+   "N15",
+   "N02",
+   "N16",
+   "N01",
+   "N08"
+  ],
+  "correct": false
+ }
+}

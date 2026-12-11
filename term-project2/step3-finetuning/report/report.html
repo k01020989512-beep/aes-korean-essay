@@ -1,0 +1,139 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>Step 3 Technical Report</title><style>
+@page{size:A4;margin:15mm}body{font-family:'Malgun Gothic',sans-serif;font-size:10pt;line-height:1.5;color:#222}
+h1{font-size:16pt;margin:0 0 2px}h2{font-size:12pt;border-bottom:1px solid #999;margin:14px 0 5px}h3{font-size:10.5pt;margin:9px 0 3px}
+table{border-collapse:collapse;margin:5px 0}td,th{border:1px solid #999;padding:2px 7px;font-size:9pt;vertical-align:top}th{background:#eef2f8;white-space:nowrap}
+td.n{text-align:right}img{max-width:82%;display:block;margin:2px auto}.s{font-size:8.5pt;color:#555}p{margin:4px 0}ul{margin:3px 0;padding-left:20px}li{margin:1px 0}
+code,pre{font-size:7.8pt}pre{white-space:pre-wrap;background:#f6f7f9;padding:4px 7px;margin:3px 0;line-height:1.4}
+.cap{font-size:8.5pt;color:#555;margin-top:0}b.k{color:#1757ac}</style></head><body>
+<h1>실험 메모 정리 모델의 합성 데이터 확장과 QLoRA 파인튜닝</h1>
+<p>Term Project #2 Step 3 Technical Report · 김세훈 · 학번 1102543003 · 코드: <a href="https://github.com/k01020989512-beep/aes-korean-essay/tree/main/term-project2/step3-finetuning">github.com/k01020989512-beep/aes-korean-essay/tree/main/term-project2/step3-finetuning</a></p>
+
+<h2>요약</h2>
+<ul>
+<li>문제: Step 2(Qwen2.5 7B, 프롬프트만 사용)의 메모 정리에서 주된 오류는 메모에 없는 값을 채워 넣는 것(환각, 이하 "지어낸 값")이었다. 비율 11%.</li>
+<li>방법: 규칙 기반 생성기로 메모와 정답 쌍 1,000건을 만들고, Qwen2.5 3B를 QLoRA로 1 epoch 학습했다.</li>
+<li>결과(학습에 쓰지 않은 Step 2 메모 24건): 사실 항목 정확도는 3B 원본 0.600, 7B 0.853, 파인튜닝 3B 0.947. 지어낸 값 비율은 각각 0.233, 0.111, 0.022. 문체를 바꿔 새로 쓴 메모 12건에서도 0.944.</li>
+<li>문제점: 파인튜닝 모델은 메모에 적힌 원인과 다음 할 일까지 비워 두었다. 이 노트로 Step 2 질의응답을 다시 돌리면 정답률이 나아지지 않았다(구조화 노트만 검색 시 Step 2 0.30, 파인튜닝 0.30).</li>
+<li>v1 오류를 보고 데이터를 보강한 v2도 만들었으나, 시험 세트 오류를 참고해 설계했으므로 v2 수치는 본문에 참고값으로만 적었다.</li>
+<li>학습과 추론은 RTX 3060 Ti 8GB 한 장에서 했다. 외부 API를 쓰지 않아 비용이 들지 않았다.</li>
+</ul>
+
+<h2>1. 서론</h2>
+<p>Step 2의 정리 단계는 18개 항목 중 상당수를 맞혔지만, 오류의 대부분이 "필름 종류, 필름 상태, 빔 비, 각도" 같은 항목을 메모에 없는데도 평소 조건으로 채운 것이었다. 빈칸은 읽는 사람이 다시 확인할 수 있지만 잘못 채운 값은 확인 없이 넘어가기 쉬워, 연구노트에서는 놓친 값보다 이 오류를 먼저 줄여야 한다고 보았다. 프롬프트에 "메모에 적힌 값만 쓰라"고 적어도 7B 모델은 이 규칙을 일관되게 따르지 않았다.</p>
+<p>Step 3의 목표는 두 가지다. (1) 이 규칙을 예시로 직접 학습시키면 지어낸 값이 줄어드는지, (2) 작은 모델(3B)로도 Step 2의 7B보다 나은 정리가 가능한지 확인한다. 3B로 충분하다면 연구실 PC 한 대에서 미발표 데이터를 외부로 보내지 않고 돌릴 수 있다.</p>
+
+<h2>2. 데이터</h2>
+<h3>2.1 합성 학습 데이터 (v1)</h3>
+<p>실제 연구노트는 공개된 것이 거의 없고, 연구실 자료는 외부 반출이 어렵다. 그래서 Step 2의 분야 팩(반사형 HOE 기록 실험, 18개 항목)을 바탕으로 메모와 정답을 함께 만드는 규칙 생성기(<code>data/gen_synth.py</code>)를 작성했다. 정답이 생성 규칙에서 바로 나오므로 메모와 정답이 어긋나는 일은 없다. 다만 규칙 자체가 실제 연구실의 기록 관행과 맞는지는 별개 문제다.</p>
+<ul>
+<li>항목마다 출현 확률을 따로 둔다. 노광 시간, DE처럼 거의 매번 적는 값과 습도, 빔 비처럼 가끔 적는 값을 구분했다.</li>
+<li>표기를 섞는다. "532 20초 5mW", "노광 20s", "R:O 1:1", "DE 70%" 같은 약어와 문장형을 무작위로 고른다.</li>
+<li>18% 확률로 "같은조건", "어제랑 동일" 같은 참조 표현을 넣고, 이때 가려진 항목의 정답은 null로 둔다. Step 2에서 7B가 가장 자주 틀린 경우다.</li>
+<li>필름 상태는 필름 매질일 때만 붙이고, 결과 판정은 DE 값에서 정해진 규칙으로 만든다. 빠진 필수 항목은 되묻는 질문을 템플릿으로 생성한다.</li>
+</ul>
+<p>학습 1,000건과 검증(dev) 100건을 seed 2026으로 만들었다. Step 2의 toy dataset(메모 24건)과 비교하면 학습용 데이터가 0건에서 1,000건으로 늘었다. 학습 입력은 "기록 파일 날짜, 기록자, 메모"이고 출력은 18개 항목과 missing_questions를 담은 JSON 하나다. 학습 예시 한 건:</p>
+<pre>입력: 기록 파일 날짜: 2024년 / 기록자: 박지훈
+      메모: 은염 건판 습도 45% 같은조건 빔비 2:1 노출 12초 UV경화 5분. 효율 5% 실패 원인: 진동 의심, 다음엔 테이블 안정화 후 재시도
+출력: {"date": null, "experimenter": "박지훈", "experiment": null, "laser": null, "wavelength_nm": null,
+       "material": "은염 건판", "material_lot": null, "exposure_time_s": 12, "power_mw": null, "beam_ratio": "2:1",
+       "angle_deg": null, "temperature_c": null, "humidity_pct": 45, "post_process": "UV 경화 5분", "efficiency_pct": 5,
+       "outcome": "실패", "cause": "진동 의심", "next_action": "테이블 안정화 후 재시도",
+       "missing_questions": ["실험 날짜가 언제인가요?", "어떤 실험이었나요?", "어떤 레이저를 사용했나요?", "기록 파장은 몇 nm였나요?"]}</pre>
+<table><tr><th>통계 (학습 v1 1,000건)</th><th>값</th></tr>
+<tr><td>메모 평균 길이</td><td>63자 (v2 74자, Step 2 메모 24건 평균 62자)</td></tr>
+<tr><td>정답이 null인 비율</td><td>효율 11%, 파장 22%, 노광 29%, 출력 47%, 매질 52%, 빔 비 51%, 각도 60%, 온도 61%, 필름 상태 89%</td></tr>
+<tr><td>cause, next_action이 있는 메모</td><td>각 38% (정해진 문구 6종)</td></tr></table>
+
+<h3>2.2 평가 세트</h3>
+<table><tr><th>세트</th><th>건수</th><th>만든 방법</th><th>용도</th></tr>
+<tr><td>step2test</td><td class="n">24</td><td>Step 2에서 손으로 쓴 메모. 정답은 Step 2 v2 기준("메모에 적힌 값만")</td><td>주 시험 세트, 학습에 미사용</td></tr>
+<tr><td>test2</td><td class="n">12</td><td>Step 3에서 생성기를 보지 않고 새로 쓴 메모. 영어 약어 혼용, 문장형, 슬래시 나열 등 다른 문체</td><td>생성기 문체에 과적합했는지 확인</td></tr>
+<tr><td>dev</td><td class="n">100</td><td>생성기 출력(학습과 같은 분포)</td><td>학습이 됐는지 확인</td></tr></table>
+<p class="s">채점은 Step 2의 규칙 채점(숫자 일치, 표기 정규화 후 일치)을 그대로 썼다. 사실 항목 15개(날짜, 실험자, 레이저, 파장, 매질, 필름 상태, 노광, 출력, 빔 비, 각도, 온도, 습도, 후처리, 효율, 결과 판정)를 채점하고, 서술 항목 3개(experiment, cause, next_action)는 글자 bigram F1로 따로 본다. "지어낸 값"은 정답이 null인데 값을 낸 경우, "놓친 값"은 정답이 있는데 null을 낸 경우다.</p>
+
+<h3>2.3 보강 데이터 (v2)</h3>
+<p>v1 파인튜닝 모델의 step2test, test2 오류를 손으로 분류했더니 다음 유형이 반복됐다. 생성기에 아래 유형을 추가해 1,000건을 다시 만들었고(seed 2027), 약 660건에 하나 이상이 들어갔다(메모 문구를 정규식으로 센 값).</p>
+<table><tr><th>관찰한 오류</th><th>예</th><th>v2에 추가한 유형</th></tr>
+<tr><td>실험과 무관한 숫자를 항목에 넣음</td><td>"테이블 띄우고 10분 대기"를 후처리 "UV 경화 10분"으로</td><td>방해 숫자 문장(대기 시간, 제습기 가동 시간 등). 어떤 항목에도 넣지 않음</td></tr>
+<tr><td>설정값과 측정값 혼동</td><td>"설정 5mW, 측정 3.8"에서 5를 고름</td><td>설정/측정 병기. 정답은 측정값</td></tr>
+<tr><td>처음 값과 재측정 값 혼동</td><td>"DE 68, 재측정 52"에서 68</td><td>재측정 문장. 정답은 재측정값</td></tr>
+<tr><td>여러 파장 기록 메모를 배열로 출력</td><td>wavelength_nm에 [633, 532, 473]</td><td>2~3파장 순차 기록 메모(59건). 단일값 항목은 null, laser에 파장 나열</td></tr>
+<tr><td>메모 속 다른 노출 시간을 정답으로 고름</td><td>N03: 40초 기록, "20초가 맞음"에서 20</td><td>"20초가 맞는듯" 같은 비교 문장(140건). 정답은 실제 노출 시간</td></tr>
+<tr><td>DE 70%대를 "부분 성공"으로 판정</td><td>N16, N17, N19, N20</td><td>성공 메모에 중립적 부정어("바뀜", "떨어짐")를 섞음</td></tr></table>
+<p><b>주의:</b> v2는 시험 세트에서 본 오류를 보고 설계했다. 메모 자체를 학습에 넣지는 않았지만 오류 유형 정보가 새어 들어갔으므로, v2의 step2test, test2 수치는 처음 보는 데이터에 대한 성능이 아니다. 아래 결과에서 v1과 v2를 구분해 적었다.</p>
+
+<h2>3. 모델과 학습</h2>
+<table><tr><th>항목</th><th>설정</th></tr>
+<tr><td>기반 모델</td><td>Qwen2.5-3B-Instruct (Hugging Face), 4비트 NF4 + double quant, bf16 연산</td></tr>
+<tr><td>LoRA</td><td>r=16, alpha=32, dropout 0.05, q/k/v/o/gate/up/down 투영. 학습 파라미터 29.9M (전체의 0.96%)</td></tr>
+<tr><td>학습</td><td>1 epoch, batch 2 × 누적 8 (유효 16), lr 2e-4 cosine, warmup 5%, paged AdamW 8bit, 최대 768 토큰, 손실은 assistant(JSON) 토큰에만</td></tr>
+<tr><td>지시문</td><td>파인튜닝 모델은 4문장짜리 짧은 지시문. 원본 3B는 Step 2의 긴 지시문(항목 정의, 판정 기준)에 JSON 키 목록을 붙여 사용</td></tr>
+<tr><td>추론</td><td>greedy, 배치 8, 최대 512 토큰. 비교용 7B는 Step 2와 같은 Ollama Q4_K_M + JSON schema 강제</td></tr>
+<tr><td>환경</td><td>RTX 3060 Ti 8GB, torch 2.1.2, transformers 4.44.2, peft 0.12.0, bitsandbytes 0.43.3</td></tr></table>
+<p>총 62스텝. 학습 손실은 1.43에서 0.005로 내려갔고 dev 정확도는 0.993이었다. 생성기 분포는 거의 외웠다는 뜻이므로, 의미 있는 평가는 손으로 쓴 두 시험 세트다. 학습 시간은 v1 49분, 같은 설정의 v2 13분이었고 차이의 원인은 확인하지 못했다. 첫 시도(2 epoch, 학습 중 검증, batch 4)는 1 epoch 뒤 스텝당 시간이 10배 이상 늘어 중단하고 설정을 줄여 다시 돌렸다.</p>
+
+<h2>4. 결과</h2>
+<h3>4.1 모델 비교</h3>
+<img src="fig/fig_models.png">
+<p class="cap">그림 1. 평가 세트별 사실 항목 정확도와 지어낸 값 비율(수치는 아래 표). 7B는 Step 2 시스템(프롬프트만), 3B 원본은 Step 2 지시문을 쓴 파인튜닝 전 모델.</p>
+<table><tr><th>모델</th><th>세트</th><th>정확도</th><th>지어낸 값</th><th>놓친 값</th><th>파싱 실패</th><th>되묻기</th></tr>
+<tr><td>3B 원본</td><td>step2test</td><td class="n">0.600</td><td class="n">0.233</td><td class="n">0.028</td><td class="n">0</td><td>19/21</td></tr>
+<tr><td>7B 원본 (Step 2)</td><td>step2test</td><td class="n">0.853</td><td class="n">0.111</td><td class="n">0.014</td><td class="n">0</td><td>21/21</td></tr>
+<tr><td><b>3B 파인튜닝 v1</b></td><td>step2test</td><td class="n"><b>0.947</b></td><td class="n"><b>0.022</b></td><td class="n">0.006</td><td class="n">0</td><td>20/21</td></tr>
+<tr><td>3B 파인튜닝 v2*</td><td>step2test</td><td class="n">0.975</td><td class="n">0.003</td><td class="n">0.006</td><td class="n">0</td><td>21/21</td></tr>
+<tr><td>3B 원본</td><td>test2</td><td class="n">0.600</td><td class="n">0.244</td><td class="n">0.028</td><td class="n">0</td><td>12/12</td></tr>
+<tr><td>7B 원본 (Step 2)</td><td>test2</td><td class="n">0.772</td><td class="n">0.183</td><td class="n">0.006</td><td class="n">0</td><td>12/12</td></tr>
+<tr><td><b>3B 파인튜닝 v1</b></td><td>test2</td><td class="n"><b>0.944</b></td><td class="n"><b>0.006</b></td><td class="n">0.050</td><td class="n">1</td><td>10/12</td></tr>
+<tr><td>3B 파인튜닝 v2*</td><td>test2</td><td class="n">1.000</td><td class="n">0.000</td><td class="n">0.000</td><td class="n">0</td><td>11/12</td></tr></table>
+<p class="s">* v2는 시험 세트 오류를 보고 설계했으므로 참고값. 되묻기는 정답 기준으로 필수 항목이 빠진 메모 중 missing_questions를 하나 이상 낸 비율. dev(합성) 정확도는 원본 3B 0.688(파싱 실패 3건), 7B 0.873, v1 0.993, v2 0.997.</p>
+<p>지시문 차이만으로 생긴 효과인지 보려고 원본 3B에 파인튜닝 모델과 같은 짧은 지시문을 주었더니, 키 이름을 자기 식으로 지어내(예: recorded_by, film_type) 정확도가 step2test 0.525, test2 0.528이었다. 짧은 지시문은 파인튜닝 후에야 쓸 수 있는 것이고, 원본 3B에는 Step 2의 긴 지시문이 더 나은 비교 기준이다. few-shot 프롬프트와의 비교는 하지 못했다.</p>
+<p>파인튜닝의 효과는 대부분 지어낸 값에서 나왔다. step2test에서 지어낸 값은 3B 원본 84건, 7B 40건, v1 8건, v2 1건이었다(전체 360칸). 원본 3B와 7B는 필름 종류(각 18건), 필름 상태(11, 10건)를 메모에 없는데도 채웠고, 3B 원본은 빔 비(15건)와 각도(14건)도 지시문에 예로 든 값(1:1, 45/0)으로 채웠다. 아래는 참조 표현과 방해 숫자가 함께 있는 메모의 출력이다.</p>
+<pre>메모(N06): 4/4 같은조건 재시도, 테이블 띄우고 10분 기다렸다 찍음. 에어컨 끔. DE 70%. 10분 대기 필수!
+정답        : 필름 null, 노광 null, 빔 비 null, 각도 null, 후처리 null, 결과 성공
+3B 원본     : 필름 "포토폴리머 필름"(새 필름), 노광 600초, 빔 비 1:1, 각도 45/0, 결과 미정
+7B 원본     : 필름 "포토폴리머 필름", 나머지 null, 결과 성공
+3B 파인튜닝 v1: 후처리 "UV 경화 10분", 나머지 null, 결과 성공
+3B 파인튜닝 v2: 정답과 같음</pre>
+<p>test2는 생성기 문체와 다르게 쓴 메모인데도 v1이 0.944를 냈다. 생성기 문체에만 맞춰진 것은 아닐 가능성을 보여 준다. 다만 test2도 같은 사람이 같은 항목 체계로 쓴 12건이므로, 다른 연구실의 메모에서도 같을지는 알 수 없다. v1의 test2 파싱 실패 1건(T07)은 출력이 중간에 반복되며 JSON이 닫히지 않은 경우였다.</p>
+<p>서술 항목에서는 문제가 드러났다. Step 2 메모 24건 중 23건은 원인을, 21건은 다음에 바꿀 점을 메모 안에 적어 두었는데("빨간색에 필름 감도 낮은듯" 같은 자유 문장), v2 모델은 cause를 5건, next_action을 5건에서만 채웠다(둘 중 하나라도 채운 노트 9건). 7B는 같은 메모에서 원인을 평균 30자, 다음 할 일을 25자로 옮겼지만 v2는 2자 안팎이었다. 합성 데이터에서는 원인 문장이 "진동 의심", "습도 높아서 그런듯"처럼 정해진 표현으로 38% 메모에만 나와서, 모델이 "확실하지 않으면 null"을 서술 항목에까지 적용한 것으로 보인다. 사실 항목 채점은 이 손실을 잡아내지 못한다. step2test의 bigram F1(experiment 0.07, cause 0.11)이 낮은 데에는 Step 2 정답이 experiment를 24건 중 22건 "반사형 HOE 기록"이라는 고정 문구로 채운 탓도 있다.</p>
+
+<h3>4.2 학습 데이터 양</h3>
+<img src="fig/fig_datasize.png">
+<p class="cap">그림 2. v1 데이터를 250, 500, 1,000건으로 줄여 각각 1 epoch 학습한 결과.</p>
+<p>250건에서는 step2test 0.789로 7B보다 낮았고, 500건에서 0.903, 1,000건에서 0.947로 올랐다. 250건과 500건 모델은 같은 키를 반복 출력하다 JSON이 닫히지 않는 실패가 step2test에서 2건, 3건 있었다. test2에서는 500건(0.989)이 1,000건(0.944)보다 높았는데, 1,000건 모델의 오류는 파싱 실패 1건(T07)을 빼면 1칸뿐이어서 차이 대부분이 이 1건에서 나왔다. 한 가지 주의할 점은 epoch를 1로 고정했기 때문에 데이터가 적으면 업데이트 횟수도 함께 줄었다는 것이다(15, 31, 62 스텝). 데이터 양의 효과와 학습량의 효과를 분리하지 못했다.</p>
+
+<h3>4.3 남은 오류 (v2, step2test)</h3>
+<ul>
+<li>출력값을 빔 비의 숫자로 바꿈: "출력 10mW, 1:1"에서 10을 1로(N10, N17). v1에는 없던 오류로, v2 보강의 부작용일 수 있다.</li>
+<li>"새필름으로 같은조건" 메모에서 필름 상태를 문장 뒷부분의 다른 필름 설명에서 가져옴(N16). 같은 메모를 "부분 성공"으로 판정한 오류도 남았다.</li>
+</ul>
+
+<h3>4.4 질의응답에 주는 효과</h3>
+<p>Step 2 질의응답(질문 50개)을 검색 대상 노트만 파인튜닝 모델 출력으로 바꿔 다시 돌렸다. 답변 생성과 정답 판정은 Step 2와 같은 7B이고, Step 2에서 이 자동 판정은 사람 판정보다 10%p 낮게 나왔으므로 절대값보다 같은 판정기 사이의 비교로 본다.</p>
+<table><tr><th>검색 대상</th><th>노트 출처</th><th>정답률</th><th>정답 출처 recall@5</th><th>정답 출처 인용</th></tr>
+<tr><td rowspan=3>구조화 노트만</td><td>7B (Step 2)</td><td class=n>0.30</td><td class=n>0.88</td><td class=n>0.62</td></tr>
+<tr><td>3B 파인튜닝 v1</td><td class=n>0.30</td><td class=n>0.76</td><td class=n>0.52</td></tr>
+<tr><td>3B 파인튜닝 v2</td><td class=n>0.22</td><td class=n>0.82</td><td class=n>0.52</td></tr>
+<tr><td rowspan=3>구조화 노트 + 원문 메모</td><td>7B (Step 2)</td><td class=n>0.42</td><td class=n>0.92</td><td class=n>0.80</td></tr>
+<tr><td>3B 파인튜닝 v1</td><td class=n>0.40</td><td class=n>0.90</td><td class=n>0.74</td></tr>
+<tr><td>3B 파인튜닝 v2</td><td class=n>0.40</td><td class=n>0.92</td><td class=n>0.74</td></tr></table>
+<p>정리 정확도가 올랐는데도 질의응답은 좋아지지 않았다. 구조화 노트만 검색하면 v2는 오히려 4문제 적게 맞혔고, 검색 recall도 떨어졌다. 4.1에서 본 것처럼 파인튜닝 모델이 원인과 다음 할 일을 거의 비워 두어 노트 길이가 평균 301자에서 181자로 줄었기 때문으로 보인다. Step 2 질문 중 상당수가 "왜 실패했나", "다음엔 무엇을 바꾸라고 했나"처럼 서술 항목에 답이 있다. 원문 메모를 함께 넣으면 이 손실이 메워져 Step 2와 비슷한 수준(0.40 대 0.42, 1문제 차이)이 된다. 사실 항목을 잘못 채우는 오류는 줄었지만 서술 정보가 빠지는 문제가 새로 생겼다. 원문 메모를 노트와 함께 검색하도록 한 Step 2 설계 덕분에 이 손실이 질의응답 정답률에는 크게 드러나지 않았다.</p>
+
+<h2>5. 한계</h2>
+<ul>
+<li>학습 데이터가 모두 합성이다. 생성기에 넣지 않은 표현(다른 분야 용어, 장비명, 오타가 많은 메모)에서는 성능을 보장할 수 없다. ScienceON 공개 연구노트나 실제 연구실 노트는 이번에도 쓰지 못했다.</li>
+<li>시험 세트가 작다(24건, 12건). step2test에서 정확도 1%p는 약 4칸, test2에서는 약 2칸이다. 두 세트 모두 본인이 쓴 메모라 작성자 편향이 있다.</li>
+<li>v2 수치는 시험 세트 오류를 보고 데이터를 바꾼 뒤의 결과다. 새 시험 세트로 다시 확인해야 한다.</li>
+<li>파인튜닝 범위는 메모 정리 단계뿐이다. 질의응답 답변과 인수인계 문서 생성은 여전히 7B 프롬프트 방식이다.</li>
+<li>원본 3B의 비교 기준은 긴 지시문 하나뿐이고 few-shot 프롬프트는 시험하지 않았다. 검증 손실과 학습 곡선도 기록하지 않았다.</li>
+<li>모든 실험이 seed 하나, 학습 1회다. 학습 seed에 따른 편차는 측정하지 않았다.</li>
+</ul>
+
+<h2>6. 다음 단계</h2>
+<ul>
+<li>합성 데이터에 자유 문장형 원인·다음 할 일을 늘리고, 서술 항목을 채웠는지도 채점에 넣는다. 이번 결과에서 가장 먼저 고칠 부분이다.</li>
+<li>연구실 동료 2~3명에게 실제 메모를 받아 새 시험 세트를 만들고 v1, v2를 다시 평가한다.</li>
+<li>질의응답 단계의 실패(검색은 됐는데 답을 못 함)를 줄이기 위해 답변 생성용 학습 데이터도 같은 방식으로 만든다.</li>
+<li>v2에서 생긴 출력값 오류처럼 보강이 다른 오류를 만들 수 있으므로, 유형별 dev 세트를 따로 두고 보강 전후를 비교한다.</li>
+</ul>
+</body></html>

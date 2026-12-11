@@ -1,0 +1,564 @@
+[
+ {
+  "id": "N01",
+  "raw": "{\"date\": \"2024-03-12\", \"experimenter\": \"박선배\", \"experiment\": \"HOE 기록 실험\", \"laser\": \"532 nm DPSS\", \"wavelength_nm\": 532, \"material\": \"PP 필름\", \"material_lot\": null, \"beam_ratio\": \"1:1\", \"angle_deg\": \"45/0\", \"power_mw\": 5, \"exposure_s\": 10, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": \"UV 경화 2분\", \"efficiency_pct\": 31, \"outcome\": \"부분 성공\", \"cause\": \"노광 부족\", \"next_action\": \"노광 시간 늘려보기\", \"missing_questions\": [\"기록 실험이 언제 이루어졌나요?\"]}",
+  "pred": {
+   "date": "2024-03-12",
+   "experimenter": "박선배",
+   "experiment": "HOE 기록 실험",
+   "laser": "532 nm DPSS",
+   "wavelength_nm": 532,
+   "material": "PP 필름",
+   "material_lot": null,
+   "beam_ratio": "1:1",
+   "angle_deg": "45/0",
+   "power_mw": 5,
+   "exposure_s": 10,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": "UV 경화 2분",
+   "efficiency_pct": 31,
+   "outcome": "부분 성공",
+   "cause": "노광 부족",
+   "next_action": "노광 시간 늘려보기",
+   "missing_questions": [
+    "기록 실험이 언제 이루어졌나요?"
+   ]
+  }
+ },
+ {
+  "id": "N02",
+  "raw": "{\"date\": \"2024-03-15\", \"experimenter\": \"박선배\", \"experiment\": \"라미네이트\", \"laser\": \"532 nm\", \"wavelength_nm\": 532, \"material\": \"새 필름\", \"beam_ratio\": \"1:1\", \"angle_deg\": \"45/0\", \"power_mw\": 5, \"exposure_s\": 20, \"temperature_c\": 23, \"humidity_pct\": 45, \"post_process\": \"UV 2분\", \"efficiency_pct\": 72, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"어떤 실험이었나요?\"]}",
+  "pred": {
+   "date": "2024-03-15",
+   "experimenter": "박선배",
+   "experiment": "라미네이트",
+   "laser": "532 nm",
+   "wavelength_nm": 532,
+   "material": "새 필름",
+   "beam_ratio": "1:1",
+   "angle_deg": "45/0",
+   "power_mw": 5,
+   "exposure_s": 20,
+   "temperature_c": 23,
+   "humidity_pct": 45,
+   "post_process": "UV 2분",
+   "efficiency_pct": 72,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "어떤 실험이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "N03",
+  "raw": "{\"date\": \"2024-03-19\", \"experimenter\": \"박선배\", \"experiment\": \"플라즈몬 패널드 소형화\", \"laser\": \"532 nm DPSS\", \"wavelength_nm\": 532, \"material\": \"플라즈몬 패널드\", \"beam_ratio\": \"1:1\", \"power_mw\": \"5 mW\", \"exposure_time_s\": 40, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": 48, \"outcome\": \"부분 성공\", \"cause\": \"과노광\", \"next_action\": null, \"missing_questions\": [\"기록파일 날짜는 언제였나요?\"]}",
+  "pred": {
+   "date": "2024-03-19",
+   "experimenter": "박선배",
+   "experiment": "플라즈몬 패널드 소형화",
+   "laser": "532 nm DPSS",
+   "wavelength_nm": 532,
+   "material": "플라즈몬 패널드",
+   "beam_ratio": "1:1",
+   "power_mw": "5 mW",
+   "exposure_time_s": 40,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": 48,
+   "outcome": "부분 성공",
+   "cause": "과노광",
+   "next_action": null,
+   "missing_questions": [
+    "기록파일 날짜는 언제였나요?"
+   ]
+  }
+ },
+ {
+  "id": "N04",
+  "raw": "{\"date\": \"2024-03-26\", \"experimenter\": \"박선배\", \"experiment\": \"라미네이트 제어\", \"laser\": \"532 nm DPSS\", \"wavelength_nm\": 532, \"material_lot\": null, \"beam_ratio\": \"1:1\", \"power_mw\": 5, \"pulse_energy_mj\": null, \"material\": null, \"efficiency_pct\": 39, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록파일 날짜는 언제였나요?\"]}",
+  "pred": {
+   "date": "2024-03-26",
+   "experimenter": "박선배",
+   "experiment": "라미네이트 제어",
+   "laser": "532 nm DPSS",
+   "wavelength_nm": 532,
+   "material_lot": null,
+   "beam_ratio": "1:1",
+   "power_mw": 5,
+   "pulse_energy_mj": null,
+   "material": null,
+   "efficiency_pct": 39,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록파일 날짜는 언제였나요?"
+   ]
+  }
+ },
+ {
+  "id": "N05",
+  "raw": "{\"date\": \"2024-04-02\", \"experimenter\": \"박선배\", \"experiment\": \"기록 실험\", \"laser\": null, \"material\": null, \"wavelength_nm\": null, \"power_mw\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": null, \"efficiency_pct\": null, \"outcome\": \"실패\", \"cause\": \"진동\", \"next_action\": null, \"missing_questions\": [\"기록 실험이 어떤 실험이었나요?\", \"기록 실험이 사용한 레이저는 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2024-04-02",
+   "experimenter": "박선배",
+   "experiment": "기록 실험",
+   "laser": null,
+   "material": null,
+   "wavelength_nm": null,
+   "power_mw": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "efficiency_pct": null,
+   "outcome": "실패",
+   "cause": "진동",
+   "next_action": null,
+   "missing_questions": [
+    "기록 실험이 어떤 실험이었나요?",
+    "기록 실험이 사용한 레이저는 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "N06",
+  "raw": "{\"date\": \"2024-04-04\", \"experimenter\": \"박선배\", \"experiment\": null, \"laser\": null, \"material\": null, \"wavelength_nm\": null, \"power_mw\": null, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": 70, \"cause_missing\": \"missing_material\", \"missing_questions\": [\"재료는 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2024-04-04",
+   "experimenter": "박선배",
+   "experiment": null,
+   "laser": null,
+   "material": null,
+   "wavelength_nm": null,
+   "power_mw": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": 70,
+   "cause_missing": "missing_material",
+   "missing_questions": [
+    "재료는 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "N07",
+  "raw": "{\"date\": \"2024-04-18\", \"experimenter\": \"박선배\", \"experiment\": \"UV 경화 실험\", \"laser\": \"N/A\", \"material\": \"N/A\", \"wavelength_nm\": null, \"power_mw\": null, \"material_lot\": null, \"exposure_s\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": \"UV 경화\", \"outcome\": \"부분 성공\", \"cause\": \"UV 경화 불량\", \"next_action\": \"재시험\", \"missing_questions\": [\"이 실험이 어떤 목적을 위해 진행되었나요?\", \"어떤 레이저를 사용했나요?\"]}",
+  "pred": {
+   "date": "2024-04-18",
+   "experimenter": "박선배",
+   "experiment": "UV 경화 실험",
+   "laser": "N/A",
+   "material": "N/A",
+   "wavelength_nm": null,
+   "power_mw": null,
+   "material_lot": null,
+   "exposure_s": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": "UV 경화",
+   "outcome": "부분 성공",
+   "cause": "UV 경화 불량",
+   "next_action": "재시험",
+   "missing_questions": [
+    "이 실험이 어떤 목적을 위해 진행되었나요?",
+    "어떤 레이저를 사용했나요?"
+   ]
+  }
+ },
+ {
+  "id": "N08",
+  "raw": "{\"date\": \"2024-05-07\", \"experimenter\": \"박선배\", \"laser\": \"633 nm HeNe\", \"material\": \"필름\", \"wavelength_nm\": 633, \"power_mw\": null, \"beam_ratio\": null, \"angle_deg\": null, \"material_lot\": null, \"exposure_time_s\": 20, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": 18, \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록 실험이 어떤 목적을 위해 진행되었나요?\", \"기록 실험이 어떤 조건에서 이루어졌나요?\"]}",
+  "pred": {
+   "date": "2024-05-07",
+   "experimenter": "박선배",
+   "laser": "633 nm HeNe",
+   "material": "필름",
+   "wavelength_nm": 633,
+   "power_mw": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "material_lot": null,
+   "exposure_time_s": 20,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": 18,
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록 실험이 어떤 목적을 위해 진행되었나요?",
+    "기록 실험이 어떤 조건에서 이루어졌나요?"
+   ]
+  }
+ },
+ {
+  "id": "N09",
+  "raw": "{\"date\": \"2024-05-10\", \"experimenter\": \"박선배\", \"laser\": \"633 nm DPSS\", \"wavelength_nm\": 633, \"material\": null, \"beam_ratio\": null, \"power_mw\": null, \"material_lot\": null, \"exposure_time_s\": 40, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": 55, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록파일 날짜는 언제인가요?\", \"기록 실험이 어떤 조건에서 이루어졌나요?\"]}",
+  "pred": {
+   "date": "2024-05-10",
+   "experimenter": "박선배",
+   "laser": "633 nm DPSS",
+   "wavelength_nm": 633,
+   "material": null,
+   "beam_ratio": null,
+   "power_mw": null,
+   "material_lot": null,
+   "exposure_time_s": 40,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": 55,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록파일 날짜는 언제인가요?",
+    "기록 실험이 어떤 조건에서 이루어졌나요?"
+   ]
+  }
+ },
+ {
+  "id": "N10",
+  "raw": "{\"date\": \"2024-05-14\", \"experimenter\": \"박선배\", \"laser\": \"633 nm\", \"wavelength_nm\": 633, \"material\": null, \"beam_ratio\": \"1:1\", \"angle_deg\": \"45/0\", \"power_mw\": 10, \"exposure_s\": 50, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": \"UV 2분\", \"efficiency_pct\": 66, \"outcome\": \"missing_questions\", \"cause\": \"missing_questions\", \"next_action\": \"missing_questions\"}",
+  "pred": {
+   "date": "2024-05-14",
+   "experimenter": "박선배",
+   "laser": "633 nm",
+   "wavelength_nm": 633,
+   "material": null,
+   "beam_ratio": "1:1",
+   "angle_deg": "45/0",
+   "power_mw": 10,
+   "exposure_s": 50,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": "UV 2분",
+   "efficiency_pct": 66,
+   "outcome": "missing_questions",
+   "cause": "missing_questions",
+   "next_action": "missing_questions"
+  }
+ },
+ {
+  "id": "N11",
+  "raw": "{\"date\": \"2024-06-11\", \"experimenter\": \"박선배\", \"laser\": \"532 nm DPSS\", \"wavelength_nm\": 532, \"material\": null, \"exposure_time_s\": 20, \"power_mw\": null, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": 41, \"outcome\": \"부분 성공\", \"cause\": \"과노광\", \"next_action\": null, \"missing_questions\": [\"이 실험이 어떤 목적을 위해 진행되었나요?\", \"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2024-06-11",
+   "experimenter": "박선배",
+   "laser": "532 nm DPSS",
+   "wavelength_nm": 532,
+   "material": null,
+   "exposure_time_s": 20,
+   "power_mw": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": 41,
+   "outcome": "부분 성공",
+   "cause": "과노광",
+   "next_action": null,
+   "missing_questions": [
+    "이 실험이 어떤 목적을 위해 진행되었나요?",
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "N12",
+  "raw": "{\"date\": \"2024-06-13\", \"experimenter\": \"박선배\", \"laser\": \"UV\", \"wavelength_nm\": null, \"material\": null, \"exposure_time_s\": 12, \"power_mw\": 3, \"beam_ratio\": \"1:1\", \"angle_deg\": 45, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": \"DE\", \"efficiency_pct\": 69, \"outcome\": \"부분 성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"이 실험이 어떤 목적을 위해 진행되었나요?\", \"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2024-06-13",
+   "experimenter": "박선배",
+   "laser": "UV",
+   "wavelength_nm": null,
+   "material": null,
+   "exposure_time_s": 12,
+   "power_mw": 3,
+   "beam_ratio": "1:1",
+   "angle_deg": 45,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": "DE",
+   "efficiency_pct": 69,
+   "outcome": "부분 성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "이 실험이 어떤 목적을 위해 진행되었나요?",
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "N13",
+  "raw": "{\"date\": \"2024-07-09\", \"experimenter\": \"박선배\", \"experiment\": \"플라즈몬 패널링\", \"laser\": \"532 nm\", \"wavelength_nm\": 532, \"material\": \"플라즈몬 패널링\", \"efficiency_pct\": 44, \"outcome\": \"부분 성공\", \"cause\": \"기록 실패\", \"reason\": null, \"next_action\": null, \"missing_questions\": [\"기록 실패의 원인은 무엇이었나요?\", \"기록 실험이 어떤 조건에서 실패했나요?\"]}",
+  "pred": {
+   "date": "2024-07-09",
+   "experimenter": "박선배",
+   "experiment": "플라즈몬 패널링",
+   "laser": "532 nm",
+   "wavelength_nm": 532,
+   "material": "플라즈몬 패널링",
+   "efficiency_pct": 44,
+   "outcome": "부분 성공",
+   "cause": "기록 실패",
+   "reason": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록 실패의 원인은 무엇이었나요?",
+    "기록 실험이 어떤 조건에서 실패했나요?"
+   ]
+  }
+ },
+ {
+  "id": "N14",
+  "raw": "{\"date\": \"2024-07-11\", \"experimenter\": \"박선배\", \"experiment\": \"기록 실험\", \"laser\": null, \"material\": null, \"wavelength_nm\": null, \"power_mw\": null, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": 71, \"outcome\": \"실패\", \"cause\": \"기록 조건 초과\", \"next_action\": \"기록 조건 조정 후 재 시도\", \"missing_questions\": [\"기록 실험이 어떤 실험이었나요?\", \"기록 실험이 어떤 레이저를 사용했나요?\"]}",
+  "pred": {
+   "date": "2024-07-11",
+   "experimenter": "박선배",
+   "experiment": "기록 실험",
+   "laser": null,
+   "material": null,
+   "wavelength_nm": null,
+   "power_mw": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": 71,
+   "outcome": "실패",
+   "cause": "기록 조건 초과",
+   "next_action": "기록 조건 조정 후 재 시도",
+   "missing_questions": [
+    "기록 실험이 어떤 실험이었나요?",
+    "기록 실험이 어떤 레이저를 사용했나요?"
+   ]
+  }
+ },
+ {
+  "id": "N15",
+  "raw": "{\"date\": \"2024-08-20\", \"experimenter\": \"박선배\", \"experiment\": \"라미네이트 실험이나 다른 실험이었나요?\", \"laser\": \"532 nm\", \"wavelength_nm\": 532, \"material_lot\": \"기준 조건\", \"material\": \"필름\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조건\", \"material_lot\": \"기준 조",
+  "pred": null
+ },
+ {
+  "id": "N16",
+  "raw": "{\"date\": \"2024-08-22\", \"experimenter\": \"박선배\", \"experiment\": \"영상 기록 실험\", \"laser\": null, \"wavelength_nm\": null, \"material\": \"새 필름\", \"efficiency_pct\": 73, \"outcome\": \"성공\", \"cause\": \"기록 성공\", \"next_action\": null, \"next_date\": null, \"missing_questions\": [\"어떤 레이저를 사용했나요?\", \"기록 파장은 몇 nm였나요?\"]}",
+  "pred": {
+   "date": "2024-08-22",
+   "experimenter": "박선배",
+   "experiment": "영상 기록 실험",
+   "laser": null,
+   "wavelength_nm": null,
+   "material": "새 필름",
+   "efficiency_pct": 73,
+   "outcome": "성공",
+   "cause": "기록 성공",
+   "next_action": null,
+   "next_date": null,
+   "missing_questions": [
+    "어떤 레이저를 사용했나요?",
+    "기록 파장은 몇 nm였나요?"
+   ]
+  }
+ },
+ {
+  "id": "N17",
+  "raw": "{\"date\": \"2024-09-24\", \"experimenter\": \"박선배\", \"experiment\": \"기록 실험\", \"laser\": \"532 nm DPSS\", \"wavelength_nm\": 532, \"material\": \"기록파\", \"material_lot\": null, \"exposure_time_s\": 20, \"power_mw\": 5, \"beam_ratio\": 1:1, \"angle_deg\": 50, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": \"재생\", \"efficiency_pct\": 70, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록파는 무엇이었나요?\", \"기록 파장은 몇 nm였나요?\"]}",
+  "pred": null
+ },
+ {
+  "id": "N18",
+  "raw": "{\"date\": \"2024-10-15\", \"experimenter\": \"박선배\", \"experiment\": \"3파장 순차기록 시도\", \"laser\": \"633 nm, 532 nm, 473 nm\", \"material\": \"same film\", \"wavelength_nm\": [633, 532, 473], \"efficiency_pct\": 22, \"outcome\": \"부분 성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"어떤 조건을 사용했나요?\"]}",
+  "pred": {
+   "date": "2024-10-15",
+   "experimenter": "박선배",
+   "experiment": "3파장 순차기록 시도",
+   "laser": "633 nm, 532 nm, 473 nm",
+   "material": "same film",
+   "wavelength_nm": [
+    633,
+    532,
+    473
+   ],
+   "efficiency_pct": 22,
+   "outcome": "부분 성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "어떤 조건을 사용했나요?"
+   ]
+  }
+ },
+ {
+  "id": "N19",
+  "raw": "{\"date\": \"2024-10-29\", \"experimenter\": \"박선배\", \"experiment\": \"10nm 다중기록 실험\", \"laser\": \"633 nm, 532 nm, 473 nm\", \"wavelength_nm\": [633, 532, 473], \"material\": \"라미네이트\", \"beam_ratio\": null, \"angle_deg\": null, \"power_mw\": [1.5, 0.5, 0.3], \"material_lot\": null, \"efficiency_pct\": [48, 51, 46], \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"어떤 실험이었나요?\", \"어떤 재료를 사용했나요?\"]}",
+  "pred": {
+   "date": "2024-10-29",
+   "experimenter": "박선배",
+   "experiment": "10nm 다중기록 실험",
+   "laser": "633 nm, 532 nm, 473 nm",
+   "wavelength_nm": [
+    633,
+    532,
+    473
+   ],
+   "material": "라미네이트",
+   "beam_ratio": null,
+   "angle_deg": null,
+   "power_mw": [
+    1.5,
+    0.5,
+    0.3
+   ],
+   "material_lot": null,
+   "efficiency_pct": [
+    48,
+    51,
+    46
+   ],
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "어떤 실험이었나요?",
+    "어떤 재료를 사용했나요?"
+   ]
+  }
+ },
+ {
+  "id": "N20",
+  "raw": "{\"date\": \"2024-11-12\", \"experimenter\": \"박선배\", \"experiment\": \"UV 경화 실험\", \"laser\": \"532 nm\", \"material\": \"미정\", \"wavelength_nm\": 532, \"material_lot\": \"미정\", \"beam_ratio\": \"미정\", \"angle_deg\": \"미정\", \"power_mw\": \"미정\", \"material_lot\": \"미정\", \"efficiency_pct\": 72, \"outcome\": \"실패\", \"cause\": \"실험 조건 유지 불가능\", \"next_action\": \"다른 실험이 필요\", \"missing_questions\": [\"기록 파일 날짜는 언제였나요?\"]}",
+  "pred": {
+   "date": "2024-11-12",
+   "experimenter": "박선배",
+   "experiment": "UV 경화 실험",
+   "laser": "532 nm",
+   "material": "미정",
+   "wavelength_nm": 532,
+   "material_lot": "미정",
+   "beam_ratio": "미정",
+   "angle_deg": "미정",
+   "power_mw": "미정",
+   "efficiency_pct": 72,
+   "outcome": "실패",
+   "cause": "실험 조건 유지 불가능",
+   "next_action": "다른 실험이 필요",
+   "missing_questions": [
+    "기록 파일 날짜는 언제였나요?"
+   ]
+  }
+ },
+ {
+  "id": "N21",
+  "raw": "{\"date\": \"2024-12-03\", \"experimenter\": \"박선배\", \"experiment\": \"플라즈마 레이저 세팅 실험\", \"laser\": \"532 nm\", \"material\": \"폴리머\", \"wavelength_nm\": 532, \"beam_ratio\": null, \"power_mw\": null, \"material_lot\": null, \"exposure_time_s\": null, \"angle_deg\": null, \"temperature_c\": 18, \"humidity_pct\": null, \"efficiency_pct\": 63, \"outcome\": \"부분 성공\", \"cause\": \"기록 불량\", \"next_action\": \"히터 조절 후 재 시도\", \"missing_questions\": [\"기록 실험이 어떤 실험이었나요?\", \"기록 실험이 어떤 물질을 사용했나요?\"]}",
+  "pred": {
+   "date": "2024-12-03",
+   "experimenter": "박선배",
+   "experiment": "플라즈마 레이저 세팅 실험",
+   "laser": "532 nm",
+   "material": "폴리머",
+   "wavelength_nm": 532,
+   "beam_ratio": null,
+   "power_mw": null,
+   "material_lot": null,
+   "exposure_time_s": null,
+   "angle_deg": null,
+   "temperature_c": 18,
+   "humidity_pct": null,
+   "efficiency_pct": 63,
+   "outcome": "부분 성공",
+   "cause": "기록 불량",
+   "next_action": "히터 조절 후 재 시도",
+   "missing_questions": [
+    "기록 실험이 어떤 실험이었나요?",
+    "기록 실험이 어떤 물질을 사용했나요?"
+   ]
+  }
+ },
+ {
+  "id": "N22",
+  "raw": "{\"date\": \"2024-12-05\", \"experimenter\": \"박선배\", \"experiment\": \"플라즈마 디스플레이\", \"laser\": \"532 nm\", \"material\": \"PDP 화소\", \"wavelength_nm\": 532, \"power_mw\": null, \"beam_ratio\": null, \"angle_deg\": null, \"material_lot\": null, \"efficiency_pct\": 72, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"어떤 실험이었나요?\"]}",
+  "pred": {
+   "date": "2024-12-05",
+   "experimenter": "박선배",
+   "experiment": "플라즈마 디스플레이",
+   "laser": "532 nm",
+   "material": "PDP 화소",
+   "wavelength_nm": 532,
+   "power_mw": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "material_lot": null,
+   "efficiency_pct": 72,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "어떤 실험이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "N23",
+  "raw": "{\"date\": \"2025-01-14\", \"experimenter\": \"박선배\", \"experiment\": \"레이저 출력 불일치\", \"laser\": \"532 nm\", \"wavelength_nm\": 532, \"material\": null, \"outcome\": \"실패\", \"cause\": \"레이저 출력 불일치\", \"effect\": \"부분 성공\", \"next_action\": null, \"missing_questions\": [\"기록 매질은 무엇이었나요?\", \"레이저 출력은 몇 mW였나요?\"]}",
+  "pred": {
+   "date": "2025-01-14",
+   "experimenter": "박선배",
+   "experiment": "레이저 출력 불일치",
+   "laser": "532 nm",
+   "wavelength_nm": 532,
+   "material": null,
+   "outcome": "실패",
+   "cause": "레이저 출력 불일치",
+   "effect": "부분 성공",
+   "next_action": null,
+   "missing_questions": [
+    "기록 매질은 무엇이었나요?",
+    "레이저 출력은 몇 mW였나요?"
+   ]
+  }
+ },
+ {
+  "id": "N24",
+  "raw": "{\"date\": \"2025-02-11\", \"experimenter\": \"박선배\", \"experiment\": \"정리용 재현 실험\", \"laser\": \"532 nm\", \"wavelength_nm\": 532, \"material\": \"새 필름\", \"material_lot\": null, \"beam_ratio\": \"1:1\", \"angle_deg\": \"45\", \"power_mw\": 5, \"exposure_s\": 20, \"temperature_c\": 23, \"humidity_pct\": 50, \"post_process\": \"UV 2 분\", \"post_process_time_s\": 120, \"post_process_temp_c\": null, \"post_process_humidity_pct\": null, \"efficiency_pct\": 72, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"실험이 어떤 목적을 위해 진행되었나요?\"]}",
+  "pred": {
+   "date": "2025-02-11",
+   "experimenter": "박선배",
+   "experiment": "정리용 재현 실험",
+   "laser": "532 nm",
+   "wavelength_nm": 532,
+   "material": "새 필름",
+   "material_lot": null,
+   "beam_ratio": "1:1",
+   "angle_deg": "45",
+   "power_mw": 5,
+   "exposure_s": 20,
+   "temperature_c": 23,
+   "humidity_pct": 50,
+   "post_process": "UV 2 분",
+   "post_process_time_s": 120,
+   "post_process_temp_c": null,
+   "post_process_humidity_pct": null,
+   "efficiency_pct": 72,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "실험이 어떤 목적을 위해 진행되었나요?"
+   ]
+  }
+ }
+]

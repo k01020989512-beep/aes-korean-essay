@@ -1,0 +1,2477 @@
+[
+ {
+  "id": "S1000",
+  "raw": "{\"date\": \"2025-11-12\", \"experimenter\": \"정하늘\", \"experiment\": \"반사형 HOE 기록\", \"laser\": \"457 nm\", \"wavelength_nm\": 457, \"material\": \"필름\", \"material_lot\": null, \"material_lot_number\": null, \"material_lot_date\": null, \"material_lot_expiry\": null, \"material_lot_expiry_reason\": null, \"material_lot_expiry_date\": null, \"material_lot_expiry_reason_other\": null, \"material_lot_expiry_date_other\": null, \"material_lot_expiry_date_missing\": true, \"material_lot_expiry_reason_missing\": \"기록 실험이라서 필요하지 않음\", \"material_lot_expiry_date_missing_question\": \"기록 실험이라서 기록 실험이 완료되기 전에 만료일이 결정될 수 있나요?\", \"material_lot_expiry_date_missing_answer\": \"아니요, 기록 실험이 완료되기 전에 만료일은 결정되지 않습니다.\", \"material_lot_expiry_date_missing_answer_question\": \"기록 실험이 완료되기 전에 만료일이 결정될 수 있나요?\", \"material_lot_expiry_date_missing_answer_answer\": \"아니요, 기록 실험이 완료되기 전에 만료일은 결정되지 않습니다.\", \"material_lot_expiry_date_missing_answer_answer_question\": \"기록 실험이 완료되기 전에 만료일이 결정될 수 있나요?\", \"material_lot_expiry_date_missing_answer_answer_answer\": \"아니요, 기록 실험이 완료되기 전에 만료일은 결정되지 않습니다.\", \"material_lot_expiry_date_missing_answer_answer_answer_question\": \"기록 실험이 완료되기 전에 만료일이 결정될 수 있나요?\", \"material_lot_expiry_date_missing_answer_answer_answer_answer\": \"아니요, 기록 실험이 완료되기 전에 만료일은 결정되지 않습니다.\", \"material_lot_expiry_date_missing_answer_answer_answer_answer_question\": \"기록 실험이 완료되기 전에 만료일이 결정될 수 있나요?\", \"material_lot_expiry_date_missing_answer_answer_answer_answer_answer\": \"아니요, 기록 실험이 완료되기 전에 만료일은 결정되지 않습니다.\", \"material_lot_expiry_date_missing_answer_answer_answer_answer_answer_question\": \"기",
+  "pred": null
+ },
+ {
+  "id": "S1001",
+  "raw": "{\"date\": \"2025-04-19\", \"experimenter\": \"강도윤\", \"experiment\": \"레이저 소형화 실험\", \"laser\": \"457 nm\", \"material\": \"새 필름\", \"wavelength_nm\": 457, \"material_lot\": null, \"beam_ratio\": null, \"angle_deg\": null, \"power_mw\": null, \"material_lot\": null, \"temperature_c\": null, \"humidity_pct\": 62, \"post_process\": \"노출 후 경화 없음\", \"outcome\": \"부분 성공\", \"cause\": \"노출 시간 부족\", \"next_action\": \"노출 시간 늘리기\", \"missing_questions\": [\"레이저 파장은 몇 nm였나요?\", \"소형화 실험이란 무엇을 시도하려고 했나요?\"]}",
+  "pred": {
+   "date": "2025-04-19",
+   "experimenter": "강도윤",
+   "experiment": "레이저 소형화 실험",
+   "laser": "457 nm",
+   "material": "새 필름",
+   "wavelength_nm": 457,
+   "material_lot": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "power_mw": null,
+   "temperature_c": null,
+   "humidity_pct": 62,
+   "post_process": "노출 후 경화 없음",
+   "outcome": "부분 성공",
+   "cause": "노출 시간 부족",
+   "next_action": "노출 시간 늘리기",
+   "missing_questions": [
+    "레이저 파장은 몇 nm였나요?",
+    "소형화 실험이란 무엇을 시도하려고 했나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1002",
+  "raw": "{\"date\": \"2024-03-19\", \"experimenter\": \"강도윤\", \"laser\": \"473 nm\", \"wavelength_nm\": 473, \"material\": \"반사형 기록\", \"material_lot\": null, \"exposure_time_s\": 12, \"power_mw\": 10, \"angle_deg\": 40, \"temperature_c\": 20, \"humidity_pct\": 55, \"post_process\": \"UV 경화 5분\", \"efficiency_pct\": 25, \"outcome\": \"부분 성공\", \"cause\": \"부분 성공\", \"missing_questions\": [\"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2024-03-19",
+   "experimenter": "강도윤",
+   "laser": "473 nm",
+   "wavelength_nm": 473,
+   "material": "반사형 기록",
+   "material_lot": null,
+   "exposure_time_s": 12,
+   "power_mw": 10,
+   "angle_deg": 40,
+   "temperature_c": 20,
+   "humidity_pct": 55,
+   "post_process": "UV 경화 5분",
+   "efficiency_pct": 25,
+   "outcome": "부분 성공",
+   "cause": "부분 성공",
+   "missing_questions": [
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1003",
+  "raw": "{\"date\": \"2024-07-25\", \"experimenter\": \"임재현\", \"experiment\": \"2D EBL\", \"laser\": \"520 nm LD\", \"material\": \"은염 건판\", \"wavelength_nm\": 520, \"power_mw\": 2, \"beam_ratio\": \"1:2\", \"angle_deg\": null, \"temperature_c\": 24, \"humidity_pct\": 50, \"exposure_s\": 12, \"post_process\": null, \"efficiency_pct\": 44, \"outcome\": \"부분 성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"어떤 실험이었나요?\"]}",
+  "pred": {
+   "date": "2024-07-25",
+   "experimenter": "임재현",
+   "experiment": "2D EBL",
+   "laser": "520 nm LD",
+   "material": "은염 건판",
+   "wavelength_nm": 520,
+   "power_mw": 2,
+   "beam_ratio": "1:2",
+   "angle_deg": null,
+   "temperature_c": 24,
+   "humidity_pct": 50,
+   "exposure_s": 12,
+   "post_process": null,
+   "efficiency_pct": 44,
+   "outcome": "부분 성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "어떤 실험이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1004",
+  "raw": "{\"date\": \"2024-10-12\", \"experimenter\": \"박지훈\", \"laser\": \"457 nm DPSS\", \"wavelength_nm\": 457, \"material\": null, \"beam_ratio\": null, \"angle_deg\": null, \"power_mw\": null, \"temperature_c\": null, \"humidity_pct\": 40, \"efficiency_pct\": 31, \"outcome\": \"실패\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록 매질은 무엇이었나요?\", \"반사율은 몇 퍼센트였나요?\"]}",
+  "pred": {
+   "date": "2024-10-12",
+   "experimenter": "박지훈",
+   "laser": "457 nm DPSS",
+   "wavelength_nm": 457,
+   "material": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "power_mw": null,
+   "temperature_c": null,
+   "humidity_pct": 40,
+   "efficiency_pct": 31,
+   "outcome": "실패",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록 매질은 무엇이었나요?",
+    "반사율은 몇 퍼센트였나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1005",
+  "raw": "{\"date\": \"2023-05-10\", \"experimenter\": \"김민준\", \"laser\": \"633 nm UV\", \"wavelength_nm\": 633, \"material\": \"PP\", \"power_mw\": 2, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": 40, \"post_process\": \"경화\", \"time_min\": 2, \"efficiency_pct\": 58, \"outcome\": \"부분 성공\", \"cause\": \"부분 성공\", \"next_action\": null, \"missing_questions\": [\"이 실험이 어떤 목적을 위해 진행되었나요?\"]}",
+  "pred": {
+   "date": "2023-05-10",
+   "experimenter": "김민준",
+   "laser": "633 nm UV",
+   "wavelength_nm": 633,
+   "material": "PP",
+   "power_mw": 2,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": 40,
+   "post_process": "경화",
+   "time_min": 2,
+   "efficiency_pct": 58,
+   "outcome": "부분 성공",
+   "cause": "부분 성공",
+   "next_action": null,
+   "missing_questions": [
+    "이 실험이 어떤 목적을 위해 진행되었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1006",
+  "raw": "{\"date\": \"2024-02-09\", \"experimenter\": \"한지우\", \"experiment\": \"UV 출력\", \"laser\": \"HeNe 633 nm\", \"wavelength_nm\": 633, \"material\": null, \"beam_ratio\": \"2:1\", \"angle_deg\": null, \"power_mw\": 3, \"efficiency_pct\": 63, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"어떤 소재를 사용했나요?\", \"각도는 몇 도였나요?\"]}",
+  "pred": {
+   "date": "2024-02-09",
+   "experimenter": "한지우",
+   "experiment": "UV 출력",
+   "laser": "HeNe 633 nm",
+   "wavelength_nm": 633,
+   "material": null,
+   "beam_ratio": "2:1",
+   "angle_deg": null,
+   "power_mw": 3,
+   "efficiency_pct": 63,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "어떤 소재를 사용했나요?",
+    "각도는 몇 도였나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1007",
+  "raw": "{\"date\": \"2025-10-28\", \"experimenter\": \"이서연\", \"experiment\": \"HOE 기록\", \"laser\": \"532 nm\", \"wavelength_nm\": 532, \"material\": \"투과형\", \"material_lot\": null, \"exposure_time_s\": 20, \"power_mw\": 2, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": 48, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록 실험이 어떤 목적을 위해 진행되었나요?\"]}",
+  "pred": {
+   "date": "2025-10-28",
+   "experimenter": "이서연",
+   "experiment": "HOE 기록",
+   "laser": "532 nm",
+   "wavelength_nm": 532,
+   "material": "투과형",
+   "material_lot": null,
+   "exposure_time_s": 20,
+   "power_mw": 2,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": 48,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록 실험이 어떤 목적을 위해 진행되었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1008",
+  "raw": "{\"date\": \"2023-10-17\", \"experimenter\": \"한지우\", \"laser\": \"HeNe 633 nm\", \"wavelength_nm\": 633, \"material\": \"HOE\", \"exposure_time_s\": 20, \"power_mw\": 2, \"beam_ratio\": \"1:2\", \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": null, \"outcome\": \"missing\", \"cause\": \"측정 실패\", \"next_action\": null, \"missing_questions\": [\"기록 실험이 어떤 목적을 위해 진행되었나요?\", \"기록 실험이 어떤 조건에서 이루어졌나요?\"]}",
+  "pred": {
+   "date": "2023-10-17",
+   "experimenter": "한지우",
+   "laser": "HeNe 633 nm",
+   "wavelength_nm": 633,
+   "material": "HOE",
+   "exposure_time_s": 20,
+   "power_mw": 2,
+   "beam_ratio": "1:2",
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": null,
+   "outcome": "missing",
+   "cause": "측정 실패",
+   "next_action": null,
+   "missing_questions": [
+    "기록 실험이 어떤 목적을 위해 진행되었나요?",
+    "기록 실험이 어떤 조건에서 이루어졌나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1009",
+  "raw": "{\"date\": \"2024-03-09\", \"experimenter\": \"한지우\", \"experiment\": \"UV 프로세스\", \"laser\": \"532 nm\", \"wavelength_nm\": 532, \"material\": \"포토폴리머 필름\", \"exposure_time_s\": null, \"power_mw\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": 72, \"post_process\": \"UV 경화\", \"time_min\": 5, \"efficiency_pct\": null, \"outcome\": \"미정\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"어떤 노출 시간을 사용했나요?\"]}",
+  "pred": {
+   "date": "2024-03-09",
+   "experimenter": "한지우",
+   "experiment": "UV 프로세스",
+   "laser": "532 nm",
+   "wavelength_nm": 532,
+   "material": "포토폴리머 필름",
+   "exposure_time_s": null,
+   "power_mw": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": 72,
+   "post_process": "UV 경화",
+   "time_min": 5,
+   "efficiency_pct": null,
+   "outcome": "미정",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "어떤 노출 시간을 사용했나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1010",
+  "raw": "{\"date\": \"2025-08-17\", \"experimenter\": \"정하늘\", \"experiment\": \"DE 측정\", \"laser\": null, \"wavelength_nm\": null, \"material\": \"R:O 2:1\", \"beam_ratio\": \"40/0\", \"angle_deg\": \"45\", \"post_process\": \"노광 10초\", \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"어떤 레이저를 사용했나요?\", \"측정 파장은 몇 nm였나요?\"]}",
+  "pred": {
+   "date": "2025-08-17",
+   "experimenter": "정하늘",
+   "experiment": "DE 측정",
+   "laser": null,
+   "wavelength_nm": null,
+   "material": "R:O 2:1",
+   "beam_ratio": "40/0",
+   "angle_deg": "45",
+   "post_process": "노광 10초",
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "어떤 레이저를 사용했나요?",
+    "측정 파장은 몇 nm였나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1011",
+  "raw": "{\"date\": \"2024-09-17\", \"experimenter\": \"최유진\", \"experiment\": \"DE 측정\", \"material\": \"은염 건판\", \"laser\": null, \"wavelength_nm\": null, \"power_mw\": null, \"beam_ratio\": null, \"angle_deg\": null, \"material_lot\": null, \"exposure_time_s\": null, \"temperature_c\": null, \"humidity_pct\": 68, \"post_process\": null, \"efficiency_pct\": 69, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"어떤 레이저를 사용했나요?\", \"몇 초 동안 노출 했나요?\"]}",
+  "pred": {
+   "date": "2024-09-17",
+   "experimenter": "최유진",
+   "experiment": "DE 측정",
+   "material": "은염 건판",
+   "laser": null,
+   "wavelength_nm": null,
+   "power_mw": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "material_lot": null,
+   "exposure_time_s": null,
+   "temperature_c": null,
+   "humidity_pct": 68,
+   "post_process": null,
+   "efficiency_pct": 69,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "어떤 레이저를 사용했나요?",
+    "몇 초 동안 노출 했나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1012",
+  "raw": "{\"date\": \"2024-06-23\", \"experimenter\": \"임재현\", \"laser\": \"DPSS 650 nm\", \"wavelength_nm\": 650, \"material\": \"DCG\", \"beam_ratio\": \"1:3\", \"angle_deg\": null, \"power_mw\": null, \"material_lot\": null, \"exposure_s\": 12, \"temperature_c\": null, \"humidity_pct\": 50, \"post_process\": null, \"efficiency_pct\": 52, \"outcome\": \"부분 성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"이 실험이 어떤 목적을 위해 진행되었나요?\", \"이 실험이 어떤 조건에서 이루어졌나요?\"]}",
+  "pred": {
+   "date": "2024-06-23",
+   "experimenter": "임재현",
+   "laser": "DPSS 650 nm",
+   "wavelength_nm": 650,
+   "material": "DCG",
+   "beam_ratio": "1:3",
+   "angle_deg": null,
+   "power_mw": null,
+   "material_lot": null,
+   "exposure_s": 12,
+   "temperature_c": null,
+   "humidity_pct": 50,
+   "post_process": null,
+   "efficiency_pct": 52,
+   "outcome": "부분 성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "이 실험이 어떤 목적을 위해 진행되었나요?",
+    "이 실험이 어떤 조건에서 이루어졌나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1013",
+  "raw": "{\"date\": \"2024-12-15\", \"experimenter\": \"박지훈\", \"experiment\": \"HOE 제작\", \"laser\": null, \"wavelength_nm\": null, \"material\": \"플라스마 패턴화\", \"material_lot\": null, \"exposure_time_s\": 60, \"power_mw\": null, \"angle_deg\": null, \"temperature_c\": 23, \"humidity_pct\": null, \"post_process\": \"DCG\", \"efficiency_pct\": 70, \"outcome\": \"성공\", \"cause\": \"조건 적절\", \"next_action\": null, \"missing_questions\": [\"어떤 레이저를 사용했나요?\"]}",
+  "pred": {
+   "date": "2024-12-15",
+   "experimenter": "박지훈",
+   "experiment": "HOE 제작",
+   "laser": null,
+   "wavelength_nm": null,
+   "material": "플라스마 패턴화",
+   "material_lot": null,
+   "exposure_time_s": 60,
+   "power_mw": null,
+   "angle_deg": null,
+   "temperature_c": 23,
+   "humidity_pct": null,
+   "post_process": "DCG",
+   "efficiency_pct": 70,
+   "outcome": "성공",
+   "cause": "조건 적절",
+   "next_action": null,
+   "missing_questions": [
+    "어떤 레이저를 사용했나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1014",
+  "raw": "{\"date\": \"2023-12-20\", \"experimenter\": \"김민준\", \"experiment\": null, \"laser\": null, \"wavelength_nm\": null, \"material\": null, \"beam_ratio\": null, \"angle_deg\": null, \"power_mw\": null, \"material_lot\": null, \"exposure_time_s\": 10, \"temperature_c\": null, \"humidity_pct\": 55, \"post_process\": null, \"outcome\": null, \"next_action\": null, \"missing_questions\": [\"어떤 실험이었나요?\", \"어떤 레이저를 사용했나요?\", \"어떤 재료를 썼나요?\", \"어떤 파장의 레이저를 사용했나요?\"]}",
+  "pred": {
+   "date": "2023-12-20",
+   "experimenter": "김민준",
+   "experiment": null,
+   "laser": null,
+   "wavelength_nm": null,
+   "material": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "power_mw": null,
+   "material_lot": null,
+   "exposure_time_s": 10,
+   "temperature_c": null,
+   "humidity_pct": 55,
+   "post_process": null,
+   "outcome": null,
+   "next_action": null,
+   "missing_questions": [
+    "어떤 실험이었나요?",
+    "어떤 레이저를 사용했나요?",
+    "어떤 재료를 썼나요?",
+    "어떤 파장의 레이저를 사용했나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1015",
+  "raw": "{\"date\": \"2024-10-26\", \"experimenter\": \"이서연\", \"experiment\": \"457 nm DPSS 레이저 습도 72% 효율 측정 실패\", \"laser\": \"457 nm DPSS\", \"wavelength_nm\": 457, \"material\": null, \"material_lot\": null, \"beam_ratio\": \"1:3\", \"power_mw\": null, \"temperature_c\": null, \"humidity_pct\": 72, \"outcome\": \"실패\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"어떤 실험이었나요?\", \"레이저 파장은 몇 nm였나요?\", \"측정한 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2024-10-26",
+   "experimenter": "이서연",
+   "experiment": "457 nm DPSS 레이저 습도 72% 효율 측정 실패",
+   "laser": "457 nm DPSS",
+   "wavelength_nm": 457,
+   "material": null,
+   "material_lot": null,
+   "beam_ratio": "1:3",
+   "power_mw": null,
+   "temperature_c": null,
+   "humidity_pct": 72,
+   "outcome": "실패",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "어떤 실험이었나요?",
+    "레이저 파장은 몇 nm였나요?",
+    "측정한 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1016",
+  "raw": "{\"date\": \"2024-07-20\", \"experimenter\": \"강도윤\", \"experiment\": null, \"laser\": null, \"wavelength_nm\": null, \"material\": null, \"material_lot\": null, \"exposure_time_s\": 25, \"power_mw\": null, \"angle_deg\": null, \"temperature_c\": null, \"post_process\": \"UV 경화 5분\", \"efficiency_pct\": 66, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"이 실험이 어떤 실험이었나요?\", \"어떤 레이저를 사용했나요?\"]}",
+  "pred": {
+   "date": "2024-07-20",
+   "experimenter": "강도윤",
+   "experiment": null,
+   "laser": null,
+   "wavelength_nm": null,
+   "material": null,
+   "material_lot": null,
+   "exposure_time_s": 25,
+   "power_mw": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "post_process": "UV 경화 5분",
+   "efficiency_pct": 66,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "이 실험이 어떤 실험이었나요?",
+    "어떤 레이저를 사용했나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1017",
+  "raw": "{\"date\": \"2023-12-04\", \"experimenter\": \"김민준\", \"experiment\": \"UV 경화\", \"laser\": \"532 nm\", \"wavelength_nm\": 532, \"material\": \"은염 건판\", \"beam_ratio\": \"1:1\", \"angle_deg\": null, \"power_mw\": 3, \"material_lot\": null, \"efficiency_pct\": 18, \"outcome\": \"부분 성공\", \"cause\": \"노출 부족\", \"next_action\": \"노출 시간 늘리기\", \"missing_questions\": [\"어떤 실험이었나요?\"]}",
+  "pred": {
+   "date": "2023-12-04",
+   "experimenter": "김민준",
+   "experiment": "UV 경화",
+   "laser": "532 nm",
+   "wavelength_nm": 532,
+   "material": "은염 건판",
+   "beam_ratio": "1:1",
+   "angle_deg": null,
+   "power_mw": 3,
+   "material_lot": null,
+   "efficiency_pct": 18,
+   "outcome": "부분 성공",
+   "cause": "노출 부족",
+   "next_action": "노출 시간 늘리기",
+   "missing_questions": [
+    "어떤 실험이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1018",
+  "raw": "{\"date\": \"2025-12-08\", \"experimenter\": \"박지훈\", \"experiment\": \"투과형 HOE 기록\", \"laser\": \"HOE\", \"wavelength_nm\": null, \"material\": \"필름\", \"power_mw\": 5, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": 68, \"post_process\": \"베이킹 10분\", \"efficiency_pct\": 69, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"어떤 레이저를 사용했나요?\"]}",
+  "pred": {
+   "date": "2025-12-08",
+   "experimenter": "박지훈",
+   "experiment": "투과형 HOE 기록",
+   "laser": "HOE",
+   "wavelength_nm": null,
+   "material": "필름",
+   "power_mw": 5,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": 68,
+   "post_process": "베이킹 10분",
+   "efficiency_pct": 69,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "어떤 레이저를 사용했나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1019",
+  "raw": "{\"date\": \"2025-08-07\", \"experimenter\": \"정하늘\", \"experiment\": \"UV 레이저 기반 반도체 패널의 효율 측정\", \"laser\": \"532 nm DPSS UV\", \"wavelength_nm\": 532, \"material\": \"반도체 패널\", \"beam_ratio\": \"2:1\", \"power_mw\": null, \"material_lot\": null, \"exposure_time_s\": 60, \"temperature_c\": null, \"humidity_pct\": 40, \"post_process\": \"R:O 2분\", \"efficiency_pct\": 70, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록파일 날짜는 언제였나요?\"]}",
+  "pred": {
+   "date": "2025-08-07",
+   "experimenter": "정하늘",
+   "experiment": "UV 레이저 기반 반도체 패널의 효율 측정",
+   "laser": "532 nm DPSS UV",
+   "wavelength_nm": 532,
+   "material": "반도체 패널",
+   "beam_ratio": "2:1",
+   "power_mw": null,
+   "material_lot": null,
+   "exposure_time_s": 60,
+   "temperature_c": null,
+   "humidity_pct": 40,
+   "post_process": "R:O 2분",
+   "efficiency_pct": 70,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록파일 날짜는 언제였나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1020",
+  "raw": "{\"date\": \"2023-12-11\", \"experimenter\": \"최유진\", \"experiment\": \"반사형 HOE 기록\", \"laser\": \"532 nm\", \"wavelength_nm\": 532, \"material\": null, \"material_lot\": null, \"exposure_time_s\": null, \"power_mw\": null, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": 35, \"post_process\": null, \"efficiency_pct\": null, \"outcome\": \"미정\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록 매질은 무엇이었나요?\", \"기록 시간은 몇 초였나요?\"]}",
+  "pred": {
+   "date": "2023-12-11",
+   "experimenter": "최유진",
+   "experiment": "반사형 HOE 기록",
+   "laser": "532 nm",
+   "wavelength_nm": 532,
+   "material": null,
+   "material_lot": null,
+   "exposure_time_s": null,
+   "power_mw": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": 35,
+   "post_process": null,
+   "efficiency_pct": null,
+   "outcome": "미정",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록 매질은 무엇이었나요?",
+    "기록 시간은 몇 초였나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1021",
+  "raw": "{\"date\": \"2024-12-07\", \"experimenter\": \"한지우\", \"experiment\": \"노출 실험\", \"laser\": \"473 nm DPSS\", \"wavelength_nm\": 473, \"material\": \"필름\", \"material_lot\": \"개봉 5개월 된 것\", \"exposure_time_s\": null, \"power_mw\": 4, \"beam_ratio\": \"1:2\", \"angle_deg\": \"22\", \"temperature_c\": 22, \"post_process\": \"노출 후 60초\", \"efficiency_pct\": 48, \"outcome\": \"부분 성공\", \"cause\": \"과노출\", \"next_action\": \"노출 시간 줄이기\", \"missing_questions\": [\"어떤 실험이었나요?\"]}",
+  "pred": {
+   "date": "2024-12-07",
+   "experimenter": "한지우",
+   "experiment": "노출 실험",
+   "laser": "473 nm DPSS",
+   "wavelength_nm": 473,
+   "material": "필름",
+   "material_lot": "개봉 5개월 된 것",
+   "exposure_time_s": null,
+   "power_mw": 4,
+   "beam_ratio": "1:2",
+   "angle_deg": "22",
+   "temperature_c": 22,
+   "post_process": "노출 후 60초",
+   "efficiency_pct": 48,
+   "outcome": "부분 성공",
+   "cause": "과노출",
+   "next_action": "노출 시간 줄이기",
+   "missing_questions": [
+    "어떤 실험이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1022",
+  "raw": "{\"date\": \"2025-04-01\", \"experimenter\": \"강도윤\", \"experiment\": \"UV 기록 실험\", \"laser\": \"63 nm\", \"wavelength_nm\": 630, \"material\": \"투과형 플라스틱\", \"beam_ratio\": \"2:1\", \"angle_deg\": null, \"power_mw\": null, \"material_lot\": null, \"exposure_time_s\": 120, \"temperature_c\": 26, \"humidity_pct\": null, \"post_process\": \"UV 경화 2분\", \"efficiency_pct\": 63, \"outcome\": \"부분 성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"어떤 레이저를 사용했나요?\"]}",
+  "pred": {
+   "date": "2025-04-01",
+   "experimenter": "강도윤",
+   "experiment": "UV 기록 실험",
+   "laser": "63 nm",
+   "wavelength_nm": 630,
+   "material": "투과형 플라스틱",
+   "beam_ratio": "2:1",
+   "angle_deg": null,
+   "power_mw": null,
+   "material_lot": null,
+   "exposure_time_s": 120,
+   "temperature_c": 26,
+   "humidity_pct": null,
+   "post_process": "UV 경화 2분",
+   "efficiency_pct": 63,
+   "outcome": "부분 성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "어떤 레이저를 사용했나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1023",
+  "raw": "{\"date\": \"2024-12-22\", \"experimenter\": \"한지우\", \"experiment\": \"520 nm 다이오드 투과형 기록 실험\", \"laser\": \"520 nm 다이오드\", \"wavelength_nm\": 520, \"material\": null, \"material_lot\": null, \"exposure_time_s\": null, \"power_mw\": 5, \"angle_deg\": null, \"temperature_c\": 18, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": 3, \"outcome\": \"실패\", \"cause\": \"진동 의심\", \"next_action\": \"테이블 안정화 후 재시도\", \"missing_questions\": [\"기록 실험이 어떤 목적을 위해 진행되었나요?\", \"기록 실험이 어떤 조건에서 이루어졌나요?\"]}",
+  "pred": {
+   "date": "2024-12-22",
+   "experimenter": "한지우",
+   "experiment": "520 nm 다이오드 투과형 기록 실험",
+   "laser": "520 nm 다이오드",
+   "wavelength_nm": 520,
+   "material": null,
+   "material_lot": null,
+   "exposure_time_s": null,
+   "power_mw": 5,
+   "angle_deg": null,
+   "temperature_c": 18,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": 3,
+   "outcome": "실패",
+   "cause": "진동 의심",
+   "next_action": "테이블 안정화 후 재시도",
+   "missing_questions": [
+    "기록 실험이 어떤 목적을 위해 진행되었나요?",
+    "기록 실험이 어떤 조건에서 이루어졌나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1024",
+  "raw": "{\"date\": \"2024-02-14\", \"experimenter\": \"윤서아\", \"experiment\": \"투과형 기록\", \"laser\": null, \"wavelength_nm\": null, \"material\": null, \"material_lot\": null, \"exposure_time_s\": 5, \"power_mw\": null, \"angle_deg\": null, \"temperature_c\": 20, \"humidity_pct\": 50, \"efficiency_pct\": 70, \"outcome\": \"성공\", \"cause\": \"적절한 조건 유지\", \"next_action\": null, \"missing_questions\": [\"어떤 레이저를 사용했나요?\", \"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2024-02-14",
+   "experimenter": "윤서아",
+   "experiment": "투과형 기록",
+   "laser": null,
+   "wavelength_nm": null,
+   "material": null,
+   "material_lot": null,
+   "exposure_time_s": 5,
+   "power_mw": null,
+   "angle_deg": null,
+   "temperature_c": 20,
+   "humidity_pct": 50,
+   "efficiency_pct": 70,
+   "outcome": "성공",
+   "cause": "적절한 조건 유지",
+   "next_action": null,
+   "missing_questions": [
+    "어떤 레이저를 사용했나요?",
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1025",
+  "raw": "{\"date\": \"2025-11-01\", \"experimenter\": \"오세린\", \"experiment\": \"효율 측정\", \"laser\": \"473 nm DUV\", \"material\": \"40 nm SiO2/300 nm Si\", \"wavelength_nm\": 473, \"material_lot\": null, \"beam_ratio\": \"2:1\", \"power_mw\": 10, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": 63, \"outcome\": \"부분 성공\", \"cause\": \"노출 부분 부족\", \"next_action\": \"노출 시간 늘리기\", \"missing_questions\": [\"이 실험이 어떤 목적을 위해 진행되었나요?\", \"기록 파일 날짜는 언제였나요?\"]}",
+  "pred": {
+   "date": "2025-11-01",
+   "experimenter": "오세린",
+   "experiment": "효율 측정",
+   "laser": "473 nm DUV",
+   "material": "40 nm SiO2/300 nm Si",
+   "wavelength_nm": 473,
+   "material_lot": null,
+   "beam_ratio": "2:1",
+   "power_mw": 10,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": 63,
+   "outcome": "부분 성공",
+   "cause": "노출 부분 부족",
+   "next_action": "노출 시간 늘리기",
+   "missing_questions": [
+    "이 실험이 어떤 목적을 위해 진행되었나요?",
+    "기록 파일 날짜는 언제였나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1026",
+  "raw": "{\"date\": \"2023-05-24\", \"experimenter\": \"이서연\", \"laser\": \"457 nm\", \"wavelength_nm\": 457, \"material_lot\": \"기록파편\", \"material_lot_id\": null, \"material_lot_source\": null, \"material_lot_lot_number\": null, \"material_lot_date\": null, \"material_lot_lot_type\": null, \"material_lot_lot_material\": null, \"material_lot_lot_process\": null, \"material_lot_lot_quality\": null, \"material_lot_lot_yield\": null, \"material_lot_lot_cost\": null, \"material_lot_lot_supplier\": null, \"material_lot_lot_customer\": null, \"material_lot_lot_application\": null, \"material_lot_lot_part_number\": null, \"material_lot_lot_part_description\": null, \"material_lot_lot_part_quantity\": null, \"material_lot_lot_part_size\": null, \"material_lot_lot_part_shape\": null, \"material_lot_lot_part_color\": null, \"material_lot_lot_part_thickness_mm\": null, \"material_lot_lot_part_surface\": null, \"material_lot_lot_part_purity\": null, \"material_lot_lot_part_lot_status\": null, \"material_lot_lot_part_lot_lot_status\": null, \"material_lot_lot_part_lot_lot_lot_status\": null, \"material_lot_lot_part_lot_lot_lot_lot_status\": null, \"material_lot_lot_part_lot_lot_lot_lot_lot_status\": null, \"material_lot_lot_part_lot_lot_lot_lot_lot_lot_status\": null, \"material_lot_lot_part_lot_lot_lot_lot_lot_lot_lot_status\": null, \"material_lot_lot_part_lot_lot_lot_lot_lot_lot_lot_lot_status\": null, \"material_lot_lot_part_lot_lot_lot_lot_lot_lot_lot_lot_lot_status\": null, \"material_lot_lot_part_lot_lot_lot_lot_lot_lot_lot_lot_lot_lot_status\": null, \"material_lot_lot_part_lot_lot_lot_lot_lot_lot_lot_lot_lot_lot_lot_status\": null, \"material_lot_lot_part_lot_lot_lot_lot_lot_lot_lot_lot_lot_lot_lot_lot_status\": null, \"material_lot_lot_part_lot_lot_lot_lot_lot_lot_lot_lot_lot_lot_lot_lot_lot_status\": null, \"material_lot_lot_part_lot_lot_lot_lot_lot_lot_lot_lot_lot_lot_lot_lot_lot_lot_status\": null, \"material_lot_lot_part_lot_lot_lot_lot_lot_lot_lot_lot_lot_lot_lot_lot_lot_lot_lot_status\": null, \"material_lot_lot_part_lot_lot_lot_lot_lot_lot_lot_lot_lot_lot_lot_lot",
+  "pred": null
+ },
+ {
+  "id": "S1027",
+  "raw": "{\"date\": \"2024-09-02\", \"experimenter\": \"박지훈\", \"experiment\": \"반사형 기록 실험\", \"laser\": null, \"wavelength_nm\": null, \"material\": \"PP 필름\", \"exposure_time_s\": 25, \"power_mw\": null, \"temperature_c\": 26, \"humidity_pct\": null, \"post_process\": \"베이킹 10분\", \"efficiency_pct\": 5, \"outcome\": \"실패\", \"cause\": \"진동\", \"next_action\": \"테이블 안정화 후 재시도\", \"missing_questions\": [\"어떤 레이저를 사용했나요?\", \"노광 시간은 몇 초였나요?\"]}",
+  "pred": {
+   "date": "2024-09-02",
+   "experimenter": "박지훈",
+   "experiment": "반사형 기록 실험",
+   "laser": null,
+   "wavelength_nm": null,
+   "material": "PP 필름",
+   "exposure_time_s": 25,
+   "power_mw": null,
+   "temperature_c": 26,
+   "humidity_pct": null,
+   "post_process": "베이킹 10분",
+   "efficiency_pct": 5,
+   "outcome": "실패",
+   "cause": "진동",
+   "next_action": "테이블 안정화 후 재시도",
+   "missing_questions": [
+    "어떤 레이저를 사용했나요?",
+    "노광 시간은 몇 초였나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1028",
+  "raw": "{\"date\": \"2023-07-26\", \"experimenter\": \"정하늘\", \"laser\": \"UV 경화용 반사형 HOE\", \"wavelength_nm\": null, \"material_lot\": null, \"material\": null, \"exposure_time_s\": 12, \"power_mw\": 5, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": 62, \"post_process\": \"UV 경화 2분\", \"efficiency_pct\": 18, \"outcome\": \"부분 성공\", \"cause\": \"노출 부분 부족\", \"next_action\": \"노출 시간 늘리기\", \"missing_questions\": [\"어떤 레이저를 사용했나요?\", \"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2023-07-26",
+   "experimenter": "정하늘",
+   "laser": "UV 경화용 반사형 HOE",
+   "wavelength_nm": null,
+   "material_lot": null,
+   "material": null,
+   "exposure_time_s": 12,
+   "power_mw": 5,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": 62,
+   "post_process": "UV 경화 2분",
+   "efficiency_pct": 18,
+   "outcome": "부분 성공",
+   "cause": "노출 부분 부족",
+   "next_action": "노출 시간 늘리기",
+   "missing_questions": [
+    "어떤 레이저를 사용했나요?",
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1029",
+  "raw": "{\"date\": \"2023-07-25\", \"experimenter\": \"한지우\", \"experiment\": \"라미네이트 기록\", \"laser\": \"408 nm\", \"wavelength_nm\": 408, \"material\": \"라미네이트\", \"material_lot\": null, \"exposure_time_s\": 40, \"power_mw\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": 62, \"post_process\": \"재시도\", \"efficiency_pct\": 12, \"outcome\": \"실패\", \"cause\": \"빔 정렬 틀어짐\", \"next_action\": \"정렬 다시 하고 재시도\", \"missing_questions\": [\"기록 실험이 언제 이루어졌나요?\"]}",
+  "pred": {
+   "date": "2023-07-25",
+   "experimenter": "한지우",
+   "experiment": "라미네이트 기록",
+   "laser": "408 nm",
+   "wavelength_nm": 408,
+   "material": "라미네이트",
+   "material_lot": null,
+   "exposure_time_s": 40,
+   "power_mw": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": 62,
+   "post_process": "재시도",
+   "efficiency_pct": 12,
+   "outcome": "실패",
+   "cause": "빔 정렬 틀어짐",
+   "next_action": "정렬 다시 하고 재시도",
+   "missing_questions": [
+    "기록 실험이 언제 이루어졌나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1030",
+  "raw": "{\"date\": \"2023-12-01\", \"experimenter\": \"최유진\", \"experiment\": \"UV 경화\", \"laser\": \"473 nm\", \"wavelength_nm\": 473, \"material\": \"HOE\", \"material_lot\": null, \"exposure_time_s\": 12, \"power_mw\": 8, \"beam_ratio\": null, \"temperature_c\": 20, \"humidity_pct\": 50, \"post_process\": \"UV 경화 5 분\", \"efficiency_pct\": 18, \"outcome\": \"부분 성공\", \"cause\": \"노출 부족\", \"next_action\": \"노출 시간 늘려 실험하기\", \"missing_questions\": [\"어떤 실험이었나요?\"]}",
+  "pred": {
+   "date": "2023-12-01",
+   "experimenter": "최유진",
+   "experiment": "UV 경화",
+   "laser": "473 nm",
+   "wavelength_nm": 473,
+   "material": "HOE",
+   "material_lot": null,
+   "exposure_time_s": 12,
+   "power_mw": 8,
+   "beam_ratio": null,
+   "temperature_c": 20,
+   "humidity_pct": 50,
+   "post_process": "UV 경화 5 분",
+   "efficiency_pct": 18,
+   "outcome": "부분 성공",
+   "cause": "노출 부족",
+   "next_action": "노출 시간 늘려 실험하기",
+   "missing_questions": [
+    "어떤 실험이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1031",
+  "raw": "{\"date\": \"2025-05-04\", \"experimenter\": \"이서연\", \"laser\": \"DE-488 nm\", \"wavelength_nm\": 488, \"material\": null, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": 35, \"post_process\": \"노광 15초\", \"efficiency_pct\": 44, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2025-05-04",
+   "experimenter": "이서연",
+   "laser": "DE-488 nm",
+   "wavelength_nm": 488,
+   "material": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": 35,
+   "post_process": "노광 15초",
+   "efficiency_pct": 44,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1032",
+  "raw": "{\"date\": \"2024-04-25\", \"experimenter\": \"김민준\", \"experiment\": \"반사형 HOE 기록\", \"laser\": null, \"wavelength_nm\": null, \"material\": null, \"beam_ratio\": null, \"angle_deg\": null, \"power_mw\": null, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": 70, \"cause\": \"조건 적절\", \"next_action\": \"이 조건 유지\", \"missing_questions\": [\"어떤 레이저를 사용했나요?\", \"기록 파장은 몇 nm였나요?\"]}",
+  "pred": {
+   "date": "2024-04-25",
+   "experimenter": "김민준",
+   "experiment": "반사형 HOE 기록",
+   "laser": null,
+   "wavelength_nm": null,
+   "material": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "power_mw": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": 70,
+   "cause": "조건 적절",
+   "next_action": "이 조건 유지",
+   "missing_questions": [
+    "어떤 레이저를 사용했나요?",
+    "기록 파장은 몇 nm였나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1033",
+  "raw": "{\"date\": \"2025-06-05\", \"experimenter\": \"임재현\", \"experiment\": \"반사형 기록\", \"laser\": \"기준파 10mW\", \"wavelength_nm\": null, \"material\": null, \"power_mw\": 10, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": 18, \"humidity_pct\": null, \"post_process\": \"노광 60초\", \"efficiency_pct\": 75, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록 매질은 무엇이었나요?\", \"라이다가 어떤 색상이었나요?\"]}",
+  "pred": {
+   "date": "2025-06-05",
+   "experimenter": "임재현",
+   "experiment": "반사형 기록",
+   "laser": "기준파 10mW",
+   "wavelength_nm": null,
+   "material": null,
+   "power_mw": 10,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": 18,
+   "humidity_pct": null,
+   "post_process": "노광 60초",
+   "efficiency_pct": 75,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록 매질은 무엇이었나요?",
+    "라이다가 어떤 색상이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1034",
+  "raw": "{\"date\": \"2025-02-01\", \"experimenter\": \"박지훈\", \"experiment\": \"UV 기록 실험\", \"laser\": \"UV\", \"wavelength_nm\": null, \"material\": \"필름\", \"material_lot\": null, \"exposure_time_s\": 12, \"power_mw\": 5, \"angle_deg\": null, \"temperature_c\": 20, \"humidity_pct\": null, \"post_process\": \"UV 경화 2분\", \"efficiency_pct\": null, \"outcome\": \"성공\", \"cause\": null, \"next_action\": \"내일 측정\", \"missing_questions\": [\"어떤 레이저를 사용했나요?\", \"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2025-02-01",
+   "experimenter": "박지훈",
+   "experiment": "UV 기록 실험",
+   "laser": "UV",
+   "wavelength_nm": null,
+   "material": "필름",
+   "material_lot": null,
+   "exposure_time_s": 12,
+   "power_mw": 5,
+   "angle_deg": null,
+   "temperature_c": 20,
+   "humidity_pct": null,
+   "post_process": "UV 경화 2분",
+   "efficiency_pct": null,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": "내일 측정",
+   "missing_questions": [
+    "어떤 레이저를 사용했나요?",
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1035",
+  "raw": "{\"date\": \"2025-04-16\", \"experimenter\": \"한지우\", \"experiment\": \"노광 실험\", \"laser\": null, \"wavelength_nm\": null, \"material\": \"새 필름\", \"exposure_time_s\": 25, \"power_mw\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": \"경화 미 시도\", \"efficiency_pct\": 58, \"outcome\": \"부분 성공\", \"cause\": \"노출 시간과 파장이 적절하지 않았을 것\", \"next_action\": \"파장 조정 후 재 시도\", \"missing_questions\": [\"어떤 레이저를 사용했나요?\"]}",
+  "pred": {
+   "date": "2025-04-16",
+   "experimenter": "한지우",
+   "experiment": "노광 실험",
+   "laser": null,
+   "wavelength_nm": null,
+   "material": "새 필름",
+   "exposure_time_s": 25,
+   "power_mw": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": "경화 미 시도",
+   "efficiency_pct": 58,
+   "outcome": "부분 성공",
+   "cause": "노출 시간과 파장이 적절하지 않았을 것",
+   "next_action": "파장 조정 후 재 시도",
+   "missing_questions": [
+    "어떤 레이저를 사용했나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1036",
+  "raw": "{\"date\": \"2024-11-21\", \"experimenter\": \"임재현\", \"laser\": \"633 nm HeNe\", \"wavelength_nm\": 633, \"material\": null, \"exposure_time_s\": null, \"power_mw\": 4, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": 20, \"humidity_pct\": 55, \"post_process\": \"UV 경화 5분\", \"efficiency_pct\": 63, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록 매질은 무엇이었나요?\", \"광출발 시간 초는 몇 초였나요?\"]}",
+  "pred": {
+   "date": "2024-11-21",
+   "experimenter": "임재현",
+   "laser": "633 nm HeNe",
+   "wavelength_nm": 633,
+   "material": null,
+   "exposure_time_s": null,
+   "power_mw": 4,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": 20,
+   "humidity_pct": 55,
+   "post_process": "UV 경화 5분",
+   "efficiency_pct": 63,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록 매질은 무엇이었나요?",
+    "광출발 시간 초는 몇 초였나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1037",
+  "raw": "{\"date\": \"2025-04-10\", \"experimenter\": \"정하늘\", \"laser\": \"488 nm (520 nm 다이오드)\", \"wavelength_nm\": 520, \"material\": null, \"exposure_s\": 15, \"power_mw\": null, \"beam_ratio\": null, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": 48, \"outcome\": \"부분 성공\", \"cause\": \"부분 성공\", \"next_action\": null, \"missing_questions\": [\"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2025-04-10",
+   "experimenter": "정하늘",
+   "laser": "488 nm (520 nm 다이오드)",
+   "wavelength_nm": 520,
+   "material": null,
+   "exposure_s": 15,
+   "power_mw": null,
+   "beam_ratio": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": 48,
+   "outcome": "부분 성공",
+   "cause": "부분 성공",
+   "next_action": null,
+   "missing_questions": [
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1038",
+  "raw": "{\"date\": \"2024-02-11\", \"experimenter\": \"강도윤\", \"experiment\": \"HOE 기록\", \"laser\": \"520 nm 다이오드\", \"wavelength_nm\": 520, \"material\": \"은염건판\", \"material_lot\": null, \"beam_ratio\": \"2:1\", \"angle_deg\": null, \"power_mw\": 3, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": \"베이킹 10분\", \"exposure_s\": 50, \"efficiency_pct\": null, \"outcome\": \"부분 성공\", \"cause\": \"물체 무늬가 뭉개짐\", \"next_action\": null, \"missing_questions\": [\"기록 실험이 어떤 목적을 위해 진행되었나요?\", \"기록 실험이 어떤 조건에서 이루어졌나요?\"]}",
+  "pred": {
+   "date": "2024-02-11",
+   "experimenter": "강도윤",
+   "experiment": "HOE 기록",
+   "laser": "520 nm 다이오드",
+   "wavelength_nm": 520,
+   "material": "은염건판",
+   "material_lot": null,
+   "beam_ratio": "2:1",
+   "angle_deg": null,
+   "power_mw": 3,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": "베이킹 10분",
+   "exposure_s": 50,
+   "efficiency_pct": null,
+   "outcome": "부분 성공",
+   "cause": "물체 무늬가 뭉개짐",
+   "next_action": null,
+   "missing_questions": [
+    "기록 실험이 어떤 목적을 위해 진행되었나요?",
+    "기록 실험이 어떤 조건에서 이루어졌나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1039",
+  "raw": "{\"date\": \"2023-12-12\", \"experimenter\": \"정하늘\", \"laser\": \"457 nm\", \"wavelength_nm\": 457, \"material_lot\": null, \"material_lot_number\": null, \"material\": null, \"exposure_time_s\": 15, \"power_mw\": 3, \"angle_deg\": null, \"temperature_c\": 50, \"humidity_pct\": 0, \"post_process\": null, \"efficiency_pct\": 72, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2023-12-12",
+   "experimenter": "정하늘",
+   "laser": "457 nm",
+   "wavelength_nm": 457,
+   "material_lot": null,
+   "material_lot_number": null,
+   "material": null,
+   "exposure_time_s": 15,
+   "power_mw": 3,
+   "angle_deg": null,
+   "temperature_c": 50,
+   "humidity_pct": 0,
+   "post_process": null,
+   "efficiency_pct": 72,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1040",
+  "raw": "{\"date\": \"2025-08-10\", \"experimenter\": \"정하늘\", \"experiment\": \"반사형 기록\", \"laser\": null, \"wavelength_nm\": null, \"material_lot\": null, \"material\": null, \"efficiency_pct\": 70, \"power_mw\": null, \"beam_ratio\": \"2:1\", \"temperature_c\": 20, \"time_s\": 10, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"어제 실험이 무엇이었나요?\", \"어제 실험이 어떤 조건이었나요?\"]}",
+  "pred": {
+   "date": "2025-08-10",
+   "experimenter": "정하늘",
+   "experiment": "반사형 기록",
+   "laser": null,
+   "wavelength_nm": null,
+   "material_lot": null,
+   "material": null,
+   "efficiency_pct": 70,
+   "power_mw": null,
+   "beam_ratio": "2:1",
+   "temperature_c": 20,
+   "time_s": 10,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "어제 실험이 무엇이었나요?",
+    "어제 실험이 어떤 조건이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1041",
+  "raw": "{\"date\": \"2025-05-04\", \"experimenter\": \"최유진\", \"laser\": null, \"wavelength_nm\": null, \"material\": null, \"beam_ratio\": null, \"angle_deg\": null, \"power_mw\": 3, \"efficiency_pct\": 18, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"어떤 레이저를 사용했나요?\", \"몇 nm의 파장의 레이저를 사용했나요?\"]}",
+  "pred": {
+   "date": "2025-05-04",
+   "experimenter": "최유진",
+   "laser": null,
+   "wavelength_nm": null,
+   "material": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "power_mw": 3,
+   "efficiency_pct": 18,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "어떤 레이저를 사용했나요?",
+    "몇 nm의 파장의 레이저를 사용했나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1042",
+  "raw": "{\"date\": \"2025-01-01\", \"experimenter\": \"이서연\", \"experiment\": \"홀로그램 기록\", \"laser\": \"473 nm\", \"wavelength_nm\": 473, \"material\": null, \"material_lot\": null, \"exposure_time_s\": 8, \"power_mw\": null, \"beam_ratio\": null, \"temperature_c\": null, \"humidity_pct\": 40, \"post_process\": null, \"efficiency_pct\": 72, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2025-01-01",
+   "experimenter": "이서연",
+   "experiment": "홀로그램 기록",
+   "laser": "473 nm",
+   "wavelength_nm": 473,
+   "material": null,
+   "material_lot": null,
+   "exposure_time_s": 8,
+   "power_mw": null,
+   "beam_ratio": null,
+   "temperature_c": null,
+   "humidity_pct": 40,
+   "post_process": null,
+   "efficiency_pct": 72,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1043",
+  "raw": "{\"date\": \"2024-07-13\", \"experimenter\": \"최유진\", \"experiment\": \"UV 경화\", \"laser\": \"473 nm\", \"wavelength_nm\": 473, \"material\": \"R:O\", \"material_lot\": null, \"exposure_time_s\": 200, \"power_mw\": 3.5, \"beam_ratio\": \"1:2\", \"post_process\": \"UV 경화\", \"efficiency_pct\": 12, \"outcome\": \"부분 성공\", \"cause\": \"부분 경화 불량\", \"next_action\": null, \"missing_questions\": [\"어떤 실험이었나요?\", \"어떤 재료를 사용했나요?\"]}",
+  "pred": {
+   "date": "2024-07-13",
+   "experimenter": "최유진",
+   "experiment": "UV 경화",
+   "laser": "473 nm",
+   "wavelength_nm": 473,
+   "material": "R:O",
+   "material_lot": null,
+   "exposure_time_s": 200,
+   "power_mw": 3.5,
+   "beam_ratio": "1:2",
+   "post_process": "UV 경화",
+   "efficiency_pct": 12,
+   "outcome": "부분 성공",
+   "cause": "부분 경화 불량",
+   "next_action": null,
+   "missing_questions": [
+    "어떤 실험이었나요?",
+    "어떤 재료를 사용했나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1044",
+  "raw": "{\"date\": \"2025-06-11\", \"experimenter\": \"김민준\", \"experiment\": \"HOE 기록\", \"laser\": null, \"wavelength_nm\": null, \"material\": null, \"material_lot\": null, \"exposure_time_s\": 120, \"power_mw\": 100, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": 55, \"post_process\": null, \"efficiency_pct\": 63, \"outcome\": \"부분 성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"어떤 레이저를 사용했나요?\", \"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2025-06-11",
+   "experimenter": "김민준",
+   "experiment": "HOE 기록",
+   "laser": null,
+   "wavelength_nm": null,
+   "material": null,
+   "material_lot": null,
+   "exposure_time_s": 120,
+   "power_mw": 100,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": 55,
+   "post_process": null,
+   "efficiency_pct": 63,
+   "outcome": "부분 성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "어떤 레이저를 사용했나요?",
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1045",
+  "raw": "{\"date\": \"2023-11-22\", \"experimenter\": \"정하늘\", \"experiment\": \"HOE 기록\", \"laser\": null, \"wavelength_nm\": null, \"material\": null, \"material_lot\": null, \"exposure_time_s\": 15, \"power_mw\": null, \"beam_ratio\": \"1:2\", \"temperature_c\": null, \"humidity_pct\": 55, \"post_process\": null, \"efficiency_pct\": 44, \"outcome\": \"부분 성공\", \"cause\": \"부분 성공\", \"next_action\": null, \"missing_questions\": [\"이 실험이 어떤 목적을 위해 진행되었나요?\", \"이 실험이 어떤 기록 매질을 사용했나요?\"]}",
+  "pred": {
+   "date": "2023-11-22",
+   "experimenter": "정하늘",
+   "experiment": "HOE 기록",
+   "laser": null,
+   "wavelength_nm": null,
+   "material": null,
+   "material_lot": null,
+   "exposure_time_s": 15,
+   "power_mw": null,
+   "beam_ratio": "1:2",
+   "temperature_c": null,
+   "humidity_pct": 55,
+   "post_process": null,
+   "efficiency_pct": 44,
+   "outcome": "부분 성공",
+   "cause": "부분 성공",
+   "next_action": null,
+   "missing_questions": [
+    "이 실험이 어떤 목적을 위해 진행되었나요?",
+    "이 실험이 어떤 기록 매질을 사용했나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1046",
+  "raw": "{\"date\": \"2024-01-01\", \"experimenter\": \"박지훈\", \"experiment\": \"1/5 1:1 18도 투과형 기록\", \"laser\": \"633 nm\", \"wavelength_nm\": 633, \"material\": null, \"material_lot\": null, \"exposure_time_s\": 15, \"angle_deg\": 18, \"temperature_c\": 18, \"post_process\": null, \"efficiency_pct\": 31, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2024-01-01",
+   "experimenter": "박지훈",
+   "experiment": "1/5 1:1 18도 투과형 기록",
+   "laser": "633 nm",
+   "wavelength_nm": 633,
+   "material": null,
+   "material_lot": null,
+   "exposure_time_s": 15,
+   "angle_deg": 18,
+   "temperature_c": 18,
+   "post_process": null,
+   "efficiency_pct": 31,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1047",
+  "raw": "{\"date\": \"2024-07-01\", \"experimenter\": \"정하늘\", \"experiment\": \"플라즈마 패턴화\", \"laser\": \"520 nm 다이오드\", \"wavelength_nm\": 520, \"material\": \"폴리머\", \"exposure_time_s\": 60, \"power_mw\": null, \"beam_ratio\": \"30/10\", \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": \"베이킹 10분\", \"efficiency_pct\": 66, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"어떤 레이저를 사용했나요?\"]}",
+  "pred": {
+   "date": "2024-07-01",
+   "experimenter": "정하늘",
+   "experiment": "플라즈마 패턴화",
+   "laser": "520 nm 다이오드",
+   "wavelength_nm": 520,
+   "material": "폴리머",
+   "exposure_time_s": 60,
+   "power_mw": null,
+   "beam_ratio": "30/10",
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": "베이킹 10분",
+   "efficiency_pct": 66,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "어떤 레이저를 사용했나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1048",
+  "raw": "{\"date\": \"2025-09-26\", \"experimenter\": \"김민준\", \"laser\": \"532 nm DPSS\", \"wavelength_nm\": 532, \"material\": \"포토폴리머 필름\", \"exposure_time_s\": 15, \"power_mw\": 2, \"beam_ratio\": \"45/0\", \"angle_deg\": \"0\", \"temperature_c\": null, \"humidity_pct\": 68, \"post_process\": \"UV 경화 2분\", \"efficiency_pct\": 52, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록 실험이 언제 이루어졌나요?\"]}",
+  "pred": {
+   "date": "2025-09-26",
+   "experimenter": "김민준",
+   "laser": "532 nm DPSS",
+   "wavelength_nm": 532,
+   "material": "포토폴리머 필름",
+   "exposure_time_s": 15,
+   "power_mw": 2,
+   "beam_ratio": "45/0",
+   "angle_deg": "0",
+   "temperature_c": null,
+   "humidity_pct": 68,
+   "post_process": "UV 경화 2분",
+   "efficiency_pct": 52,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록 실험이 언제 이루어졌나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1049",
+  "raw": "{\"date\": \"2024-07-16\", \"experimenter\": \"박지훈\", \"experiment\": \"투과형 HOE 기록\", \"laser\": \"HeNe 633 nm\", \"wavelength_nm\": 633, \"material\": null, \"beam_ratio\": null, \"angle_deg\": null, \"power_mw\": null, \"material_lot\": null, \"exposure_time_s\": 20, \"temperature_c\": null, \"humidity_pct\": 50, \"post_process\": null, \"efficiency_pct\": 63, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록 매질은 무엇이었나요?\", \"기록 레이어의 높이는 몇 μm였나요?\"]}",
+  "pred": {
+   "date": "2024-07-16",
+   "experimenter": "박지훈",
+   "experiment": "투과형 HOE 기록",
+   "laser": "HeNe 633 nm",
+   "wavelength_nm": 633,
+   "material": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "power_mw": null,
+   "material_lot": null,
+   "exposure_time_s": 20,
+   "temperature_c": null,
+   "humidity_pct": 50,
+   "post_process": null,
+   "efficiency_pct": 63,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록 매질은 무엇이었나요?",
+    "기록 레이어의 높이는 몇 μm였나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1050",
+  "raw": "{\"date\": \"2024-09-05\", \"experimenter\": \"오세린\", \"experiment\": \"효율 측정\", \"laser\": null, \"wavelength_nm\": null, \"material\": \"은염건판\", \"beam_ratio\": null, \"angle_deg\": null, \"power_mw\": 3, \"material_lot\": null, \"efficiency_pct\": 25, \"outcome\": \"부분 성공\", \"cause\": \"효율이 낮았다.\", \"next_action\": \"다시 시도할 것\", \"missing_questions\": [\"어떤 레이저를 사용했나요?\", \"색상은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2024-09-05",
+   "experimenter": "오세린",
+   "experiment": "효율 측정",
+   "laser": null,
+   "wavelength_nm": null,
+   "material": "은염건판",
+   "beam_ratio": null,
+   "angle_deg": null,
+   "power_mw": 3,
+   "material_lot": null,
+   "efficiency_pct": 25,
+   "outcome": "부분 성공",
+   "cause": "효율이 낮았다.",
+   "next_action": "다시 시도할 것",
+   "missing_questions": [
+    "어떤 레이저를 사용했나요?",
+    "색상은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1051",
+  "raw": "{\"date\": \"2024-09-14\", \"experimenter\": \"최유진\", \"experiment\": \"홀로그램 기록\", \"laser\": \"532 nm\", \"wavelength_nm\": 532, \"material\": \"필름\", \"material_lot\": null, \"exposure_time_s\": null, \"power_mw\": null, \"beam_ratio\": \"1:2\", \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": 35, \"post_process\": \"UV 경화 2분\", \"efficiency_pct\": 63, \"outcome\": \"부분 성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록 실험이 어떤 조건에서 이루어졌나요?\"]}",
+  "pred": {
+   "date": "2024-09-14",
+   "experimenter": "최유진",
+   "experiment": "홀로그램 기록",
+   "laser": "532 nm",
+   "wavelength_nm": 532,
+   "material": "필름",
+   "material_lot": null,
+   "exposure_time_s": null,
+   "power_mw": null,
+   "beam_ratio": "1:2",
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": 35,
+   "post_process": "UV 경화 2분",
+   "efficiency_pct": 63,
+   "outcome": "부분 성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록 실험이 어떤 조건에서 이루어졌나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1052",
+  "raw": "{\"date\": \"2023-09-09\", \"experimenter\": \"이서연\", \"experiment\": \"반사형 기록\", \"laser\": \"미분명\", \"wavelength_nm\": null, \"material\": \"새 필름\", \"efficiency_pct\": 5, \"outcome\": \"부분 성공\", \"cause\": \"진동\", \"next_action\": \"테이블 안정화 후 재시도\", \"missing_questions\": [\"어떤 레이저를 사용했나요?\"]}",
+  "pred": {
+   "date": "2023-09-09",
+   "experimenter": "이서연",
+   "experiment": "반사형 기록",
+   "laser": "미분명",
+   "wavelength_nm": null,
+   "material": "새 필름",
+   "efficiency_pct": 5,
+   "outcome": "부분 성공",
+   "cause": "진동",
+   "next_action": "테이블 안정화 후 재시도",
+   "missing_questions": [
+    "어떤 레이저를 사용했나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1053",
+  "raw": "{\"date\": \"2024-10-21\", \"experimenter\": \"박지훈\", \"laser\": \"532 nm\", \"wavelength_nm\": 532, \"material\": \"DCG 건판\", \"material_lot\": null, \"exposure_time_s\": 5, \"power_mw\": 12, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": 26, \"humidity_pct\": 45, \"post_process\": \"정렬\", \"efficiency_pct\": null, \"outcome\": \"실패\", \"cause\": \"빔 정렬 틀어짐\", \"next_action\": \"재시도\" , \"missing_questions\": [\"이 실험이 어떤 목적을 위해 진행되었나요?\", \"이 실험이 어떤 조건에서 이루어졌나요?\"]}",
+  "pred": {
+   "date": "2024-10-21",
+   "experimenter": "박지훈",
+   "laser": "532 nm",
+   "wavelength_nm": 532,
+   "material": "DCG 건판",
+   "material_lot": null,
+   "exposure_time_s": 5,
+   "power_mw": 12,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": 26,
+   "humidity_pct": 45,
+   "post_process": "정렬",
+   "efficiency_pct": null,
+   "outcome": "실패",
+   "cause": "빔 정렬 틀어짐",
+   "next_action": "재시도",
+   "missing_questions": [
+    "이 실험이 어떤 목적을 위해 진행되었나요?",
+    "이 실험이 어떤 조건에서 이루어졌나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1054",
+  "raw": "{\"date\": \"2023-06-08\", \"experimenter\": \"최유진\", \"experiment\": \"45nm/0.5um SiO2/45nm GaAs\", \"laser\": \"633 nm diode laser\", \"wavelength_nm\": 633, \"material\": \"GaAs\", \"material_lot\": null, \"exposure_time_s\": null, \"power_mw\": 8, \"beam_ratio\": \"45/0.5\", \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": \"베이킹 10분\", \"efficiency_pct\": 58, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록파일 날짜는 언제였나요?\"]}",
+  "pred": {
+   "date": "2023-06-08",
+   "experimenter": "최유진",
+   "experiment": "45nm/0.5um SiO2/45nm GaAs",
+   "laser": "633 nm diode laser",
+   "wavelength_nm": 633,
+   "material": "GaAs",
+   "material_lot": null,
+   "exposure_time_s": null,
+   "power_mw": 8,
+   "beam_ratio": "45/0.5",
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": "베이킹 10분",
+   "efficiency_pct": 58,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록파일 날짜는 언제였나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1055",
+  "raw": "{\"date\": \"2024-08-28\", \"experimenter\": \"윤서아\", \"experiment\": \"투과형 기록\", \"laser\": \"블루 473 nm\", \"wavelength_nm\": 473, \"material\": null, \"material_lot\": null, \"exposure_time_s\": 8, \"power_mw\": null, \"beam_ratio\": \"R:O 2:1\", \"temperature_c\": 22, \"humidity_pct\": 50, \"post_process\": \"UV 경화 5 분\", \"efficiency_pct\": 69, \"outcome\": \"성공\", \"cause\": \"조건 적절\", \"next_action\": \"이 조건 유지\", \"missing_questions\": [\"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2024-08-28",
+   "experimenter": "윤서아",
+   "experiment": "투과형 기록",
+   "laser": "블루 473 nm",
+   "wavelength_nm": 473,
+   "material": null,
+   "material_lot": null,
+   "exposure_time_s": 8,
+   "power_mw": null,
+   "beam_ratio": "R:O 2:1",
+   "temperature_c": 22,
+   "humidity_pct": 50,
+   "post_process": "UV 경화 5 분",
+   "efficiency_pct": 69,
+   "outcome": "성공",
+   "cause": "조건 적절",
+   "next_action": "이 조건 유지",
+   "missing_questions": [
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1056",
+  "raw": "{\"date\": \"2024-07-07\", \"experimenter\": \"윤서아\", \"experiment\": \"520 nm LED 측정\", \"laser\": \"520 nm LED\", \"material\": \"새 필름\", \"wavelength_nm\": 520, \"material_lot\": null, \"beam_ratio\": null, \"angle_deg\": null, \"power_mw\": null, \"material_lot\": null, \"efficiency_pct\": 44, \"outcome\": \"부분 성공\", \"cause\": \"과 노출\", \"next_action\": \"노출 시간 줄이기\", \"missing_questions\": [\"어떤 실험이었나요?\", \"어떤 실험이 실패했나요?\"]}",
+  "pred": {
+   "date": "2024-07-07",
+   "experimenter": "윤서아",
+   "experiment": "520 nm LED 측정",
+   "laser": "520 nm LED",
+   "material": "새 필름",
+   "wavelength_nm": 520,
+   "material_lot": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "power_mw": null,
+   "efficiency_pct": 44,
+   "outcome": "부분 성공",
+   "cause": "과 노출",
+   "next_action": "노출 시간 줄이기",
+   "missing_questions": [
+    "어떤 실험이었나요?",
+    "어떤 실험이 실패했나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1057",
+  "raw": "{\"date\": \"2023-10-12\", \"experimenter\": \"정하늘\", \"laser\": \"1064 nm DPSS\", \"wavelength_nm\": 1064, \"material\": \"HOE\", \"beam_ratio\": \"1:2\", \"angle_deg\": \"기준파 40\", \"power_mw\": 12, \"material_lot\": null, \"efficiency_pct\": 58, \"outcome\": \"부분 성공\", \"cause\": \"효율 낮음\", \"next_action\": null, \"missing_questions\": [\"기록 실험이 어떤 목적을 위해 진행되었나요?\", \"기록 매질의 이름과 모델 번호는 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2023-10-12",
+   "experimenter": "정하늘",
+   "laser": "1064 nm DPSS",
+   "wavelength_nm": 1064,
+   "material": "HOE",
+   "beam_ratio": "1:2",
+   "angle_deg": "기준파 40",
+   "power_mw": 12,
+   "material_lot": null,
+   "efficiency_pct": 58,
+   "outcome": "부분 성공",
+   "cause": "효율 낮음",
+   "next_action": null,
+   "missing_questions": [
+    "기록 실험이 어떤 목적을 위해 진행되었나요?",
+    "기록 매질의 이름과 모델 번호는 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1058",
+  "raw": "{\"date\": \"2023-12-10\", \"experimenter\": \"강도윤\", \"laser\": null, \"wavelength_nm\": 520, \"power_mw\": 12, \"material\": null, \"exposure_s\": 12, \"temperature_c\": null, \"humidity_pct\": 62, \"post_process\": null, \"efficiency_pct\": 70, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록파일의 날짜는 언제였나요?\"]}",
+  "pred": {
+   "date": "2023-12-10",
+   "experimenter": "강도윤",
+   "laser": null,
+   "wavelength_nm": 520,
+   "power_mw": 12,
+   "material": null,
+   "exposure_s": 12,
+   "temperature_c": null,
+   "humidity_pct": 62,
+   "post_process": null,
+   "efficiency_pct": 70,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록파일의 날짜는 언제였나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1059",
+  "raw": "{\"date\": \"2025-08-24\", \"experimenter\": \"강도윤\", \"experiment\": \"UV 경화\", \"laser\": \"457 nm\", \"wavelength_nm\": 457, \"material\": \"은염건판\", \"material_lot\": null, \"exposure_time_s\": 2, \"power_mw\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": 72, \"post_process\": \"UV 경화\", \"efficiency_pct\": 31, \"outcome\": \"실패\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"이 실험이 어떤 목적으로 진행되었나요?\", \"이 실험이 어떤 조건에서 이루어졌나요?\"]}",
+  "pred": {
+   "date": "2025-08-24",
+   "experimenter": "강도윤",
+   "experiment": "UV 경화",
+   "laser": "457 nm",
+   "wavelength_nm": 457,
+   "material": "은염건판",
+   "material_lot": null,
+   "exposure_time_s": 2,
+   "power_mw": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": 72,
+   "post_process": "UV 경화",
+   "efficiency_pct": 31,
+   "outcome": "실패",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "이 실험이 어떤 목적으로 진행되었나요?",
+    "이 실험이 어떤 조건에서 이루어졌나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1060",
+  "raw": "{\"date\": \"2024-06-02\", \"experimenter\": \"정하늘\", \"experiment\": \"HOE 기록\", \"laser\": \"633 nm\", \"wavelength_nm\": 633, \"material\": \"은염건판\", \"material_lot\": null, \"exposure_time_s\": 50, \"power_mw\": null, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": 23, \"humidity_pct\": 55, \"post_process\": \"베이킹 10분\", \"outcome\": \"성공\", \"next_action\": \"내일 측정\", \"missing_questions\": [\"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2024-06-02",
+   "experimenter": "정하늘",
+   "experiment": "HOE 기록",
+   "laser": "633 nm",
+   "wavelength_nm": 633,
+   "material": "은염건판",
+   "material_lot": null,
+   "exposure_time_s": 50,
+   "power_mw": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": 23,
+   "humidity_pct": 55,
+   "post_process": "베이킹 10분",
+   "outcome": "성공",
+   "next_action": "내일 측정",
+   "missing_questions": [
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1061",
+  "raw": "{\"date\": \"2025-06-01\", \"experimenter\": \"임재현\", \"experiment\": \"레이저 기록 실험\", \"laser\": \"633 nm HeNe 레이저\", \"material\": \"은염 건판\", \"wavelength_nm\": 633, \"power_mw\": null, \"beam_ratio\": \"1:1\", \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": 50, \"post_process\": \"노광 후 경화 없음\", \"efficiency_pct\": 75, \"outcome\": \"실패\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록 파장은 몇 nm였나요?\", \"기록 시간은 몇 초였나요?\"]}",
+  "pred": {
+   "date": "2025-06-01",
+   "experimenter": "임재현",
+   "experiment": "레이저 기록 실험",
+   "laser": "633 nm HeNe 레이저",
+   "material": "은염 건판",
+   "wavelength_nm": 633,
+   "power_mw": null,
+   "beam_ratio": "1:1",
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": 50,
+   "post_process": "노광 후 경화 없음",
+   "efficiency_pct": 75,
+   "outcome": "실패",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록 파장은 몇 nm였나요?",
+    "기록 시간은 몇 초였나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1062",
+  "raw": "{\"date\": \"2023-03-02\", \"experimenter\": \"정하늘\", \"experiment\": \"31% 투과형 기록 실험\", \"laser\": \"520 nm\", \"wavelength_nm\": 520, \"material\": null, \"material_lot\": null, \"exposure_time_s\": null, \"power_mw\": null, \"angle_deg\": null, \"beam_ratio\": null, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": 31, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록 매질은 무엇이었나요?\", \"기록 시간은 몇 초였나요?\"]}",
+  "pred": {
+   "date": "2023-03-02",
+   "experimenter": "정하늘",
+   "experiment": "31% 투과형 기록 실험",
+   "laser": "520 nm",
+   "wavelength_nm": 520,
+   "material": null,
+   "material_lot": null,
+   "exposure_time_s": null,
+   "power_mw": null,
+   "angle_deg": null,
+   "beam_ratio": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": 31,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록 매질은 무엇이었나요?",
+    "기록 시간은 몇 초였나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1063",
+  "raw": "{\"date\": \"2023-01-09\", \"experimenter\": \"이서연\", \"experiment\": \"UV 기록\", \"laser\": \"532 nm DPSS\", \"wavelength_nm\": 532, \"material\": \"DCG\", \"material_lot\": null, \"exposure_time_s\": 5, \"power_mw\": null, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": 45, \"post_process\": \"UV 경화\", \"efficiency_pct\": 69, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록물은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2023-01-09",
+   "experimenter": "이서연",
+   "experiment": "UV 기록",
+   "laser": "532 nm DPSS",
+   "wavelength_nm": 532,
+   "material": "DCG",
+   "material_lot": null,
+   "exposure_time_s": 5,
+   "power_mw": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": 45,
+   "post_process": "UV 경화",
+   "efficiency_pct": 69,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록물은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1064",
+  "raw": "{\"date\": \"2023-08-03\", \"experimenter\": \"김민준\", \"laser\": \"BLU 473 nm\", \"wavelength_nm\": 473, \"material\": null, \"material_lot\": null, \"exposure_time_s\": 10, \"power_mw\": null, \"beam_ratio\": \"1:2\", \"temperature_c\": 20, \"humidity_pct\": null, \"post_process\": \"베이킹 10분\", \"efficiency_pct\": 70, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2023-08-03",
+   "experimenter": "김민준",
+   "laser": "BLU 473 nm",
+   "wavelength_nm": 473,
+   "material": null,
+   "material_lot": null,
+   "exposure_time_s": 10,
+   "power_mw": null,
+   "beam_ratio": "1:2",
+   "temperature_c": 20,
+   "humidity_pct": null,
+   "post_process": "베이킹 10분",
+   "efficiency_pct": 70,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1065",
+  "raw": "{\"date\": \"2025-09-16\", \"experimenter\": \"임재현\", \"experiment\": \"반사형 HOE 기록\", \"laser\": \"520 nm 다이오드\", \"wavelength_nm\": 520, \"material\": \"기록용 고분자\", \"material_lot\": null, \"exposure_time_s\": 15, \"power_mw\": 4, \"beam_ratio\": \"1:1\", \"angle_deg\": \"45/0\", \"temperature_c\": null, \"humidity_pct\": 62, \"post_process\": \"반사형\", \"efficiency_pct\": 58, \"outcome\": \"부분 성공\", \"cause\": \"습도 높아서\", \"next_action\": \"습도 낮추고 재시도\", \"missing_questions\": [\"기록 실험이 어떤 실험이었나요?\"]}",
+  "pred": {
+   "date": "2025-09-16",
+   "experimenter": "임재현",
+   "experiment": "반사형 HOE 기록",
+   "laser": "520 nm 다이오드",
+   "wavelength_nm": 520,
+   "material": "기록용 고분자",
+   "material_lot": null,
+   "exposure_time_s": 15,
+   "power_mw": 4,
+   "beam_ratio": "1:1",
+   "angle_deg": "45/0",
+   "temperature_c": null,
+   "humidity_pct": 62,
+   "post_process": "반사형",
+   "efficiency_pct": 58,
+   "outcome": "부분 성공",
+   "cause": "습도 높아서",
+   "next_action": "습도 낮추고 재시도",
+   "missing_questions": [
+    "기록 실험이 어떤 실험이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1066",
+  "raw": "{\"date\": \"2024-01-21\", \"experimenter\": \"오세린\", \"experiment\": \"21 520 nm LED 발광 디스트릭트\", \"laser\": \"21 520 nm LED\", \"wavelength_nm\": 520, \"material\": null, \"material_lot\": null, \"exposure_time_s\": 10, \"power_mw\": null, \"angle_deg\": null, \"temperature_c\": null, \"post_process\": \"베이킹\", \"post_process_time_s\": 40, \"efficiency_pct\": 44, \"outcome\": \"부분 성공\", \"cause\": \"부분 성공\", \"next_action\": null, \"missing_questions\": [\"어떤 재료를 사용했나요?\"]}",
+  "pred": {
+   "date": "2024-01-21",
+   "experimenter": "오세린",
+   "experiment": "21 520 nm LED 발광 디스트릭트",
+   "laser": "21 520 nm LED",
+   "wavelength_nm": 520,
+   "material": null,
+   "material_lot": null,
+   "exposure_time_s": 10,
+   "power_mw": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "post_process": "베이킹",
+   "post_process_time_s": 40,
+   "efficiency_pct": 44,
+   "outcome": "부분 성공",
+   "cause": "부분 성공",
+   "next_action": null,
+   "missing_questions": [
+    "어떤 재료를 사용했나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1067",
+  "raw": "{\"date\": \"2025-11-26\", \"experimenter\": \"이서연\", \"experiment\": \"라미네이션\", \"laser\": \"633 nm HeNe\", \"wavelength_nm\": 633, \"material\": \"R:O 1:3\", \"beam_ratio\": \"1:3\", \"angle_deg\": null, \"power_mw\": null, \"material_lot\": null, \"efficiency_pct\": null, \"outcome\": \"부분 성공\", \"cause\": \"노출 부족\", \"next_action\": \"노출 시간 늘리기\", \"missing_questions\": [\"어떤 실험이었나요?\"]}",
+  "pred": {
+   "date": "2025-11-26",
+   "experimenter": "이서연",
+   "experiment": "라미네이션",
+   "laser": "633 nm HeNe",
+   "wavelength_nm": 633,
+   "material": "R:O 1:3",
+   "beam_ratio": "1:3",
+   "angle_deg": null,
+   "power_mw": null,
+   "material_lot": null,
+   "efficiency_pct": null,
+   "outcome": "부분 성공",
+   "cause": "노출 부족",
+   "next_action": "노출 시간 늘리기",
+   "missing_questions": [
+    "어떤 실험이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1068",
+  "raw": "{\"date\": \"2025-08-15\", \"experimenter\": \"한지우\", \"experiment\": null, \"laboratory\": null, \"material\": null, \"method\": null, \"outcome\": \"실패\", \"cause\": \"진동 의심\", \"next_action\": \"테이블 안정화 후 재시도\", \"missing_questions\": [\"어떤 실험이었나요?\", \"실험 조건은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2025-08-15",
+   "experimenter": "한지우",
+   "experiment": null,
+   "laboratory": null,
+   "material": null,
+   "method": null,
+   "outcome": "실패",
+   "cause": "진동 의심",
+   "next_action": "테이블 안정화 후 재시도",
+   "missing_questions": [
+    "어떤 실험이었나요?",
+    "실험 조건은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1069",
+  "raw": "{\"date\": \"2023-06-03\", \"experimenter\": \"박지훈\", \"experiment\": \"효율 측정\", \"laser\": \"520 nm\", \"wavelength_nm\": 520, \"material\": \"필름\", \"material_lot\": null, \"exposure_time_s\": 30, \"power_mw\": 4, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": 45, \"post_process\": null, \"efficiency_pct\": 72, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"이 실험이 어떤 목적을 위해 진행되었나요?\", \"이 실험이 어떤 조건에서 이루어졌나요?\"]}",
+  "pred": {
+   "date": "2023-06-03",
+   "experimenter": "박지훈",
+   "experiment": "효율 측정",
+   "laser": "520 nm",
+   "wavelength_nm": 520,
+   "material": "필름",
+   "material_lot": null,
+   "exposure_time_s": 30,
+   "power_mw": 4,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": 45,
+   "post_process": null,
+   "efficiency_pct": 72,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "이 실험이 어떤 목적을 위해 진행되었나요?",
+    "이 실험이 어떤 조건에서 이루어졌나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1070",
+  "raw": "{\"date\": \"2023-08-19\", \"experimenter\": \"이서연\", \"laser\": \"BLU-473 nm\", \"wavelength_nm\": 473, \"material\": \"HOE\", \"material_lot\": null, \"exposure_time_s\": 15, \"power_mw\": 10, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": 72, \"post_process\": \"노출 후 출력\", \"efficiency_pct\": null, \"outcome\": \"성공\", \"cause\": null, \"next_action\": \"측정\", \"missing_questions\": [\"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2023-08-19",
+   "experimenter": "이서연",
+   "laser": "BLU-473 nm",
+   "wavelength_nm": 473,
+   "material": "HOE",
+   "material_lot": null,
+   "exposure_time_s": 15,
+   "power_mw": 10,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": 72,
+   "post_process": "노출 후 출력",
+   "efficiency_pct": null,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": "측정",
+   "missing_questions": [
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1071",
+  "raw": "{\"date\": \"2023-09-27\", \"experimenter\": \"정하늘\", \"experiment\": \"HOE 기록\", \"laser\": \"520 nm 다이오드\", \"material\": \"필름\", \"wavelength_nm\": 520, \"material_lot\": null, \"exposure_time_s\": 30, \"power_mw\": null, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": 23, \"humidity_pct\": null, \"efficiency_pct\": 52, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2023-09-27",
+   "experimenter": "정하늘",
+   "experiment": "HOE 기록",
+   "laser": "520 nm 다이오드",
+   "material": "필름",
+   "wavelength_nm": 520,
+   "material_lot": null,
+   "exposure_time_s": 30,
+   "power_mw": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": 23,
+   "humidity_pct": null,
+   "efficiency_pct": 52,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1072",
+  "raw": "{\"date\": \"2025-05-14\", \"experimenter\": \"오세린\", \"experiment\": null, \"material\": null, \"laser\": null, \"wavelength_nm\": null, \"power_mw\": null, \"material_lot\": null, \"beam_ratio\": \"R:O 1:2.0\", \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot\": null, \"material_lot",
+  "pred": null
+ },
+ {
+  "id": "S1073",
+  "raw": "{\"date\": \"2024-07-23\", \"experimenter\": \"이서연\", \"experiment\": \"반사형 기록\", \"laser\": \"473 nm\", \"material\": \"은염건판\", \"wavelength_nm\": 473, \"material_lot\": null, \"exposure_time_s\": 25, \"power_mw\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": 50, \"post_process\": null, \"efficiency_pct\": 66, \"outcome\": \"성공\", \"cause\": \"조건 적절\", \"next_action\": \"이 조건 유지\", \"missing_questions\": [\"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2024-07-23",
+   "experimenter": "이서연",
+   "experiment": "반사형 기록",
+   "laser": "473 nm",
+   "material": "은염건판",
+   "wavelength_nm": 473,
+   "material_lot": null,
+   "exposure_time_s": 25,
+   "power_mw": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": 50,
+   "post_process": null,
+   "efficiency_pct": 66,
+   "outcome": "성공",
+   "cause": "조건 적절",
+   "next_action": "이 조건 유지",
+   "missing_questions": [
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1074",
+  "raw": "{\"date\": \"2025-05-14\", \"experimenter\": \"한지우\", \"experiment\": \"라미네이트 패턴링\", \"laser\": \"520 nm\", \"wavelength_nm\": 520, \"material\": \"라미네이트\", \"material_lot\": null, \"exposure_time_s\": 50, \"power_mw\": 4, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": 63, \"outcome\": \"부분 성공\", \"cause\": \"과노출\", \"next_action\": \"노출 시간 줄이기\", \"missing_questions\": [\"어떤 실험이었나요?\", \"어떤 재료를 사용했나요?\"]}",
+  "pred": {
+   "date": "2025-05-14",
+   "experimenter": "한지우",
+   "experiment": "라미네이트 패턴링",
+   "laser": "520 nm",
+   "wavelength_nm": 520,
+   "material": "라미네이트",
+   "material_lot": null,
+   "exposure_time_s": 50,
+   "power_mw": 4,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": 63,
+   "outcome": "부분 성공",
+   "cause": "과노출",
+   "next_action": "노출 시간 줄이기",
+   "missing_questions": [
+    "어떤 실험이었나요?",
+    "어떤 재료를 사용했나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1075",
+  "raw": "{\"date\": \"2023-04-20\", \"experimenter\": \"김민준\", \"experiment\": \"홀로그램 기록 실험\", \"laser\": null, \"wavelength_nm\": null, \"material\": null, \"power_mw\": 4, \"beam_ratio\": null, \"angle_deg\": \"50/0\", \"temperature_c\": null, \"humidity_pct\": null, \"outcome\": \"실패\", \"cause\": \"경화 안 됨\", \"next_action\": null, \"missing_questions\": [\"어떤 레이저를 사용했나요?\", \"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2023-04-20",
+   "experimenter": "김민준",
+   "experiment": "홀로그램 기록 실험",
+   "laser": null,
+   "wavelength_nm": null,
+   "material": null,
+   "power_mw": 4,
+   "beam_ratio": null,
+   "angle_deg": "50/0",
+   "temperature_c": null,
+   "humidity_pct": null,
+   "outcome": "실패",
+   "cause": "경화 안 됨",
+   "next_action": null,
+   "missing_questions": [
+    "어떤 레이저를 사용했나요?",
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1076",
+  "raw": "{\"date\": \"2025-10-05\", \"experimenter\": \"한지우\", \"laser\": \"457 nm DPSS\", \"wavelength_nm\": 457, \"material\": \"HOE 필름\", \"material_lot\": null, \"exposure_time_s\": 60, \"power_mw\": 12, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": 50, \"post_process\": \"투과형\", \"efficiency_pct\": null, \"outcome\": \"부분 성공\", \"cause\": \"부분 성공\", \"missing_questions\": [\"기록 파장은 몇 nm였나요?\"]}",
+  "pred": {
+   "date": "2025-10-05",
+   "experimenter": "한지우",
+   "laser": "457 nm DPSS",
+   "wavelength_nm": 457,
+   "material": "HOE 필름",
+   "material_lot": null,
+   "exposure_time_s": 60,
+   "power_mw": 12,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": 50,
+   "post_process": "투과형",
+   "efficiency_pct": null,
+   "outcome": "부분 성공",
+   "cause": "부분 성공",
+   "missing_questions": [
+    "기록 파장은 몇 nm였나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1077",
+  "raw": "{\"date\": \"2024-01-01\", \"experimenter\": \"박지훈\", \"experiment\": \"노이즈 제거 실험\", \"laser\": \"457 nm\", \"wavelength_nm\": 457, \"material\": \"플라스마 패드\", \"beam_ratio\": \"1:1\", \"angle_deg\": \"45\", \"power_mw\": 10, \"exposure_s\": 60, \"temperature_c\": null, \"humidity_pct\": null, \"efficiency_pct\": 52, \"outcome\": \"부분 성공\", \"cause\": \"과노출\", \"next_action\": \"노출 시간 줄이기\", \"missing_questions\": [\"기록 실험이 어떤 실험이었나요?\"]}",
+  "pred": {
+   "date": "2024-01-01",
+   "experimenter": "박지훈",
+   "experiment": "노이즈 제거 실험",
+   "laser": "457 nm",
+   "wavelength_nm": 457,
+   "material": "플라스마 패드",
+   "beam_ratio": "1:1",
+   "angle_deg": "45",
+   "power_mw": 10,
+   "exposure_s": 60,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "efficiency_pct": 52,
+   "outcome": "부분 성공",
+   "cause": "과노출",
+   "next_action": "노출 시간 줄이기",
+   "missing_questions": [
+    "기록 실험이 어떤 실험이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1078",
+  "raw": "{\"date\": \"2025-11-17\", \"experimenter\": \"이서연\", \"experiment\": \"HOE 기록\", \"laser\": \"4 mW\", \"wavelength_nm\": null, \"material\": null, \"beam_ratio\": null, \"angle_deg\": null, \"power_mw\": 4, \"efficiency_pct\": 75, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"어떤 레이저를 사용했나요?\", \"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2025-11-17",
+   "experimenter": "이서연",
+   "experiment": "HOE 기록",
+   "laser": "4 mW",
+   "wavelength_nm": null,
+   "material": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "power_mw": 4,
+   "efficiency_pct": 75,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "어떤 레이저를 사용했나요?",
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1079",
+  "raw": "{\"date\": \"2024-06-06\", \"experimenter\": \"한지우\", \"experiment\": \"DE 측정\", \"laser\": null, \"wavelength_nm\": null, \"power_mw\": 3.5, \"material\": \"필름\", \"outcome\": \"부분 성공\", \"cause\": \"조건 적절\", \"next_action\": \"이 조건 유지\", \"missing_questions\": [\"어떤 레이저를 사용했나요?\", \"색상은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2024-06-06",
+   "experimenter": "한지우",
+   "experiment": "DE 측정",
+   "laser": null,
+   "wavelength_nm": null,
+   "power_mw": 3.5,
+   "material": "필름",
+   "outcome": "부분 성공",
+   "cause": "조건 적절",
+   "next_action": "이 조건 유지",
+   "missing_questions": [
+    "어떤 레이저를 사용했나요?",
+    "색상은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1080",
+  "raw": "{\"date\": \"2024-07-19\", \"experimenter\": \"정하늘\", \"laser\": \"532 nm\", \"wavelength_nm\": 532, \"material\": null, \"efficiency_pct\": 18, \"power_mw\": null, \"beam_ratio\": \"1:2\", \"angle_deg\": \"45\", \"material_lot\": null, \"exposure_time_s\": null, \"post_process\": null, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2024-07-19",
+   "experimenter": "정하늘",
+   "laser": "532 nm",
+   "wavelength_nm": 532,
+   "material": null,
+   "efficiency_pct": 18,
+   "power_mw": null,
+   "beam_ratio": "1:2",
+   "angle_deg": "45",
+   "material_lot": null,
+   "exposure_time_s": null,
+   "post_process": null,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1081",
+  "raw": "{\"date\": \"2023-03-19\", \"experimenter\": \"이서연\", \"experiment\": \"HOE 찍음\", \"laser\": \"블루 473 nm\", \"wavelength_nm\": 473, \"material\": \"PP 필름\", \"material_lot\": null, \"exposure_time_s\": null, \"power_mw\": null, \"angle_deg\": null, \"temperature_c\": 23, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": 70, \"outcome\": \"성공\", \"cause\": \"조건 적절\", \"next_action\": null, \"missing_questions\": [\"어떤 조건을 사용했나요?\"]}",
+  "pred": {
+   "date": "2023-03-19",
+   "experimenter": "이서연",
+   "experiment": "HOE 찍음",
+   "laser": "블루 473 nm",
+   "wavelength_nm": 473,
+   "material": "PP 필름",
+   "material_lot": null,
+   "exposure_time_s": null,
+   "power_mw": null,
+   "angle_deg": null,
+   "temperature_c": 23,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": 70,
+   "outcome": "성공",
+   "cause": "조건 적절",
+   "next_action": null,
+   "missing_questions": [
+    "어떤 조건을 사용했나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1082",
+  "raw": "{\"date\": \"2023-10-27\", \"experimenter\": \"정하늘\", \"experiment\": \"반사형 HOE 기록\", \"laser\": \"520 nm\", \"wavelength_nm\": 520, \"material\": \"DCG 건판\", \"exposure_time_s\": 15, \"power_mw\": null, \"angle_deg\": null, \"beam_ratio\": \"1:1\", \"temperature_c\": null, \"humidity_pct\": 62, \"post_process\": null, \"efficiency_pct\": 31, \"outcome\": \"부분 성공\", \"cause\": \"습도가 높아서\", \"next_action\": \"습도 낮추고 재시도\", \"missing_questions\": [\"기록 실험이 어떤 목적을 위해 진행되었나요?\", \"기록 실험이 어떤 조건에서 이루어졌나요?\"]}",
+  "pred": {
+   "date": "2023-10-27",
+   "experimenter": "정하늘",
+   "experiment": "반사형 HOE 기록",
+   "laser": "520 nm",
+   "wavelength_nm": 520,
+   "material": "DCG 건판",
+   "exposure_time_s": 15,
+   "power_mw": null,
+   "angle_deg": null,
+   "beam_ratio": "1:1",
+   "temperature_c": null,
+   "humidity_pct": 62,
+   "post_process": null,
+   "efficiency_pct": 31,
+   "outcome": "부분 성공",
+   "cause": "습도가 높아서",
+   "next_action": "습도 낮추고 재시도",
+   "missing_questions": [
+    "기록 실험이 어떤 목적을 위해 진행되었나요?",
+    "기록 실험이 어떤 조건에서 이루어졌나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1083",
+  "raw": "{\"date\": \"2023-09-16\", \"experimenter\": \"이서연\", \"experiment\": \"반사형 HOE 기록\", \"laser\": \"블루 473 nm\", \"wavelength_nm\": 473, \"material\": null, \"material_lot\": null, \"beam_ratio\": \"1:1\", \"power_mw\": 4, \"pulse_energy_mj\": null, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": null, \"outcome\": \"성공\", \"cause\": \"조건 적절\", \"next_action\": null, \"missing_questions\": [\"기록 매질은 무엇이었나요?\", \"기록 매질의 LOT 번호는 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2023-09-16",
+   "experimenter": "이서연",
+   "experiment": "반사형 HOE 기록",
+   "laser": "블루 473 nm",
+   "wavelength_nm": 473,
+   "material": null,
+   "material_lot": null,
+   "beam_ratio": "1:1",
+   "power_mw": 4,
+   "pulse_energy_mj": null,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": null,
+   "outcome": "성공",
+   "cause": "조건 적절",
+   "next_action": null,
+   "missing_questions": [
+    "기록 매질은 무엇이었나요?",
+    "기록 매질의 LOT 번호는 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1084",
+  "raw": "{\"date\": \"2024-05-14\", \"experimenter\": \"최유진\", \"experiment\": \"UV 기반 레이저 시료 제작\", \"laser\": \"473 nm\", \"wavelength_nm\": 473, \"material\": null, \"material_lot\": null, \"exposure_time_s\": 120, \"power_mw\": null, \"beam_ratio\": \"1:1\", \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": 50, \"post_process\": \"DE 측정\", \"efficiency_pct\": 70, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"레이저 파장은 몇 nm였나요?\", \"제작된 물질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2024-05-14",
+   "experimenter": "최유진",
+   "experiment": "UV 기반 레이저 시료 제작",
+   "laser": "473 nm",
+   "wavelength_nm": 473,
+   "material": null,
+   "material_lot": null,
+   "exposure_time_s": 120,
+   "power_mw": null,
+   "beam_ratio": "1:1",
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": 50,
+   "post_process": "DE 측정",
+   "efficiency_pct": 70,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "레이저 파장은 몇 nm였나요?",
+    "제작된 물질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1085",
+  "raw": "{\"date\": \"2025-10-22\", \"experimenter\": \"김민준\", \"experiment\": \"포토폴리머 기록\", \"laser\": \"633 nm\", \"wavelength_nm\": 633, \"material\": \"포토폴리머 필름\", \"material_lot\": null, \"exposure_time_s\": 12, \"power_mw\": null, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": 40, \"post_process\": \"복사\", \"efficiency_pct\": 66, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록 실험이 어떤 목적을 위해 진행되었나요?\"]}",
+  "pred": {
+   "date": "2025-10-22",
+   "experimenter": "김민준",
+   "experiment": "포토폴리머 기록",
+   "laser": "633 nm",
+   "wavelength_nm": 633,
+   "material": "포토폴리머 필름",
+   "material_lot": null,
+   "exposure_time_s": 12,
+   "power_mw": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": 40,
+   "post_process": "복사",
+   "efficiency_pct": 66,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록 실험이 어떤 목적을 위해 진행되었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1086",
+  "raw": "{\"date\": \"2024-11-01\", \"experimenter\": \"김민준\", \"laser\": \"473 nm DPSS R:O\", \"wavelength_nm\": 473, \"material\": \"PP 필름\", \"material_lot\": null, \"exposure_time_s\": 60, \"power_mw\": 2, \"beam_ratio\": \"1:1\", \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": 40, \"post_process\": \"반사형 HOE\", \"outcome\": \"미정\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2024-11-01",
+   "experimenter": "김민준",
+   "laser": "473 nm DPSS R:O",
+   "wavelength_nm": 473,
+   "material": "PP 필름",
+   "material_lot": null,
+   "exposure_time_s": 60,
+   "power_mw": 2,
+   "beam_ratio": "1:1",
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": 40,
+   "post_process": "반사형 HOE",
+   "outcome": "미정",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1087",
+  "raw": "{\"date\": \"2024-02-26\", \"experimenter\": \"정하늘\", \"experiment\": \"투과형 HOE 기록\", \"laser\": \"HOE\", \"wavelength_nm\": null, \"material_lot\": null, \"material\": null, \"exposure_time_s\": 50, \"power_mw\": 8, \"angle_deg\": null, \"temperature_c\": 22, \"post_process\": null, \"efficiency_pct\": 44, \"outcome\": \"부분 성공\", \"cause\": \"과노출\", \"next_action\": \"노출 시간 줄이기\", \"missing_questions\": [\"어떤 레이저를 사용했나요?\", \"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2024-02-26",
+   "experimenter": "정하늘",
+   "experiment": "투과형 HOE 기록",
+   "laser": "HOE",
+   "wavelength_nm": null,
+   "material_lot": null,
+   "material": null,
+   "exposure_time_s": 50,
+   "power_mw": 8,
+   "angle_deg": null,
+   "temperature_c": 22,
+   "post_process": null,
+   "efficiency_pct": 44,
+   "outcome": "부분 성공",
+   "cause": "과노출",
+   "next_action": "노출 시간 줄이기",
+   "missing_questions": [
+    "어떤 레이저를 사용했나요?",
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1088",
+  "raw": "{\"date\": \"2023-04-18\", \"experimenter\": \"이서연\", \"laser\": \"457 nm DPSS\", \"wavelength_nm\": 457, \"material\": \"R:O 1:1 필름\", \"beam_ratio\": \"1:1\", \"angle_deg\": \"기준파 45, 물체파 0\", \"power_mw\": null, \"material_lot\": null, \"exposure_s\": 12, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": \"베이킹 10 분\", \"efficiency_pct\": 66, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록파의 파장은 몇 nm였나요?\", \"기록파의 각도는 몇 도였나요?\"]}",
+  "pred": {
+   "date": "2023-04-18",
+   "experimenter": "이서연",
+   "laser": "457 nm DPSS",
+   "wavelength_nm": 457,
+   "material": "R:O 1:1 필름",
+   "beam_ratio": "1:1",
+   "angle_deg": "기준파 45, 물체파 0",
+   "power_mw": null,
+   "material_lot": null,
+   "exposure_s": 12,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": "베이킹 10 분",
+   "efficiency_pct": 66,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록파의 파장은 몇 nm였나요?",
+    "기록파의 각도는 몇 도였나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1089",
+  "raw": "{\"date\": \"2024-06-21\", \"experimenter\": \"임재현\", \"experiment\": \"홀로그램 기록\", \"laser\": \"520 nm LD\", \"wavelength_nm\": 520, \"material_lot\": null, \"material\": null, \"exposure_time_s\": 5, \"power_mw\": null, \"beam_ratio\": \"1:1\", \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": 68, \"post_process\": \"UV 경화\", \"efficiency_pct\": 69, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2024-06-21",
+   "experimenter": "임재현",
+   "experiment": "홀로그램 기록",
+   "laser": "520 nm LD",
+   "wavelength_nm": 520,
+   "material_lot": null,
+   "material": null,
+   "exposure_time_s": 5,
+   "power_mw": null,
+   "beam_ratio": "1:1",
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": 68,
+   "post_process": "UV 경화",
+   "efficiency_pct": 69,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1090",
+  "raw": "{\"date\": \"2025-11-21\", \"experimenter\": \"윤서아\", \"laser\": \"BLU 473 nm\", \"wavelength_nm\": 473, \"material\": \"은염건판\", \"exposure_s\": 12, \"power_mw\": 12, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": null, \"humidity_pct\": 68, \"post_process\": \"UV 경화 5 분\", \"efficiency_pct\": 25, \"outcome\": \"부분 성공\", \"cause\": \"효율이 낮았다.\", \"next_action\": null, \"missing_questions\": [\"날짜는 언제였나요?\"]}",
+  "pred": {
+   "date": "2025-11-21",
+   "experimenter": "윤서아",
+   "laser": "BLU 473 nm",
+   "wavelength_nm": 473,
+   "material": "은염건판",
+   "exposure_s": 12,
+   "power_mw": 12,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": null,
+   "humidity_pct": 68,
+   "post_process": "UV 경화 5 분",
+   "efficiency_pct": 25,
+   "outcome": "부분 성공",
+   "cause": "효율이 낮았다.",
+   "next_action": null,
+   "missing_questions": [
+    "날짜는 언제였나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1091",
+  "raw": "{\"date\": \"2025-04-27\", \"experimenter\": \"정하늘\", \"experiment\": \"HOE 찍음\", \"laser\": null, \"wavelength_nm\": null, \"material\": \"DCG 건판\", \"beam_ratio\": null, \"angle_deg\": null, \"power_mw\": 3.5, \"material_lot\": null, \"exposure_time_s\": 20, \"temperature_c\": 23, \"humidity_pct\": 50, \"post_process\": null, \"efficiency_pct\": 25, \"outcome\": \"부분 성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"어떤 레이저를 사용했나요?\", \"레이저 파장은 몇 nm였나요?\"]}",
+  "pred": {
+   "date": "2025-04-27",
+   "experimenter": "정하늘",
+   "experiment": "HOE 찍음",
+   "laser": null,
+   "wavelength_nm": null,
+   "material": "DCG 건판",
+   "beam_ratio": null,
+   "angle_deg": null,
+   "power_mw": 3.5,
+   "material_lot": null,
+   "exposure_time_s": 20,
+   "temperature_c": 23,
+   "humidity_pct": 50,
+   "post_process": null,
+   "efficiency_pct": 25,
+   "outcome": "부분 성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "어떤 레이저를 사용했나요?",
+    "레이저 파장은 몇 nm였나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1092",
+  "raw": "{\"date\": \"2025-07-18\", \"experimenter\": \"이서연\", \"experiment\": \"투과형 기록 실험\", \"laser\": null, \"wavelength_nm\": null, \"material_lot\": \"PP 개봉 7개월 된 것\", \"material_lot_number\": null, \"material_lot_source\": null, \"material_lot_lot_type\": null, \"material_lot_lot_material\": \"폴리프로필렌\", \"material_lot_lot_process\": null, \"material_lot_lot_quality\": null, \"material_lot_lot_yield\": null, \"material_lot_lot_cost\": null, \"material_lot_lot_date\": null, \"material_lot_lot_production\": null, \"material_lot_lot_storage\": null, \"material_lot_lot_characterization\": null, \"material_lot_lot_performance\": null, \"material_lot_lot_failure_reason\": null, \"material_lot_lot_failure_description\": \"3% 손실\", \"material_lot_lot_failure_cause\": null, \"material_lot_lot_failure_solution\": null, \"cause_of_failure\": \"기록 성능 저하\", \"effect_of_failure\": \"파장 45 nm, 레이저 파장 0 nm\", \"efficiency_pct\": null, \"outcome\": \"실패\", \"next_action\": null, \"missing_questions\": [\"기록 실험이 어떤 목적을 위해 진행되었나요?\"]}",
+  "pred": {
+   "date": "2025-07-18",
+   "experimenter": "이서연",
+   "experiment": "투과형 기록 실험",
+   "laser": null,
+   "wavelength_nm": null,
+   "material_lot": "PP 개봉 7개월 된 것",
+   "material_lot_number": null,
+   "material_lot_source": null,
+   "material_lot_lot_type": null,
+   "material_lot_lot_material": "폴리프로필렌",
+   "material_lot_lot_process": null,
+   "material_lot_lot_quality": null,
+   "material_lot_lot_yield": null,
+   "material_lot_lot_cost": null,
+   "material_lot_lot_date": null,
+   "material_lot_lot_production": null,
+   "material_lot_lot_storage": null,
+   "material_lot_lot_characterization": null,
+   "material_lot_lot_performance": null,
+   "material_lot_lot_failure_reason": null,
+   "material_lot_lot_failure_description": "3% 손실",
+   "material_lot_lot_failure_cause": null,
+   "material_lot_lot_failure_solution": null,
+   "cause_of_failure": "기록 성능 저하",
+   "effect_of_failure": "파장 45 nm, 레이저 파장 0 nm",
+   "efficiency_pct": null,
+   "outcome": "실패",
+   "next_action": null,
+   "missing_questions": [
+    "기록 실험이 어떤 목적을 위해 진행되었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1093",
+  "raw": "{\"date\": \"2024-11-28\", \"experimenter\": \"한지우\", \"experiment\": \"투과형 기록\", \"laser\": \"457 nm\", \"material\": \"포토폴리머 필름\", \"wavelength_nm\": 457, \"material_lot\": null, \"material_lot_number\": null, \"exposure_time_s\": 8, \"power_mw\": null, \"temperature_c\": 0, \"humidity_pct\": null, \"efficiency_pct\": 63, \"outcome\": \"부분 성공\", \"cause\": \"노출 부족\", \"next_action\": \"노출 시간 늘리기\", \"missing_questions\": [\"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2024-11-28",
+   "experimenter": "한지우",
+   "experiment": "투과형 기록",
+   "laser": "457 nm",
+   "material": "포토폴리머 필름",
+   "wavelength_nm": 457,
+   "material_lot": null,
+   "material_lot_number": null,
+   "exposure_time_s": 8,
+   "power_mw": null,
+   "temperature_c": 0,
+   "humidity_pct": null,
+   "efficiency_pct": 63,
+   "outcome": "부분 성공",
+   "cause": "노출 부족",
+   "next_action": "노출 시간 늘리기",
+   "missing_questions": [
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1094",
+  "raw": "{\"date\": \"2025-07-28\", \"experimenter\": \"정하늘\", \"laser\": null, \"wavelength_nm\": null, \"material_lot\": null, \"material\": \"은염 건판\", \"material_lot\": \"23도 출력\", \"beam_ratio\": \"1:2\", \"angle_deg\": \"기준파 0\", \"power_mw\": 8, \"temperature_c\": 23, \"post_process\": \"기록 후 처리 없음\", \"efficiency_pct\": 5, \"outcome\": \"실패\", \"cause\": \"기록 불량\", \"next_action\": null, \"missing_questions\": [\"기록 실험이 어떤 목적에서 이루어졌나요?\"]}",
+  "pred": {
+   "date": "2025-07-28",
+   "experimenter": "정하늘",
+   "laser": null,
+   "wavelength_nm": null,
+   "material_lot": "23도 출력",
+   "material": "은염 건판",
+   "beam_ratio": "1:2",
+   "angle_deg": "기준파 0",
+   "power_mw": 8,
+   "temperature_c": 23,
+   "post_process": "기록 후 처리 없음",
+   "efficiency_pct": 5,
+   "outcome": "실패",
+   "cause": "기록 불량",
+   "next_action": null,
+   "missing_questions": [
+    "기록 실험이 어떤 목적에서 이루어졌나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1095",
+  "raw": "{\"date\": \"2024-08-22\", \"experimenter\": \"오세린\", \"experiment\": \"UV 경화 DE 측정\", \"laser\": \"3.5mW\", \"wavelength_nm\": null, \"material_lot\": null, \"material\": null, \"beam_ratio\": \"1:1\", \"angle_deg\": null, \"power_mw\": \"3.5\", \"material_lot\": null, \"material\": null, \"post_process\": \"UV 경화\", \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot\": null, \"material\": null, \"material_lot",
+  "pred": null
+ },
+ {
+  "id": "S1096",
+  "raw": "{\"date\": \"2024-06-03\", \"experimenter\": \"윤서아\", \"experiment\": \"라미네이트 반사율 실험\", \"laser\": \"633 nm LED\", \"wavelength_nm\": 633, \"material\": \"R:O 1:3 PPL\", \"beam_ratio\": \"1:3\", \"power_mw\": 3, \"material_lot\": null, \"exposure_time_s\": null, \"temperature_c\": 23, \"humidity_pct\": 62, \"efficiency_pct\": 31, \"outcome\": \"부분 성공\", \"cause\": \"습도가 높아서\", \"next_action\": \"습도 낮추고 재시도\", \"missing_questions\": [\"어떤 실험이었나요?\"]}",
+  "pred": {
+   "date": "2024-06-03",
+   "experimenter": "윤서아",
+   "experiment": "라미네이트 반사율 실험",
+   "laser": "633 nm LED",
+   "wavelength_nm": 633,
+   "material": "R:O 1:3 PPL",
+   "beam_ratio": "1:3",
+   "power_mw": 3,
+   "material_lot": null,
+   "exposure_time_s": null,
+   "temperature_c": 23,
+   "humidity_pct": 62,
+   "efficiency_pct": 31,
+   "outcome": "부분 성공",
+   "cause": "습도가 높아서",
+   "next_action": "습도 낮추고 재시도",
+   "missing_questions": [
+    "어떤 실험이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1097",
+  "raw": "{\"date\": \"2025-03-08\", \"experimenter\": \"이서연\", \"experiment\": \"3/8 DE 측정\", \"laser\": \"633 nm\", \"wavelength_nm\": 633, \"material\": null, \"beam_ratio\": \"1:1\", \"angle_deg\": null, \"power_mw\": null, \"exposure_s\": 20, \"temperature_c\": null, \"humidity_pct\": null, \"post_process\": null, \"efficiency_pct\": null, \"outcome\": \"부분 성공\", \"cause\": \"부분 성공\", \"next_action\": null, \"missing_questions\": [\"어떤 물질을 사용했나요?\"]}",
+  "pred": {
+   "date": "2025-03-08",
+   "experimenter": "이서연",
+   "experiment": "3/8 DE 측정",
+   "laser": "633 nm",
+   "wavelength_nm": 633,
+   "material": null,
+   "beam_ratio": "1:1",
+   "angle_deg": null,
+   "power_mw": null,
+   "exposure_s": 20,
+   "temperature_c": null,
+   "humidity_pct": null,
+   "post_process": null,
+   "efficiency_pct": null,
+   "outcome": "부분 성공",
+   "cause": "부분 성공",
+   "next_action": null,
+   "missing_questions": [
+    "어떤 물질을 사용했나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1098",
+  "raw": "{\"date\": \"2023-12-28\", \"experimenter\": \"정하늘\", \"laser\": \"532 nm\", \"wavelength_nm\": 532, \"material\": \"HOE\", \"material_lot\": null, \"exposure_time_s\": 20, \"power_mw\": null, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": 24, \"humidity_pct\": 45, \"post_process\": \"노출 후 경화 없음\", \"efficiency_pct\": 69, \"outcome\": \"성공\", \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2023-12-28",
+   "experimenter": "정하늘",
+   "laser": "532 nm",
+   "wavelength_nm": 532,
+   "material": "HOE",
+   "material_lot": null,
+   "exposure_time_s": 20,
+   "power_mw": null,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": 24,
+   "humidity_pct": 45,
+   "post_process": "노출 후 경화 없음",
+   "efficiency_pct": 69,
+   "outcome": "성공",
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ },
+ {
+  "id": "S1099",
+  "raw": "{\"date\": \"2024-08-26\", \"experimenter\": \"오세린\", \"experiment\": \"홀로그램 기록\", \"laser\": \"520 nm 다이오드\", \"wavelength_nm\": 520, \"material\": null, \"power_mw\": 3, \"beam_ratio\": null, \"angle_deg\": null, \"temperature_c\": 23, \"humidity_pct\": null, \"outcome\": \"성공\", \"efficiency_pct\": 66, \"cause\": null, \"next_action\": null, \"missing_questions\": [\"기록 매질은 무엇이었나요?\"]}",
+  "pred": {
+   "date": "2024-08-26",
+   "experimenter": "오세린",
+   "experiment": "홀로그램 기록",
+   "laser": "520 nm 다이오드",
+   "wavelength_nm": 520,
+   "material": null,
+   "power_mw": 3,
+   "beam_ratio": null,
+   "angle_deg": null,
+   "temperature_c": 23,
+   "humidity_pct": null,
+   "outcome": "성공",
+   "efficiency_pct": 66,
+   "cause": null,
+   "next_action": null,
+   "missing_questions": [
+    "기록 매질은 무엇이었나요?"
+   ]
+  }
+ }
+]
